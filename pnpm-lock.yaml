@@ -625,6 +625,9 @@ importers:
       '@dcloudio/uts-linux-x64-gnu':
         specifier: 3.0.0-5030420261029002
         version: 3.0.0-5030420261029002
+      '@dcloudio/uts-linux-x64-musl':
+        specifier: 3.0.0-5030420261029002
+        version: 3.0.0-5030420261029002
       '@dcloudio/uts-win32-x64-msvc':
         specifier: 3.0.0-5030420261029002
         version: 3.0.0-5030420261029002

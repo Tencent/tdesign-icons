@@ -181,6 +181,7 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
+          cache: gradle
 
       - name: build Flutter example APK
         working-directory: ./packages/flutter/example

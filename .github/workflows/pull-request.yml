@@ -177,7 +177,7 @@ jobs:
         run: flutter build web --release --no-pub --base-href /flutter/
 
       - name: Set up Java for the Flutter APK
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v6
         with:
           distribution: temurin
           java-version: '17'

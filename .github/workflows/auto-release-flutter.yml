@@ -27,7 +27,7 @@ jobs:
 
       - run: pnpm run generate
 
-      - uses: flutter-actions/setup-flutter@v4
+      - uses: flutter-actions/setup-flutter@v5
         with:
           channel: stable
           version: 3.32.0

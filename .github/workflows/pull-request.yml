@@ -104,7 +104,7 @@ jobs:
 
       - run: pnpm run generate
 
-      - uses: flutter-actions/setup-flutter@v4
+      - uses: flutter-actions/setup-flutter@v5
         with:
           channel: stable
           version: ${{ matrix.flutter-version }}
@@ -155,7 +155,7 @@ jobs:
 
       - run: mv packages/view/dist _site
 
-      - uses: flutter-actions/setup-flutter@v4
+      - uses: flutter-actions/setup-flutter@v5
         with:
           channel: stable
           version: 3.32.0

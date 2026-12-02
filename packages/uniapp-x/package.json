@@ -25,14 +25,14 @@
     "@dcloudio/types": "3.4.31",
     "@dcloudio/uni-cli-shared": "3.0.0-5030420261029002",
     "@dcloudio/uni-uts-v1": "3.0.0-5030420261029002",
+    "@dcloudio/uts-linux-x64-gnu": "3.0.0-5030420261029002",
+    "@dcloudio/uts-linux-x64-musl": "3.0.0-5030420261029002",
     "@dcloudio/vite-plugin-uni": "3.0.0-5030420261029002",
     "vite": "catalog:"
   },
   "optionalDependencies": {
     "@dcloudio/uts-darwin-arm64": "3.0.0-5030420261029002",
     "@dcloudio/uts-darwin-x64": "3.0.0-5030420261029002",
-    "@dcloudio/uts-linux-x64-gnu": "3.0.0-5030420261029002",
-    "@dcloudio/uts-linux-x64-musl": "3.0.0-5030420261029002",
     "@dcloudio/uts-win32-x64-msvc": "3.0.0-5030420261029002"
   }
 }

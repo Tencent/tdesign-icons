@@ -5,6 +5,24 @@ packages:
   - packages/svg
   - packages/vue
   - packages/web-components
+  - packages/uniapp
+  - packages/uniapp/src/uni_modules/tdesign-icons-uniapp
+  - packages/uniapp-x
+  - packages/uniapp-x/src/uni_modules/tdesign-icons-uniapp-x
+
+# @dcloudio/uts 的 linux 原生包带 libc 字段，pnpm 默认会按当前 libc 跳过其中一个，
+# 导致 binding.js require 不到。同时声明 glibc/musl 让两种 libc 都能装上；
+# 原生包均为 optional，非 linux 平台会被正常跳过，不会触发 EBADPLATFORM。
+supportedArchitectures:
+  os:
+    - current
+  cpu:
+    - current
+  libc:
+    - current
+    - glibc
+    - musl
+
 catalog:
   "@babel/core": ^7.20.12
   "@babel/eslint-parser": ^7.12.16

@@ -16,8 +16,8 @@ TDesign Icons 是统一生产、管理 TDesign 各框架的 Icons 组件资源�
 | [tdesign-icons-react](./packages/react) | React | [![npm](https://img.shields.io/npm/v/tdesign-icons-react.svg?style=flat)](https://www.npmjs.com/package/tdesign-icons-react) | [![npm](http://img.shields.io/npm/dm/tdesign-icons-react.svg)](https://npmjs.org/package/tdesign-icons-react) |
 | [tdesign-icons-vue](./packages/vue) | Vue 2 | [![npm](https://img.shields.io/npm/v/tdesign-icons-vue.svg?style=flat)](https://www.npmjs.com/package/tdesign-icons-vue) | [![npm](http://img.shields.io/npm/dm/tdesign-icons-vue.svg)](https://npmjs.org/package/tdesign-icons-vue) |
 | [tdesign-icons-web-components](./packages/web-components) | Web Components | [![npm](https://img.shields.io/npm/v/tdesign-icons-web-components.svg?style=flat)](https://www.npmjs.com/package/tdesign-icons-web-components) | [![npm](https://img.shields.io/npm/dm/tdesign-icons-web-components.svg)](https://www.npmjs.com/package/tdesign-icons-web-components) |
-| [tdesign-icons-uniapp](./packages/uniapp/src/uni_modules/tdesign-icons-uniapp) | uni-app | — | — |
-| [tdesign-icons-uniapp-x](./packages/uniapp-x/src/uni_modules/tdesign-icons-uniapp-x) | uni-app x | — | — |
+| [tdesign-icons-uniapp](./packages/uniapp/uni_modules/tdesign-icons-uniapp) | uni-app | — | — |
+| [tdesign-icons-uniapp-x](./packages/uniapp-x/uni_modules/tdesign-icons-uniapp-x) | uni-app x | — | — |
 | [tdesign-icons-view](./packages/view) | Web Components | [![npm](https://img.shields.io/npm/v/tdesign-icons-view.svg?style=flat)](https://www.npmjs.com/package/tdesign-icons-view) | [![npm](http://img.shields.io/npm/dm/tdesign-icons-view.svg)](https://npmjs.org/package/tdesign-icons-view) |
 | [tdesign-icons-svg](./packages/svg) | SVG | [![npm](https://img.shields.io/npm/v/tdesign-icons-svg.svg?style=flat)](https://www.npmjs.com/package/tdesign-icons-svg) | [![npm](http://img.shields.io/npm/dm/tdesign-icons-svg.svg)](https://npmjs.org/package/tdesign-icons-svg) |
 | [tdesign_flutter_icons](./packages/flutter) | Flutter | [![pub](https://img.shields.io/pub/v/tdesign_flutter_icons.svg?style=flat)](https://pub.dev/packages/tdesign_flutter_icons) | [![pub](https://img.shields.io/pub/dm/tdesign_flutter_icons.svg)](https://pub.dev/packages/tdesign_flutter_icons) |
@@ -53,9 +53,10 @@ TDesign Icon 仓库负责生产和构建 TDesign 所有图标相关的资源和�
 ## uni-app 双渠道发布 🚀
 
 `tdesign-icons-uniapp` 与 `tdesign-icons-uniapp-x` 的发布清单位于
-`packages/<包名>/src/uni_modules/<包名>/package.json`，同一目录既是 npm 包根，也是 DCloud
-插件市场的 `uni_modules` 插件目录。包根是 Vite CLI 示例工程（`dev:h5` 等），CLI 项目按规范
-从 `src/uni_modules/` 读取插件。
+`packages/<包名>/uni_modules/<包名>/package.json`，同一目录既是 npm 包根，也是 DCloud
+插件市场的 `uni_modules` 插件目录。`packages/<包名>/` 是 HBuilderX 原生项目结构
+（`App.vue` / `App.uvue`、`main.js` / `main.uts`、`manifest.json`、`pages.json`、
+`pages/`、`uni_modules/` 均在包根），不依赖 vue-cli / Vite CLI。
 
 先在仓库根目录执行 `pnpm run generate`，确保 `components/`、`index.uts` 等生成物存在。
 

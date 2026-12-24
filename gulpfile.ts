@@ -11,6 +11,7 @@ import { vueNextTask } from './packages/vue-next/gulp';
 import { svgSpriteTask } from './resources/svg-sprite/gulp';
 import { iconFontTask } from './resources/icon-font/gulp';
 
+import { generateUniAppIconNamesTask } from './gulp/generate-uniapp-icon-names';
 import { iconViewTask } from './packages/view/gulp';
 import { wcTask } from './packages/web-components/gulp';
 import { uniAppTask } from './packages/uniapp/gulp';
@@ -31,7 +32,7 @@ async function syncUniAppPluginDocs() {
 
   for (const { dir, id } of packages) {
     const root = `packages/${dir}`;
-    const plugin = `${root}/src/uni_modules/${id}`;
+    const plugin = `${root}/uni_modules/${id}`;
 
     const { version } = JSON.parse(fs.readFileSync(`${plugin}/package.json`, 'utf8'));
     const notes = `${root}/.changelog/${version}.md`;
@@ -55,6 +56,7 @@ export default series(
     wcTask(source),
     uniAppTask(source),
     uniAppXTask(source),
+    generateUniAppIconNamesTask(),
   ),
   syncUniAppPluginDocs,
 );

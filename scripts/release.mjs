@@ -10,10 +10,10 @@ const root = process.cwd();
 const packagesDir = path.join(root, 'packages');
 const versionTypes = ['patch', 'minor', 'major'];
 
-// uni-app 包的发布清单在嵌套的真实插件目录里（同时用于 npm 与插件市场）
+// uni-app 包的发布清单在 uni_modules 插件目录里（同时用于 npm 与插件市场）
 const UNI_PLUGIN_MANIFESTS = {
-  uniapp: 'src/uni_modules/tdesign-icons-uniapp/package.json',
-  'uniapp-x': 'src/uni_modules/tdesign-icons-uniapp-x/package.json',
+  uniapp: 'uni_modules/tdesign-icons-uniapp/package.json',
+  'uniapp-x': 'uni_modules/tdesign-icons-uniapp-x/package.json',
 };
 
 function getCurrentBranch() {

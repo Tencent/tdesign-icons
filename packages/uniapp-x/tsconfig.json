@@ -14,20 +14,24 @@
     "baseUrl": ".",
     "lib": ["ESNext", "DOM"],
     "paths": {
-      "@/*": ["./src/*"]
+      "@/*": ["./*"]
     }
   },
   // uni-app x 的全局类型（createSSRApp / onLaunch / UTSJSONObject 等）
   "include": [
     "shims.d.ts",
-    "src/**/*.uts",
-    "src/**/*.uvue",
-    "src/**/*.ts",
-    "src/**/*.d.ts",
-    "src/**/*.json"
+    "App.uvue",
+    "main.uts",
+    "pages/**/*.uvue",
+    "utils/**/*.ts",
+    "uni_modules/**/*.uts",
+    "uni_modules/**/*.uvue",
+    "uni_modules/**/*.ts",
+    "uni_modules/**/*.d.ts",
+    "uni_modules/**/*.json"
   ],
   "exclude": [
     "node_modules",
-    "src/uni_modules/tdesign-icons-uniapp-x/components"
+    "uni_modules/tdesign-icons-uniapp-x/components"
   ]
 }

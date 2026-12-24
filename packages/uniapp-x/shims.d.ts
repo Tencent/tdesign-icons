@@ -1,5 +1,5 @@
 /**
- * uni-app x CLI 工程的类型补充声明。
+ * uni-app x 工程的类型补充声明。
  *
  * 这些是编译器在编译期注入的，不在 vue 模块的公开类型里：
  * - H5 端会把入口的 createSSRApp 重写成 createVueApp

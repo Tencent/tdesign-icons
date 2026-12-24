@@ -6,6 +6,7 @@ src/components/*.tsx
 src/manifest.ts
 src/icons.ts
 converted_svg
+.cache/
 
 # Flutter generated files (发布前生成，不提交到 Git)
 packages/flutter/fonts/*.ttf

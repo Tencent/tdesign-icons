@@ -6581,6 +6581,10 @@ export const manifest = {
           keywords: ['需求列表', '列表需求', '需求清单'],
         },
         {
+          name: 'list-numbered',
+          keywords: ['有序列表', '编号列表', '数字列表'],
+        },
+        {
           name: 'member',
           keywords: ['会员', '成员'],
         },
@@ -8545,6 +8549,10 @@ export const manifest = {
           keywords: ['勾选', '完成', '对勾', '对号'],
         },
         {
+          name: 'check-1',
+          keywords: ['勾选', '完成', '对勾', '确认'],
+        },
+        {
           name: 'check-double',
           keywords: ['全部勾选'],
         },
@@ -8867,6 +8875,10 @@ export const manifest = {
         {
           name: 'remove',
           keywords: ['移除', '去除'],
+        },
+        {
+          name: 'remove-1',
+          keywords: ['移除', '去除', '减号'],
         },
         {
           name: 'rocket',

@@ -9,15 +9,15 @@ export const manifest = {
       icons: [
         {
           name: 'logo-adobe-illustrate-filled',
-          keywords: ['Adobe Illustrator的logo', 'Adobe标志'],
+          keywords: ['Illustrator'],
         },
         {
           name: 'logo-adobe-lightroom-filled',
-          keywords: ['Adobe Lightroom 标志', 'Adobe Lightroom徽标'],
+          keywords: ['Lightroom'],
         },
         {
           name: 'logo-adobe-photoshop-filled',
-          keywords: ['Adobe Photoshop的logo', 'Adobe Photoshop的标志', 'ps'],
+          keywords: ['Photoshop', 'PS'],
         },
         {
           name: 'logo-alipay-filled',
@@ -25,23 +25,23 @@ export const manifest = {
         },
         {
           name: 'logo-android-filled',
-          keywords: ['安卓标志', 'Android徽标'],
+          keywords: ['Android', '安卓'],
         },
         {
           name: 'logo-apple-filled',
-          keywords: ['苹果标志', '苹果公司徽标'],
+          keywords: ['Apple', '苹果'],
         },
         {
           name: 'logo-behance-filled',
-          keywords: ['logo-behance', '标志 Behance'],
+          keywords: ['Behance'],
         },
         {
           name: 'logo-chrome-filled',
-          keywords: ['谷歌浏览器标志', '谷歌Chrome标识'],
+          keywords: ['Chrome', '谷歌浏览器'],
         },
         {
           name: 'logo-cinema4d-filled',
-          keywords: ['logo 电影4d', '电影4d标志'],
+          keywords: ['Cinema4D'],
         },
         {
           name: 'logo-cnb-filled',
@@ -49,51 +49,47 @@ export const manifest = {
         },
         {
           name: 'logo-dribbble-filled',
-          keywords: ['logo设计', 'Dribbble作品'],
+          keywords: ['Dribbble'],
         },
         {
           name: 'logo-facebook-filled',
-          keywords: [],
+          keywords: ['Facebook'],
         },
         {
           name: 'logo-figma-filled',
-          keywords: ['logo设计', 'Figma制作'],
+          keywords: ['Figma'],
         },
         {
           name: 'logo-framer-filled',
-          keywords: ['logo设计', '框架制作'],
+          keywords: ['Framer'],
         },
         {
           name: 'logo-github-filled',
-          keywords: [],
+          keywords: ['GitHub'],
         },
         {
           name: 'logo-gitlab-filled',
-          keywords: ['标志-GitLab', '徽标-GitLab'],
+          keywords: ['GitLab'],
         },
         {
           name: 'logo-hiflow-filled',
-          keywords: ['HiFlow标志填充', 'HiFlow徽标填充', 'HiFlow图标填充'],
+          keywords: ['HiFlow'],
         },
         {
           name: 'logo-ie-filled',
-          keywords: [],
+          keywords: ['IE', '浏览器'],
         },
         {
           name: 'logo-instagram-filled',
-          keywords: ['logo-instagram', '标志Instagram'],
+          keywords: ['Instagram'],
         },
         {
           name: 'logo-iwiki-filled',
-          keywords: ['iWiki标志填充', 'iWiki徽标填充', 'iWiki图标填充'],
+          keywords: ['iWiki'],
         },
         {
           name: 'logo-markdown-filled',
-          keywords: [
-            'Markdown标志填充',
-            'Markdown徽标填充',
-            'Markdown图标填充',
-          ],
+          keywords: ['Markdown'],
         },
         {
           name: 'logo-miniprogram-filled',
@@ -101,7 +97,7 @@ export const manifest = {
         },
         {
           name: 'logo-qq-filled',
-          keywords: ['QQ标志', 'QQ徽标'],
+          keywords: ['QQ'],
         },
         {
           name: 'logo-stackblitz-filled',
@@ -109,63 +105,51 @@ export const manifest = {
         },
         {
           name: 'logo-tapd-filled',
-          keywords: ['TAPD标志填充', 'TAPD徽标填充', 'TAPD图标填充'],
+          keywords: ['TAPD'],
         },
         {
           name: 'logo-tbeacon-filled',
-          keywords: ['TBeacon标志填充', 'TBeacon徽标填充', 'TBeacon图标填充'],
+          keywords: ['TBeacon'],
         },
         {
           name: 'logo-tdesign-filled',
-          keywords: ['TDesign标志填充', 'TDesign徽标填充', 'TDesign图标填充'],
+          keywords: ['TDesign'],
         },
         {
           name: 'logo-tencentmeeting-filled',
-          keywords: [
-            '腾讯会议标志填充',
-            '腾讯会议徽标填充',
-            '腾讯会议图标填充',
-          ],
+          keywords: ['腾讯会议'],
         },
         {
           name: 'logo-twitter-filled',
-          keywords: ['推特'],
+          keywords: ['Twitter', '推特'],
         },
         {
           name: 'logo-wechat-stroke-filled',
-          keywords: ['微信图标', '描边微信'],
+          keywords: ['微信'],
         },
         {
           name: 'logo-wechat-workdocs-filled',
-          keywords: [
-            '微信工作文档标志填充',
-            '微信工作文档徽标填充',
-            '微信工作文档图标填充',
-          ],
+          keywords: ['企业微信文档'],
         },
         {
           name: 'logo-wechatpay-filled',
-          keywords: ['微信支付标志', '微信支付标识'],
+          keywords: ['微信支付'],
         },
         {
           name: 'logo-windows-filled',
-          keywords: ['Windows徽标'],
+          keywords: ['Windows'],
         },
         {
           name: 'logo-xiaomareport-filled',
-          keywords: [
-            '小马报表标志填充',
-            '小马报表徽标填充',
-            '小马报表图标填充',
-          ],
+          keywords: ['小马BI'],
         },
         {
           name: 'logo-youtube-filled',
-          keywords: ['YouTube标志', 'YouTube徽标'],
+          keywords: ['YouTube'],
         },
         {
           name: 'logo-wecom-filled',
-          keywords: ['企业微信标志', 'WeCom徽标'],
+          keywords: ['企业微信', '企微'],
         },
       ],
     },
@@ -175,87 +159,87 @@ export const manifest = {
       icons: [
         {
           name: 'ai-1-filled',
-          keywords: ['AI 1填充', '智能1填充', '人工智能1填充'],
+          keywords: ['AI 1', '智能1', '人工智能1'],
         },
         {
           name: 'ai-article-filled',
-          keywords: ['AI文章填充', '智能文章填充', 'AI写作填充'],
+          keywords: ['AI文章', '智能文章', 'AI写作'],
         },
         {
           name: 'ai-book-open-filled',
-          keywords: ['AI书籍打开填充', '智能书籍填充', 'AI阅读填充'],
+          keywords: ['AI书籍打开', '智能书籍', 'AI阅读'],
         },
         {
           name: 'ai-chart-bar-filled',
-          keywords: ['AI条形图填充', '智能图表填充', 'AI柱状图填充'],
+          keywords: ['AI条形图', '智能图表', 'AI柱状图'],
         },
         {
           name: 'ai-coordinate-system-filled',
-          keywords: ['AI坐标系填充', '智能坐标系填充', 'AI坐标系统填充'],
+          keywords: ['AI坐标系', '智能坐标系', 'AI坐标系统'],
         },
         {
           name: 'ai-edit-1-filled',
-          keywords: ['AI编辑填充', '智能编辑填充', 'AI修改填充'],
+          keywords: ['AI编辑', '智能编辑', 'AI修改'],
         },
         {
           name: 'ai-edit-filled',
-          keywords: ['AI编辑填充', '智能编辑填充', 'AI修改填充'],
+          keywords: ['AI编辑', '智能编辑', 'AI修改'],
         },
         {
           name: 'ai-education-filled',
-          keywords: ['AI教育填充', '智能教育填充', 'AI学习填充'],
+          keywords: ['AI教育', '智能教育', 'AI学习'],
         },
         {
           name: 'ai-git-branch-filled',
-          keywords: ['AI Git分支填充', '智能Git分支填充', 'AI版本控制填充'],
+          keywords: ['AI Git分支', '智能Git分支', 'AI版本控制'],
         },
         {
           name: 'ai-image-1-filled',
-          keywords: ['AI图像1填充', '智能图像1填充', 'AI图片1填充'],
+          keywords: ['AI图像1', '智能图像1', 'AI图片1'],
         },
         {
           name: 'ai-image-filled',
-          keywords: ['AI图像填充', '智能图像填充', 'AI图片填充'],
+          keywords: ['AI图像', '智能图像', 'AI图片'],
         },
         {
           name: 'ai-layout-filled',
-          keywords: ['AI布局填充', '智能布局填充', 'AI设计填充'],
+          keywords: ['AI布局', '智能布局', 'AI设计'],
         },
         {
           name: 'ai-music-filled',
-          keywords: ['AI音乐填充', '智能音乐填充', 'AI作曲填充'],
+          keywords: ['AI音乐', '智能音乐', 'AI作曲'],
         },
         {
           name: 'ai-search-filled',
-          keywords: ['AI搜索填充', '智能搜索填充', 'AI查找填充'],
+          keywords: ['AI搜索', '智能搜索', 'AI查找'],
         },
         {
           name: 'ai-terminal-1-filled',
-          keywords: ['AI终端1填充', '智能终端1填充', 'AI命令行1填充'],
+          keywords: ['AI终端1', '智能终端1', 'AI命令行1'],
         },
         {
           name: 'ai-terminal-filled',
-          keywords: ['AI终端填充', '智能终端填充', 'AI命令行填充'],
+          keywords: ['AI终端', '智能终端', 'AI命令行'],
         },
         {
           name: 'ai-tool-filled',
-          keywords: ['AI工具填充', '智能工具填充', 'AI辅助工具填充'],
+          keywords: ['AI工具', '智能工具', 'AI辅助工具'],
         },
         {
           name: 'ai-video-filled',
-          keywords: ['AI视频填充', '智能视频填充', 'AI录像填充'],
+          keywords: ['AI视频', '智能视频', 'AI录像'],
         },
         {
           name: 'robot-1-filled',
-          keywords: ['机器人1填充', '机械人1填充', '自动化1填充'],
+          keywords: ['机器人'],
         },
         {
           name: 'robot-2-filled',
-          keywords: ['机器人2填充', '机械人2填充', '自动化2填充'],
+          keywords: ['机器人'],
         },
         {
           name: 'robot-filled',
-          keywords: ['机器人填充', '机械人填充', '自动化填充'],
+          keywords: ['机器人'],
         },
       ],
     },
@@ -265,19 +249,19 @@ export const manifest = {
       icons: [
         {
           name: 'numbers-circle-1-filled',
-          keywords: ['圆形数字1填充', '数字1圆圈填充', '圆圈数字1填充'],
+          keywords: ['圆形数字1', '数字1圆圈', '圆圈数字1'],
         },
         {
           name: 'numbers-circle-2-filled',
-          keywords: ['圆形数字2填充', '数字2圆圈填充', '圆圈数字2填充'],
+          keywords: ['圆形数字2', '数字2圆圈', '圆圈数字2'],
         },
         {
           name: 'numbers-circle-3-filled',
-          keywords: ['圆形数字3填充', '数字3圆圈填充', '圆圈数字3填充'],
+          keywords: ['圆形数字3', '数字3圆圈', '圆圈数字3'],
         },
         {
           name: 'numbers-circle-4-filled',
-          keywords: ['圆形数字4填充', '数字4圆圈填充', '圆圈数字4填充'],
+          keywords: ['圆形数字4', '数字4圆圈', '圆圈数字4'],
         },
       ],
     },
@@ -303,7 +287,7 @@ export const manifest = {
         },
         {
           name: 'brightness-filled',
-          keywords: ['亮度', '光照度'],
+          keywords: ['亮度'],
         },
         {
           name: 'center-focus-strong-filled',
@@ -347,7 +331,7 @@ export const manifest = {
         },
         {
           name: 'image-add-filled',
-          keywords: ['图片添加', '添加图片'],
+          keywords: ['添加图片'],
         },
         {
           name: 'image-edit-filled',
@@ -359,11 +343,11 @@ export const manifest = {
         },
         {
           name: 'image-filled',
-          keywords: ['图片', '图像'],
+          keywords: ['图片', '图像', '照片'],
         },
         {
           name: 'image-off-filled',
-          keywords: ['关闭图片', '图片关闭'],
+          keywords: ['隐藏图片', '关闭图片'],
         },
         {
           name: 'image-search-filled',
@@ -395,7 +379,7 @@ export const manifest = {
         },
         {
           name: 'pantone-filled',
-          keywords: ['潘通色卡', 'Pantone颜色对照表'],
+          keywords: ['潘通'],
         },
         {
           name: 'portrait-filled',
@@ -407,7 +391,7 @@ export const manifest = {
         },
         {
           name: 'round-filled',
-          keywords: ['四舍五入', '舍入'],
+          keywords: ['圆形'],
         },
         {
           name: 'saturation-filled',
@@ -465,7 +449,7 @@ export const manifest = {
         },
         {
           name: 'fog-sunny-filled',
-          keywords: ['雾天', '晴朗天气'],
+          keywords: ['雾', '晴'],
         },
         {
           name: 'moon-fall-filled',
@@ -477,19 +461,19 @@ export const manifest = {
         },
         {
           name: 'moon-rising-filled',
-          keywords: ['月亮升起', '月亮升起的时候'],
+          keywords: ['月出', '月亮'],
         },
         {
           name: 'rain-light-filled',
-          keywords: ['雨光', '雨中的光线'],
+          keywords: ['小雨'],
         },
         {
           name: 'sun-fall-filled',
-          keywords: ['太阳落山', '日落西山'],
+          keywords: ['日落'],
         },
         {
           name: 'sun-rising-filled',
-          keywords: ['日出', '日出东方'],
+          keywords: ['日出'],
         },
         {
           name: 'sunny-filled',
@@ -515,7 +499,7 @@ export const manifest = {
         },
         {
           name: 'calculator-filled',
-          keywords: ['计算器', '计算器具'],
+          keywords: ['计算器'],
         },
         {
           name: 'camera-1-filled',
@@ -535,11 +519,11 @@ export const manifest = {
         },
         {
           name: 'dv-filled',
-          keywords: [],
+          keywords: ['数字视频', '数码摄像机'],
         },
         {
           name: 'dvd-filled',
-          keywords: ['影碟', '激光唱片'],
+          keywords: ['光盘', 'DVD'],
         },
         {
           name: 'earphone-filled',
@@ -559,11 +543,11 @@ export const manifest = {
         },
         {
           name: 'guitar-filled',
-          keywords: ['吉他', 'electric guitar', '电吉他'],
+          keywords: ['吉他'],
         },
         {
           name: 'ipod-filled',
-          keywords: ['苹果音乐播放器', '苹果便携式音乐播放器'],
+          keywords: ['播放器', '音乐'],
         },
         {
           name: 'loudspeaker-filled',
@@ -571,19 +555,19 @@ export const manifest = {
         },
         {
           name: 'microphone-1-filled',
-          keywords: ['麦克风', '扩音器'],
+          keywords: ['麦克风', '话筒'],
         },
         {
           name: 'microphone-2-filled',
-          keywords: ['麦克风', '扩音器'],
+          keywords: ['麦克风', '话筒'],
         },
         {
           name: 'microphone-filled',
-          keywords: ['麦克风', '扩音器'],
+          keywords: ['麦克风', '话筒'],
         },
         {
           name: 'movie-clapper-filled',
-          keywords: ['电影拍手', '电影拍掌'],
+          keywords: ['场记板', '电影'],
         },
         {
           name: 'music-filled',
@@ -591,11 +575,11 @@ export const manifest = {
         },
         {
           name: 'music-rectangle-add-filled',
-          keywords: ['音乐矩形添加', '矩形音乐添加'],
+          keywords: ['添加音乐'],
         },
         {
           name: 'next-filled',
-          keywords: ['下一步', '下一个步骤'],
+          keywords: ['下一个', '下一首'],
         },
         {
           name: 'pause-circle-filled',
@@ -603,7 +587,7 @@ export const manifest = {
         },
         {
           name: 'pause-circle-stroke-filled',
-          keywords: ['暂停圆形描边', '暂停圆圈描边'],
+          keywords: ['暂停'],
         },
         {
           name: 'piano-filled',
@@ -611,7 +595,7 @@ export const manifest = {
         },
         {
           name: 'play-chart-filled',
-          keywords: ['播放图表填充', '图表播放填充', '播放统计图填充'],
+          keywords: ['播放图表', '图表播放', '播放统计图'],
         },
         {
           name: 'play-circle-filled',
@@ -619,11 +603,11 @@ export const manifest = {
         },
         {
           name: 'play-circle-stroke-add-filled',
-          keywords: ['添加圆形播放图标笔触', '添加圆形播放图标描边'],
+          keywords: ['播放', '添加'],
         },
         {
           name: 'play-circle-stroke-filled',
-          keywords: ['播放圆形描边', '圆形循环描边'],
+          keywords: ['播放'],
         },
         {
           name: 'play-demo-filled',
@@ -635,7 +619,7 @@ export const manifest = {
         },
         {
           name: 'previous-filled',
-          keywords: ['之前的', '以前的'],
+          keywords: ['上一个', '上一首'],
         },
         {
           name: 'radio-1-filled',
@@ -647,15 +631,15 @@ export const manifest = {
         },
         {
           name: 'replay-filled',
-          keywords: ['重播', '重复播放'],
+          keywords: ['重播', '重放', '重复播放'],
         },
         {
           name: 'screen-mirroring-filled',
-          keywords: ['屏幕镜像填充', '屏幕投射填充', '屏幕镜像传输填充'],
+          keywords: ['投屏', '屏幕镜像', '屏幕投射'],
         },
         {
           name: 'screencast-filled',
-          keywords: ['屏幕录制', '屏幕快照'],
+          keywords: ['投屏'],
         },
         {
           name: 'sd-card-1-filled',
@@ -667,7 +651,7 @@ export const manifest = {
         },
         {
           name: 'sound-down-filled',
-          keywords: ['音量调低', '声音降低'],
+          keywords: ['调低音量', '音量调低', '减小音量', '声音降低'],
         },
         {
           name: 'sound-filled',
@@ -691,7 +675,7 @@ export const manifest = {
         },
         {
           name: 'sound-up-filled',
-          keywords: ['扩音', '加大音量', '闹钟响起', '发出声音'],
+          keywords: ['调高音量', '音量调高', '加大音量', '声音放大', '声音增大', '扩音'],
         },
         {
           name: 'stop-circle-filled',
@@ -699,7 +683,7 @@ export const manifest = {
         },
         {
           name: 'stop-circle-stroke-filled',
-          keywords: ['停止圆圈描边', '停止圆形描边'],
+          keywords: ['停止'],
         },
         {
           name: 'tape-filled',
@@ -707,19 +691,19 @@ export const manifest = {
         },
         {
           name: 'video-camera-1-filled',
-          keywords: ['电视摄像机', '视频摄影机'],
+          keywords: ['摄像机', '摄像头', '录像机', '视频摄影机', '电视摄像机'],
         },
         {
           name: 'video-camera-2-filled',
-          keywords: ['电视摄像机', '录像机'],
+          keywords: ['摄像机', '摄像头', '录像机', '电视摄像机'],
         },
         {
           name: 'video-camera-dollar-filled',
-          keywords: ['视频摄像头美元', '摄像机美元'],
+          keywords: ['付费', '摄像'],
         },
         {
           name: 'video-camera-minus-filled',
-          keywords: ['摄像头减法', '摄像机减法'],
+          keywords: ['移除摄像'],
         },
         {
           name: 'video-camera-music-filled',
@@ -727,7 +711,7 @@ export const manifest = {
         },
         {
           name: 'video-camera-off-filled',
-          keywords: ['摄像头关闭', '摄像机关'],
+          keywords: ['关闭摄像头', '关闭摄像机'],
         },
         {
           name: 'video-filled',
@@ -773,15 +757,15 @@ export const manifest = {
         },
         {
           name: 'chart-combo-filled',
-          keywords: ['图表组合', '图表组合框'],
+          keywords: ['组合图'],
         },
         {
           name: 'chart-draw-io-filled',
-          keywords: ['绘图图表填充', 'Draw.io图表填充', '绘图工具图表填充'],
+          keywords: ['绘图图表', 'Draw.io图表', '绘图工具图表'],
         },
         {
           name: 'chart-line-board-filled',
-          keywords: ['折线图板填充', '线图面板填充', '折线图仪表板填充'],
+          keywords: ['折线图板', '线图面板', '折线图仪表板'],
         },
         {
           name: 'chart-pie-filled',
@@ -809,7 +793,7 @@ export const manifest = {
         },
         {
           name: 'mind-map-filled',
-          keywords: ['思维导图填充', '脑图填充', '思维地图填充'],
+          keywords: ['思维导图', '脑图', '思维地图'],
         },
         {
           name: 'sequence-filled',
@@ -817,11 +801,11 @@ export const manifest = {
         },
         {
           name: 'table-add-filled',
-          keywords: ['表格添加', '加入表格'],
+          keywords: ['添加表格'],
         },
         {
           name: 'table-filled',
-          keywords: ['桌子', '餐桌'],
+          keywords: ['表格'],
         },
         {
           name: 'table-split-filled',
@@ -829,7 +813,7 @@ export const manifest = {
         },
         {
           name: 'tree-catalog-filled',
-          keywords: ['树形目录填充', '目录树填充', '树状目录填充'],
+          keywords: ['树形目录', '目录树', '树状目录'],
         },
         {
           name: 'tree-round-dot-filled',
@@ -849,23 +833,23 @@ export const manifest = {
         },
         {
           name: 'usercase-filled',
-          keywords: ['大写形式', '首字母大写'],
+          keywords: ['用例'],
         },
         {
           name: 'usercase-link-filled',
-          keywords: ['用户案例链接', '用户故事链接'],
+          keywords: ['用例', '链接'],
         },
         {
           name: 'view-gantt-filled',
-          keywords: ['甘特图视图填充', '甘特图显示填充', '甘特图界面填充'],
+          keywords: ['甘特图视图', '甘特图显示', '甘特图界面'],
         },
         {
           name: 'view-image-filled',
-          keywords: ['图像视图填充', '图片显示填充', '图像界面填充'],
+          keywords: ['图像视图', '图片显示', '图像界面'],
         },
         {
           name: 'view-organization-filled',
-          keywords: ['组织视图填充', '组织结构图填充', '组织界面填充'],
+          keywords: ['组织视图', '组织结构图', '组织界面'],
         },
       ],
     },
@@ -879,23 +863,23 @@ export const manifest = {
         },
         {
           name: 'css3-filled',
-          keywords: [],
+          keywords: ['CSS3', '样式'],
         },
         {
           name: 'cursor-filled',
-          keywords: ['光标', '指示器'],
+          keywords: ['指针', '光标'],
         },
         {
           name: 'flowchart-filled',
-          keywords: ['流程图填充', '流程图表填充', '流程设计填充'],
+          keywords: ['流程图', '流程图表', '流程设计'],
         },
         {
           name: 'git-branch-filled',
-          keywords: ['git 分支', 'Git 枝干'],
+          keywords: ['分支'],
         },
         {
           name: 'git-commit-1-filled',
-          keywords: ['Git提交填充', '代码提交填充', '版本控制提交填充'],
+          keywords: ['Git提交', '代码提交', '版本控制提交'],
         },
         {
           name: 'git-commit-filled',
@@ -911,7 +895,7 @@ export const manifest = {
         },
         {
           name: 'git-repository-commits-filled',
-          keywords: ['git仓库提交记录', 'Git仓库的提交历史'],
+          keywords: ['提交记录'],
         },
         {
           name: 'git-repository-filled',
@@ -923,19 +907,19 @@ export const manifest = {
         },
         {
           name: 'graphviz-filled',
-          keywords: ['Graphviz填充', '图形可视化填充', '图表生成填充'],
+          keywords: ['Graphviz', '图形可视化', '图表生成'],
         },
         {
           name: 'html5-filled',
-          keywords: ['超文本标记语言5', 'HTML5'],
+          keywords: ['HTML5'],
         },
         {
           name: 'mermaid-filled',
-          keywords: ['Mermaid填充', '流程图填充', '图表工具填充'],
+          keywords: ['Mermaid', '流程图', '图表工具'],
         },
         {
           name: 'plantuml-filled',
-          keywords: ['PlantUML填充', 'UML图表填充', '统一建模语言填充'],
+          keywords: ['PlantUML', 'UML图表', '统一建模语言'],
         },
         {
           name: 'sitemap-filled',
@@ -969,7 +953,7 @@ export const manifest = {
         },
         {
           name: 'earth-filled',
-          keywords: ['地球', ',地球的'],
+          keywords: ['地球'],
         },
         {
           name: 'indicator-filled',
@@ -985,7 +969,7 @@ export const manifest = {
         },
         {
           name: 'location-filled',
-          keywords: ['位置', '所在地'],
+          keywords: ['定位', '位置', '地址'],
         },
         {
           name: 'location-parking-place-filled',
@@ -1005,7 +989,7 @@ export const manifest = {
         },
         {
           name: 'map-add-filled',
-          keywords: ['地图添加', '映射添加'],
+          keywords: ['地图', '添加'],
         },
         {
           name: 'map-aiming-filled',
@@ -1029,7 +1013,7 @@ export const manifest = {
         },
         {
           name: 'map-checked-filled',
-          keywords: ['地图已检查', '地图已核对'],
+          keywords: ['地图已确认'],
         },
         {
           name: 'map-collection-filled',
@@ -1045,7 +1029,7 @@ export const manifest = {
         },
         {
           name: 'map-double-filled',
-          keywords: ['映射双重', '双重映射'],
+          keywords: ['两张地图'],
         },
         {
           name: 'map-edit-filled',
@@ -1125,11 +1109,11 @@ export const manifest = {
         },
         {
           name: 'navigation-arrow-filled',
-          keywords: ['导航箭头', '导航指示箭头'],
+          keywords: ['导航箭头'],
         },
         {
           name: 'pin-filled',
-          keywords: ['pin', '针,钉子,别针'],
+          keywords: ['图钉'],
         },
         {
           name: 'street-road-1-filled',
@@ -1149,7 +1133,7 @@ export const manifest = {
         },
         {
           name: 'traffic-filled',
-          keywords: ['交通', '流量'],
+          keywords: ['红绿灯'],
         },
       ],
     },
@@ -1175,7 +1159,7 @@ export const manifest = {
         },
         {
           name: 'delta-filled',
-          keywords: ['delta', '差值', '变化量'],
+          keywords: ['变化', '三角'],
         },
         {
           name: 'mathematics-filled',
@@ -1183,7 +1167,7 @@ export const manifest = {
         },
         {
           name: 'ruler-filled',
-          keywords: ['尺子', '尺', '度量尺'],
+          keywords: ['尺子'],
         },
       ],
     },
@@ -1229,11 +1213,11 @@ export const manifest = {
         },
         {
           name: 'gesture-ranslation-filled',
-          keywords: ['手势翻译', '手势转录'],
+          keywords: ['举手', '手掌'],
         },
         {
           name: 'gesture-right-filled',
-          keywords: ['手势向右', '向右的手势'],
+          keywords: ['向右'],
         },
         {
           name: 'gesture-right-slip-filled',
@@ -1265,11 +1249,11 @@ export const manifest = {
         },
         {
           name: 'thumb-down-1-filled',
-          keywords: ['拇指向下', '翘起大拇指表示不喜欢'],
+          keywords: ['点踩', '不喜欢'],
         },
         {
           name: 'thumb-down-2-filled',
-          keywords: ['点赞', '点踩'],
+          keywords: ['点踩', '不喜欢'],
         },
         {
           name: 'thumb-up-1-filled',
@@ -1331,11 +1315,11 @@ export const manifest = {
         },
         {
           name: 'attic-1-filled',
-          keywords: ['屋顶室', '阁楼'],
+          keywords: ['阁楼'],
         },
         {
           name: 'attic-filled',
-          keywords: ['屋顶室', '阁楼'],
+          keywords: ['阁楼'],
         },
         {
           name: 'bridge-1-filled',
@@ -1411,7 +1395,7 @@ export const manifest = {
         },
         {
           name: 'chimney-1-filled',
-          keywords: ['烟囱', '炊烟'],
+          keywords: ['烟囱'],
         },
         {
           name: 'chimney-2-filled',
@@ -1427,63 +1411,63 @@ export const manifest = {
         },
         {
           name: 'city-1-filled',
-          keywords: ['城市', '城市群'],
+          keywords: ['城市'],
         },
         {
           name: 'city-10-filled',
-          keywords: ['城市', '城市群'],
+          keywords: ['城市'],
         },
         {
           name: 'city-11-filled',
-          keywords: ['城市', '城市群'],
+          keywords: ['城市'],
         },
         {
           name: 'city-12-filled',
-          keywords: ['城市', '城市群'],
+          keywords: ['城市'],
         },
         {
           name: 'city-13-filled',
-          keywords: ['城市', '城市群'],
+          keywords: ['城市'],
         },
         {
           name: 'city-14-filled',
-          keywords: ['城市', '城市群'],
+          keywords: ['城市'],
         },
         {
           name: 'city-15-filled',
-          keywords: ['城市', '城市群'],
+          keywords: ['城市'],
         },
         {
           name: 'city-2-filled',
-          keywords: ['城市', '城市群'],
+          keywords: ['城市'],
         },
         {
           name: 'city-3-filled',
-          keywords: ['城市', '城市群'],
+          keywords: ['城市'],
         },
         {
           name: 'city-4-filled',
-          keywords: ['城市', '城市群'],
+          keywords: ['城市'],
         },
         {
           name: 'city-5-filled',
-          keywords: ['城市', '城市群'],
+          keywords: ['城市'],
         },
         {
           name: 'city-6-filled',
-          keywords: ['城市', '城市群'],
+          keywords: ['城市'],
         },
         {
           name: 'city-7-filled',
-          keywords: ['城市', '城市群'],
+          keywords: ['城市'],
         },
         {
           name: 'city-8-filled',
-          keywords: ['城市', '城市群'],
+          keywords: ['城市'],
         },
         {
           name: 'city-9-filled',
-          keywords: ['城市', '城市群'],
+          keywords: ['城市'],
         },
         {
           name: 'city-ancient-1-filled',
@@ -1499,7 +1483,7 @@ export const manifest = {
         },
         {
           name: 'city-filled',
-          keywords: ['城市', '城市群'],
+          keywords: ['城市'],
         },
         {
           name: 'curtain-filled',
@@ -1543,7 +1527,7 @@ export const manifest = {
         },
         {
           name: 'ferris-wheel-filled',
-          keywords: ['旋转木马', '摩天轮'],
+          keywords: ['摩天轮'],
         },
         {
           name: 'forest-filled',
@@ -1555,19 +1539,19 @@ export const manifest = {
         },
         {
           name: 'hospital-filled',
-          keywords: ['医院', '病院'],
+          keywords: ['医院'],
         },
         {
           name: 'houses-1-filled',
-          keywords: ['房子们', '房屋们'],
+          keywords: ['房子', '房屋'],
         },
         {
           name: 'houses-2-filled',
-          keywords: ['房子们', '房屋们'],
+          keywords: ['房子', '房屋'],
         },
         {
           name: 'houses-filled',
-          keywords: ['房子们', '房屋们'],
+          keywords: ['房子', '房屋'],
         },
         {
           name: 'lighthouse-1-filled',
@@ -1583,7 +1567,7 @@ export const manifest = {
         },
         {
           name: 'monument-filled',
-          keywords: ['纪念碑', '纪念建筑物'],
+          keywords: ['纪念碑'],
         },
         {
           name: 'mosque-1-filled',
@@ -1607,7 +1591,7 @@ export const manifest = {
         },
         {
           name: 'opera-filled',
-          keywords: ['歌剧', '歌剧表演'],
+          keywords: ['京剧', '脸谱'],
         },
         {
           name: 'palace-1-filled',
@@ -1639,7 +1623,7 @@ export const manifest = {
         },
         {
           name: 'pyramid-filled',
-          keywords: ['金字塔', '金字塔结构'],
+          keywords: ['金字塔'],
         },
         {
           name: 'pyramid-maya-filled',
@@ -1679,7 +1663,7 @@ export const manifest = {
         },
         {
           name: 'teahouse-filled',
-          keywords: ['茶室', '茶馆'],
+          keywords: ['茶馆'],
         },
         {
           name: 'temple-filled',
@@ -1725,11 +1709,11 @@ export const manifest = {
       icons: [
         {
           name: 'abstract-filled',
-          keywords: ['摘要填充', '抽象填充', '概要填充'],
+          keywords: ['摘要', '抽象', '概要'],
         },
         {
           name: 'add-circle-filled',
-          keywords: ['添加圆形', '画圆'],
+          keywords: ['添加', '圆形加号'],
         },
         {
           name: 'chat-bubble-1-filled',
@@ -1737,15 +1721,15 @@ export const manifest = {
         },
         {
           name: 'chat-bubble-add-filled',
-          keywords: ['气泡添加', '添加聊天气泡'],
+          keywords: ['添加对话', '添加聊天'],
         },
         {
           name: 'chinese-rectangle-filled',
-          keywords: ['中文矩形填充', '中文框填充', '中文文本框填充'],
+          keywords: ['中文矩形', '中文框', '中文文本框'],
         },
         {
           name: 'clear-filled',
-          keywords: ['清除', '澄清'],
+          keywords: ['清除'],
         },
         {
           name: 'clear-formatting-filled',
@@ -1753,23 +1737,23 @@ export const manifest = {
         },
         {
           name: 'document-location-filled',
-          keywords: ['文档位置填充', '文档定位填充', '文档地址填充'],
+          keywords: ['文档位置', '文档定位', '文档地址'],
         },
         {
           name: 'document-popular-filled',
-          keywords: ['热门文档填充', '流行文档填充', '文档热门填充'],
+          keywords: ['热门文档', '流行文档', '文档热门'],
         },
         {
           name: 'document-update-filled',
-          keywords: ['文档更新填充', '更新文档填充', '文档修改填充'],
+          keywords: ['文档更新', '更新文档', '文档修改'],
         },
         {
           name: 'english-rectangle-filled',
-          keywords: ['英文矩形填充', '英文框填充', '英文文本框填充'],
+          keywords: ['英文矩形', '英文框', '英文文本框'],
         },
         {
           name: 'file-edit-filled',
-          keywords: ['文件编辑填充', '编辑文件填充', '文档编辑填充'],
+          keywords: ['文件编辑', '编辑文件', '文档编辑'],
         },
         {
           name: 'filter-1-filled',
@@ -1777,11 +1761,11 @@ export const manifest = {
         },
         {
           name: 'font-background-filled',
-          keywords: ['字体背景填充', '文字背景填充', '字体底色填充'],
+          keywords: ['字体背景', '文字背景', '字体底色'],
         },
         {
           name: 'format-painter-filled',
-          keywords: ['格式刷填充', '样式刷填充', '格式复制填充'],
+          keywords: ['格式刷', '样式刷', '格式复制'],
         },
         {
           name: 'frame-filled',
@@ -1789,19 +1773,19 @@ export const manifest = {
         },
         {
           name: 'highlighted-block-filled',
-          keywords: ['高亮块填充', '高亮区块填充', '突出显示块填充'],
+          keywords: ['高亮块', '高亮区块', '突出显示块'],
         },
         {
           name: 'japanese-rectangle-filled',
-          keywords: ['日文矩形填充', '日文框填充', '日文文本框填充'],
+          keywords: ['日文矩形', '日文框', '日文文本框'],
         },
         {
           name: 'korean-rectangle-filled',
-          keywords: ['韩文矩形填充', '韩文框填充', '韩文文本框填充'],
+          keywords: ['韩文矩形', '韩文框', '韩文文本框'],
         },
         {
           name: 'list-bug-filled',
-          keywords: ['错误列表填充', 'bug列表填充', '缺陷清单填充'],
+          keywords: ['错误列表', 'bug列表', '缺陷清单'],
         },
         {
           name: 'member-filled',
@@ -1813,7 +1797,7 @@ export const manifest = {
         },
         {
           name: 'mode-text-filled',
-          keywords: ['文本模式填充', '文字模式填充', '文本编辑模式填充'],
+          keywords: ['文本模式', '文字模式', '文本编辑模式'],
         },
         {
           name: 'quote-filled',
@@ -1829,7 +1813,7 @@ export const manifest = {
         },
         {
           name: 'text-drawing-filled',
-          keywords: ['文本绘图填充', '文字绘制填充', '文本图形填充'],
+          keywords: ['文本绘图', '文字绘制', '文本图形'],
         },
       ],
     },
@@ -1839,7 +1823,7 @@ export const manifest = {
       icons: [
         {
           name: 'chat-add-filled',
-          keywords: ['添加聊天', '聊天添加'],
+          keywords: ['添加对话', '添加聊天'],
         },
         {
           name: 'chat-bubble-filled',
@@ -1859,7 +1843,7 @@ export const manifest = {
         },
         {
           name: 'chat-checked-filled',
-          keywords: ['已检查聊天记录', '已核对聊天记录'],
+          keywords: ['聊天已读', '已读消息'],
         },
         {
           name: 'chat-clear-filled',
@@ -1867,7 +1851,7 @@ export const manifest = {
         },
         {
           name: 'chat-double-filled',
-          keywords: ['聊天双重', '双重聊天'],
+          keywords: ['两个对话'],
         },
         {
           name: 'chat-error-filled',
@@ -1883,11 +1867,11 @@ export const manifest = {
         },
         {
           name: 'chat-message-filled',
-          keywords: ['聊天信息', '聊天记录'],
+          keywords: ['聊天信息', '聊天记录', '聊天消息'],
         },
         {
           name: 'chat-off-filled',
-          keywords: ['聊关闭', '聊天关闭'],
+          keywords: ['关闭对话', '关闭聊天'],
         },
         {
           name: 'chat-poll-filled',
@@ -1899,19 +1883,19 @@ export const manifest = {
         },
         {
           name: 'dialog-history-filled',
-          keywords: ['对话历史填充', '聊天历史填充', '会话记录填充'],
+          keywords: ['对话历史', '聊天历史', '会话记录'],
         },
         {
           name: 'forum-filled',
-          keywords: ['论坛填充', '讨论区填充', '社区论坛填充'],
+          keywords: ['论坛', '讨论区', '社区论坛'],
         },
         {
           name: 'mentioned-filled',
-          keywords: ['提及填充', '@提及填充', '提到填充'],
+          keywords: ['提及', '@提及', '提到'],
         },
         {
           name: 'questionnaire-double-filled',
-          keywords: ['问卷双份', '双份问卷'],
+          keywords: ['问答'],
         },
         {
           name: 'questionnaire-filled',
@@ -1919,11 +1903,11 @@ export const manifest = {
         },
         {
           name: 'tips-double-filled',
-          keywords: ['提示双份', '提示双重'],
+          keywords: ['提示'],
         },
         {
           name: 'tips-filled',
-          keywords: ['提示', '小费'],
+          keywords: ['提示'],
         },
       ],
     },
@@ -1941,7 +1925,7 @@ export const manifest = {
         },
         {
           name: 'book-unknown-filled',
-          keywords: ['书未知', '未知之书'],
+          keywords: ['未知', '书'],
         },
         {
           name: 'catalog-filled',
@@ -1973,7 +1957,7 @@ export const manifest = {
         },
         {
           name: 'discount-list-filled',
-          keywords: ['折扣列表填充', '优惠清单填充', '折扣目录填充'],
+          keywords: ['折扣列表', '优惠清单', '折扣目录'],
         },
         {
           name: 'file-1-filled',
@@ -1981,11 +1965,11 @@ export const manifest = {
         },
         {
           name: 'file-add-1-filled',
-          keywords: ['文件添加', '添加文件'],
+          keywords: ['添加文件'],
         },
         {
           name: 'file-add-filled',
-          keywords: ['文件添加', '添加文件'],
+          keywords: ['添加文件'],
         },
         {
           name: 'file-blocked-filled',
@@ -2005,7 +1989,7 @@ export const manifest = {
         },
         {
           name: 'file-csv-filled',
-          keywords: ['CSV文件填充', '表格文件填充', 'CSV文档填充'],
+          keywords: ['CSV文件', '表格文件', 'CSV文档'],
         },
         {
           name: 'file-download-filled',
@@ -2013,7 +1997,7 @@ export const manifest = {
         },
         {
           name: 'file-excel-filled',
-          keywords: ['文件', '电子表格', '表格文件'],
+          keywords: ['电子表格', 'Excel文件', 'Excel表格'],
         },
         {
           name: 'file-export-filled',
@@ -2021,7 +2005,7 @@ export const manifest = {
         },
         {
           name: 'file-filled',
-          keywords: ['文件', '档案'],
+          keywords: ['文件'],
         },
         {
           name: 'file-icon-filled',
@@ -2037,7 +2021,7 @@ export const manifest = {
         },
         {
           name: 'file-json-filled',
-          keywords: ['JSON文件填充', '数据文件填充', 'JSON文档填充'],
+          keywords: ['JSON文件', '数据文件', 'JSON文档'],
         },
         {
           name: 'file-locked-filled',
@@ -2045,11 +2029,11 @@ export const manifest = {
         },
         {
           name: 'file-markdown-filled',
-          keywords: ['Markdown文件填充', '标记文件填充', 'Markdown文档填充'],
+          keywords: ['Markdown文件', '标记文件', 'Markdown文档'],
         },
         {
           name: 'file-minus-filled',
-          keywords: ['文件减一', '文件移除一个'],
+          keywords: ['移除文件', '删除文件'],
         },
         {
           name: 'file-music-filled',
@@ -2069,11 +2053,11 @@ export const manifest = {
         },
         {
           name: 'file-pdf-filled',
-          keywords: ['文件-PDF', 'PDF文件'],
+          keywords: ['PDF文件', 'PDF文档'],
         },
         {
           name: 'file-powerpoint-filled',
-          keywords: ['文件', 'PowerPoint', '演示文稿'],
+          keywords: ['PowerPoint文件', 'PPT文件', '演示文稿', '幻灯片'],
         },
         {
           name: 'file-safety-filled',
@@ -2093,7 +2077,7 @@ export const manifest = {
         },
         {
           name: 'file-transmit-double-filled',
-          keywords: ['文件传输双重', '文件传输双份'],
+          keywords: ['互传', '文件传输'],
         },
         {
           name: 'file-transmit-filled',
@@ -2101,7 +2085,7 @@ export const manifest = {
         },
         {
           name: 'file-txt-filled',
-          keywords: ['文本文件填充', 'TXT文件填充', '纯文本文件填充'],
+          keywords: ['文本文件', 'TXT文件', '纯文本文件'],
         },
         {
           name: 'file-unknown-filled',
@@ -2113,11 +2097,11 @@ export const manifest = {
         },
         {
           name: 'file-word-filled',
-          keywords: ['文件词', 'word 文件'],
+          keywords: ['Word文件', 'Word文档'],
         },
         {
           name: 'file-yaml-filled',
-          keywords: ['YAML文件填充', '配置文件填充', 'YAML文档填充'],
+          keywords: ['YAML文件', '配置文件', 'YAML文档'],
         },
         {
           name: 'file-zip-filled',
@@ -2129,11 +2113,11 @@ export const manifest = {
         },
         {
           name: 'folder-add-1-filled',
-          keywords: ['添加文件夹', '文件夹添加'],
+          keywords: ['添加文件夹'],
         },
         {
           name: 'folder-add-filled',
-          keywords: ['添加文件夹', '添加快捷方式到文件夹'],
+          keywords: ['添加文件夹'],
         },
         {
           name: 'folder-blocked-filled',
@@ -2149,7 +2133,7 @@ export const manifest = {
         },
         {
           name: 'folder-filled',
-          keywords: ['文件夹', '档案夹'],
+          keywords: ['文件夹'],
         },
         {
           name: 'folder-import-filled',
@@ -2161,7 +2145,7 @@ export const manifest = {
         },
         {
           name: 'folder-minus-filled',
-          keywords: ['文件夹减一', '减一文件夹'],
+          keywords: ['移除文件夹', '删除文件夹'],
         },
         {
           name: 'folder-move-filled',
@@ -2169,7 +2153,7 @@ export const manifest = {
         },
         {
           name: 'folder-off-filled',
-          keywords: ['文件夹关闭', '文件夹取消'],
+          keywords: ['禁用文件夹'],
         },
         {
           name: 'folder-open-1-filled',
@@ -2201,11 +2185,11 @@ export const manifest = {
         },
         {
           name: 'hd-filled',
-          keywords: ['高清', '高清晰度'],
+          keywords: ['高清'],
         },
         {
           name: 'media-library-filled',
-          keywords: ['媒体库', '媒体资料库'],
+          keywords: ['媒体库'],
         },
         {
           name: 'music-1-filled',
@@ -2221,7 +2205,7 @@ export const manifest = {
         },
         {
           name: 'rename-filled',
-          keywords: ['重命名填充', '改名填充', '重新命名填充'],
+          keywords: ['重命名', '改名', '重新命名'],
         },
         {
           name: 'screen-4k-filled',
@@ -2229,7 +2213,7 @@ export const manifest = {
         },
         {
           name: 'subtitle-filled',
-          keywords: ['字幕', '字幕翻译'],
+          keywords: ['字幕'],
         },
         {
           name: 'task-1-filled',
@@ -2237,19 +2221,19 @@ export const manifest = {
         },
         {
           name: 'task-add-filled',
-          keywords: ['任务添加', '添加任务'],
+          keywords: ['添加任务'],
         },
         {
           name: 'task-checked-filled',
-          keywords: ['任务完成', '任务检查'],
+          keywords: ['任务完成'],
         },
         {
           name: 'task-double-filled',
-          keywords: ['任务加倍', '工作量翻倍'],
+          keywords: ['两个任务'],
         },
         {
           name: 'task-error-filled',
-          keywords: ['任务错误', '任务出错'],
+          keywords: ['任务错误', '任务出错', '任务失败'],
         },
         {
           name: 'task-filled',
@@ -2343,7 +2327,7 @@ export const manifest = {
         },
         {
           name: 'backtop-rectangle-filled',
-          keywords: ['后顶矩形', '后部矩形'],
+          keywords: ['回到顶部', '返回顶部'],
         },
         {
           name: 'chevron-down-circle-filled',
@@ -2393,11 +2377,11 @@ export const manifest = {
         },
         {
           name: 'education-filled',
-          keywords: ['教育', '教育体制'],
+          keywords: ['教育'],
         },
         {
           name: 'flag-4-filled',
-          keywords: ['国旗', '国徽'],
+          keywords: ['旗帜', '旗子'],
         },
         {
           name: 'personal-information-filled',
@@ -2405,11 +2389,11 @@ export const manifest = {
         },
         {
           name: 'user-1-filled',
-          keywords: ['用户', '顾客'],
+          keywords: ['用户'],
         },
         {
           name: 'user-add-filled',
-          keywords: ['添加用户', '增加用户'],
+          keywords: ['添加用户'],
         },
         {
           name: 'user-arrow-down-filled',
@@ -2441,11 +2425,11 @@ export const manifest = {
         },
         {
           name: 'user-checked-1-filled',
-          keywords: ['用户已勾选', '用户已检查'],
+          keywords: ['用户已勾选', '用户已通过'],
         },
         {
           name: 'user-checked-filled',
-          keywords: ['用户已勾选', '用户已检查'],
+          keywords: ['用户已勾选', '用户已通过'],
         },
         {
           name: 'user-circle-filled',
@@ -2461,7 +2445,7 @@ export const manifest = {
         },
         {
           name: 'user-filled',
-          keywords: ['用户', '顾客'],
+          keywords: ['用户'],
         },
         {
           name: 'user-invisible-filled',
@@ -2477,7 +2461,7 @@ export const manifest = {
         },
         {
           name: 'user-marked-filled',
-          keywords: ['用户标记', '用户标注'],
+          keywords: ['用户标记'],
         },
         {
           name: 'user-password-filled',
@@ -2533,11 +2517,11 @@ export const manifest = {
         },
         {
           name: 'usergroup-add-filled',
-          keywords: ['用户组添加', '用户群组创建'],
+          keywords: ['添加用户组'],
         },
         {
           name: 'usergroup-circle-filled',
-          keywords: ['用户组圆圈填充', '用户群组圆形填充', '用户组圈填充'],
+          keywords: ['用户组圆圈', '用户群组圆形', '用户组圈'],
         },
         {
           name: 'usergroup-clear-filled',
@@ -2563,7 +2547,7 @@ export const manifest = {
         },
         {
           name: 'calendar-filled',
-          keywords: ['日历', '月份表'],
+          keywords: ['日历', '日期'],
         },
         {
           name: 'card-filled',
@@ -2575,7 +2559,7 @@ export const manifest = {
         },
         {
           name: 'column-layout-filled',
-          keywords: ['列布局填充', '栏目布局填充', '分栏布局填充'],
+          keywords: ['列布局', '栏目布局', '分栏布局'],
         },
         {
           name: 'component-breadcrumb-filled',
@@ -2611,11 +2595,11 @@ export const manifest = {
         },
         {
           name: 'component-space-filled',
-          keywords: ['组件空间', '组件领域'],
+          keywords: ['间距'],
         },
         {
           name: 'component-steps-1-filled',
-          keywords: ['组件步骤1填充', '步骤组件1填充', '流程步骤1填充'],
+          keywords: ['组件步骤1', '步骤组件1', '流程步骤1'],
         },
         {
           name: 'component-steps-filled',
@@ -2623,11 +2607,7 @@ export const manifest = {
         },
         {
           name: 'component-stickytool-filled',
-          keywords: [
-            '组件粘性工具填充',
-            '粘性工具组件填充',
-            '便签工具组件填充',
-          ],
+          keywords: ['吸顶', '固钉'],
         },
         {
           name: 'component-switch-filled',
@@ -2643,11 +2623,11 @@ export const manifest = {
         },
         {
           name: 'form-filled',
-          keywords: ['表格', '表格形式'],
+          keywords: ['表单'],
         },
         {
           name: 'horizontal-filled',
-          keywords: ['水平线', '水平面'],
+          keywords: ['水平'],
         },
         {
           name: 'icon-filled',
@@ -2655,7 +2635,7 @@ export const manifest = {
         },
         {
           name: 'image-carousel-filled',
-          keywords: ['图片轮播填充', '图像轮播组件填充', '轮播图组件填充'],
+          keywords: ['图片轮播', '图像轮播组件', '轮播图组件'],
         },
         {
           name: 'menu-filled',
@@ -2667,7 +2647,7 @@ export const manifest = {
         },
         {
           name: 'page-tab-filled',
-          keywords: ['页面标签填充', '标签页填充', '选项卡填充'],
+          keywords: ['页面标签', '标签页', '选项卡'],
         },
         {
           name: 'scroll-bar-filled',
@@ -2679,11 +2659,11 @@ export const manifest = {
         },
         {
           name: 'tab-filled',
-          keywords: ['制表符', '表格符号'],
+          keywords: ['标签页', '选项卡'],
         },
         {
           name: 'table-2-filled',
-          keywords: ['表格', '表格形式'],
+          keywords: ['表格'],
         },
         {
           name: 'tag-filled',
@@ -2691,7 +2671,7 @@ export const manifest = {
         },
         {
           name: 'tag-state-filled',
-          keywords: ['标签状态填充', '状态标签填充', '标签状态组件填充'],
+          keywords: ['标签状态', '状态标签', '标签状态组件'],
         },
         {
           name: 'typography-filled',
@@ -2699,7 +2679,7 @@ export const manifest = {
         },
         {
           name: 'vertical-filled',
-          keywords: ['垂直的', '竖直的'],
+          keywords: ['垂直'],
         },
       ],
     },
@@ -2721,7 +2701,7 @@ export const manifest = {
         },
         {
           name: 'check-rectangle-filled',
-          keywords: ['检查矩形', '校验矩形'],
+          keywords: ['勾选', '复选框', '方框对勾'],
         },
         {
           name: 'control-platform-filled',
@@ -2737,11 +2717,11 @@ export const manifest = {
         },
         {
           name: 'filter-filled',
-          keywords: ['过滤', '筛选'],
+          keywords: ['筛选', '过滤', '漏斗'],
         },
         {
           name: 'filter-off-filled',
-          keywords: ['过滤关闭', '过滤掉'],
+          keywords: ['取消筛选'],
         },
         {
           name: 'filter-sort-filled',
@@ -2753,15 +2733,15 @@ export const manifest = {
         },
         {
           name: 'hourglass-filled',
-          keywords: ['沙漏', '时计'],
+          keywords: ['沙漏'],
         },
         {
           name: 'mail-filled',
-          keywords: ['邮件', '邮件通讯'],
+          keywords: ['邮件', '信封', '邮箱'],
         },
         {
           name: 'minus-rectangle-filled',
-          keywords: ['负矩形', '减矩形'],
+          keywords: ['减号'],
         },
         {
           name: 'queue-filled',
@@ -2857,7 +2837,7 @@ export const manifest = {
         },
         {
           name: 'web-filled',
-          keywords: ['网页填充', '网站填充', '网络填充'],
+          keywords: ['网页', '网站', '网络'],
         },
       ],
     },
@@ -2867,11 +2847,11 @@ export const manifest = {
       icons: [
         {
           name: 'check-circle-filled',
-          keywords: ['圆圈复选', '勾选圆圈'],
+          keywords: ['成功', '勾选'],
         },
         {
           name: 'close-circle-filled',
-          keywords: ['闭环', '闭路'],
+          keywords: ['关闭', '失败', '叉号'],
         },
         {
           name: 'close-octagon-filled',
@@ -2883,27 +2863,27 @@ export const manifest = {
         },
         {
           name: 'error-circle-filled',
-          keywords: ['错误圆圈', '错误圈'],
+          keywords: ['错误圆圈', '圆形感叹号'],
         },
         {
           name: 'error-triangle-filled',
-          keywords: ['错误三角形', '错误三角'],
+          keywords: ['错误三角形', '警告', '警示', '感叹号'],
         },
         {
           name: 'help-circle-filled',
-          keywords: ['帮助圈', '支援圈'],
+          keywords: ['帮助', '圆形问号'],
         },
         {
           name: 'info-circle-filled',
-          keywords: ['信息圈', '资讯圈'],
+          keywords: ['信息'],
         },
         {
           name: 'minus-circle-filled',
-          keywords: ['负圈', '减圆'],
+          keywords: ['减号'],
         },
         {
           name: 'notification-add-filled',
-          keywords: ['通知添加', '添加通知', '铃铛'],
+          keywords: ['添加通知'],
         },
         {
           name: 'notification-error-filled',
@@ -2911,7 +2891,7 @@ export const manifest = {
         },
         {
           name: 'notification-filled',
-          keywords: ['通知', '通报', '铃铛'],
+          keywords: ['通知', '铃铛'],
         },
         {
           name: 'shield-error-filled',
@@ -2919,7 +2899,7 @@ export const manifest = {
         },
         {
           name: 'time-filled',
-          keywords: ['时光', '时间'],
+          keywords: ['时间', '时钟'],
         },
         {
           name: 'no-result-filled',
@@ -2941,7 +2921,7 @@ export const manifest = {
         },
         {
           name: 'bad-laugh-filled',
-          keywords: [],
+          keywords: ['坏笑'],
         },
         {
           name: 'calm-1-filled',
@@ -2973,7 +2953,7 @@ export const manifest = {
         },
         {
           name: 'depressed-filled',
-          keywords: ['沮丧的', '情绪低落的'],
+          keywords: ['沮丧', '难过'],
         },
         {
           name: 'despise-filled',
@@ -2985,7 +2965,7 @@ export const manifest = {
         },
         {
           name: 'doge-filled',
-          keywords: ['狗狗', '狗的'],
+          keywords: ['狗', '柴犬'],
         },
         {
           name: 'emo-emotional-filled',
@@ -2993,11 +2973,11 @@ export const manifest = {
         },
         {
           name: 'excited-1-filled',
-          keywords: ['激动的', '兴奋的'],
+          keywords: ['激动', '兴奋'],
         },
         {
           name: 'excited-filled',
-          keywords: ['激动的', '兴奋的'],
+          keywords: ['激动', '兴奋'],
         },
         {
           name: 'feel-at-ease-filled',
@@ -3005,7 +2985,7 @@ export const manifest = {
         },
         {
           name: 'ferocious-filled',
-          keywords: ['凶猛的', '激烈的'],
+          keywords: ['凶', '生气'],
         },
         {
           name: 'flip-smiling-face-filled',
@@ -3021,7 +3001,7 @@ export const manifest = {
         },
         {
           name: 'joyful-filled',
-          keywords: ['欢乐的', '快乐的'],
+          keywords: ['开心', '快乐'],
         },
         {
           name: 'look-around-filled',
@@ -3029,7 +3009,7 @@ export const manifest = {
         },
         {
           name: 'no-expression-filled',
-          keywords: ['无表达式', '不表达式'],
+          keywords: ['无表情'],
         },
         {
           name: 'open-mouth-filled',
@@ -3037,11 +3017,11 @@ export const manifest = {
         },
         {
           name: 'pout-filled',
-          keywords: ['噘嘴', '嘟囔'],
+          keywords: ['嘟嘴'],
         },
         {
           name: 'roast-filled',
-          keywords: ['烤', '烧烤'],
+          keywords: ['吐槽'],
         },
         {
           name: 'serenity-filled',
@@ -3049,11 +3029,11 @@ export const manifest = {
         },
         {
           name: 'shutup-filled',
-          keywords: ['闭嘴', '别说话'],
+          keywords: ['闭嘴'],
         },
         {
           name: 'sinister-smile-filled',
-          keywords: ['邪恶的微笑', '阴险的笑容'],
+          keywords: ['坏笑', '阴险'],
         },
         {
           name: 'sleep-filled',
@@ -3097,7 +3077,7 @@ export const manifest = {
         },
         {
           name: 'uncomfortable-2-filled',
-          keywords: ['不舒适的', '不自在的'],
+          keywords: ['不舒服'],
         },
         {
           name: 'uncomfortable-filled',
@@ -3117,7 +3097,7 @@ export const manifest = {
         },
         {
           name: 'wry-smile-filled',
-          keywords: ['歪嘴笑', '嘴角上扬'],
+          keywords: ['歪嘴笑'],
         },
       ],
     },
@@ -3135,7 +3115,7 @@ export const manifest = {
         },
         {
           name: 'alarm-add-filled',
-          keywords: ['添加闹钟', '增加闹钟'],
+          keywords: ['添加闹钟'],
         },
         {
           name: 'alarm-filled',
@@ -3143,7 +3123,7 @@ export const manifest = {
         },
         {
           name: 'alarm-off-filled',
-          keywords: ['闹钟关闭', '取消闹钟'],
+          keywords: ['关闭闹钟'],
         },
         {
           name: 'analytics-filled',
@@ -3155,23 +3135,23 @@ export const manifest = {
         },
         {
           name: 'assignment-checked-filled',
-          keywords: ['作业检查', '任务核对'],
+          keywords: ['任务已完成', '任务完成'],
         },
         {
           name: 'assignment-code-filled',
-          keywords: ['作业代码', '分配代码'],
+          keywords: ['代码'],
         },
         {
           name: 'assignment-error-filled',
-          keywords: ['作业错误', '分配错误'],
+          keywords: ['出错'],
         },
         {
           name: 'assignment-filled',
-          keywords: ['作业', '分配任务'],
+          keywords: ['任务', '清单'],
         },
         {
           name: 'assignment-user-filled',
-          keywords: ['作业用户', '分配用户'],
+          keywords: ['分配任务', '任务负责人'],
         },
         {
           name: 'backup-filled',
@@ -3179,19 +3159,19 @@ export const manifest = {
         },
         {
           name: 'book-filled',
-          keywords: ['书', '书籍'],
+          keywords: ['书'],
         },
         {
           name: 'bookmark-add-filled',
-          keywords: ['书签添加', '添加书签'],
+          keywords: ['添加书签', '收藏'],
         },
         {
           name: 'bookmark-checked-filled',
-          keywords: ['已标记为已读', '已加书签'],
+          keywords: ['已收藏', '已加书签'],
         },
         {
           name: 'bookmark-double-filled',
-          keywords: ['书签双重', '双重书签'],
+          keywords: ['两个书签'],
         },
         {
           name: 'bookmark-filled',
@@ -3199,11 +3179,11 @@ export const manifest = {
         },
         {
           name: 'bookmark-minus-filled',
-          keywords: ['书签减一', '书签减号'],
+          keywords: ['取消收藏', '移除书签'],
         },
         {
           name: 'browse-filled',
-          keywords: ['浏览', '浏览网页'],
+          keywords: ['浏览', '查看', '眼睛', '显示密码'],
         },
         {
           name: 'browse-gallery-filled',
@@ -3211,7 +3191,7 @@ export const manifest = {
         },
         {
           name: 'browse-off-filled',
-          keywords: ['浏览关闭', '浏览退出'],
+          keywords: ['隐藏密码', '眼睛'],
         },
         {
           name: 'bug-report-filled',
@@ -3219,15 +3199,15 @@ export const manifest = {
         },
         {
           name: 'calendar-1-filled',
-          keywords: ['日历', '月份表'],
+          keywords: ['日历', '日期'],
         },
         {
           name: 'calendar-2-filled',
-          keywords: ['日历', '时间表'],
+          keywords: ['日历', '日期'],
         },
         {
           name: 'calendar-3-filled',
-          keywords: ['日历填充', '日程表填充', '时间表填充'],
+          keywords: ['日历', '日程'],
         },
         {
           name: 'calendar-edit-filled',
@@ -3239,11 +3219,11 @@ export const manifest = {
         },
         {
           name: 'cardmembership-filled',
-          keywords: ['卡片会员资格', '会员卡资格'],
+          keywords: ['会员卡'],
         },
         {
           name: 'cart-add-filled',
-          keywords: ['购物车添加', '添加到购物车'],
+          keywords: ['加入购物车'],
         },
         {
           name: 'cart-filled',
@@ -3251,7 +3231,7 @@ export const manifest = {
         },
         {
           name: 'chart-add-filled',
-          keywords: ['图表添加', '图表新增'],
+          keywords: ['添加图表'],
         },
         {
           name: 'chart-filled',
@@ -3267,7 +3247,7 @@ export const manifest = {
         },
         {
           name: 'collection-1-filled',
-          keywords: ['收藏填充', '收集填充', '收藏夹填充'],
+          keywords: ['收藏', '收集', '收藏夹'],
         },
         {
           name: 'color-invert-filled',
@@ -3275,7 +3255,7 @@ export const manifest = {
         },
         {
           name: 'contribute-filled',
-          keywords: ['贡献填充', '奉献填充', '参与填充'],
+          keywords: ['贡献', '奉献', '参与'],
         },
         {
           name: 'copyright-filled',
@@ -3283,19 +3263,19 @@ export const manifest = {
         },
         {
           name: 'correct-filled',
-          keywords: ['正确填充', '对的填充', '准确填充'],
+          keywords: ['正确', '对的', '准确'],
         },
         {
           name: 'creditcard-add-filled',
-          keywords: ['信用卡添加', '添加信用卡'],
+          keywords: ['添加信用卡'],
         },
         {
           name: 'creditcard-filled',
-          keywords: ['信用卡', '信用卡通'],
+          keywords: ['信用卡'],
         },
         {
           name: 'creditcard-off-filled',
-          keywords: ['信用卡关闭', '信用卡停用'],
+          keywords: ['停用信用卡'],
         },
         {
           name: 'dashboard-1-filled',
@@ -3303,19 +3283,19 @@ export const manifest = {
         },
         {
           name: 'delete-1-filled',
-          keywords: ['删除', '删去', '垃圾桶'],
+          keywords: ['删除', '垃圾桶'],
         },
         {
           name: 'delete-filled',
-          keywords: ['删除', '删去', '垃圾桶'],
+          keywords: ['删除', '垃圾桶'],
         },
         {
           name: 'edit-filled',
-          keywords: ['编辑', '校正'],
+          keywords: ['编辑', '铅笔'],
         },
         {
           name: 'edit-off-filled',
-          keywords: ['关闭编辑', '禁用编辑'],
+          keywords: ['禁止编辑', '禁用编辑', '关闭编辑'],
         },
         {
           name: 'explore-filled',
@@ -3323,7 +3303,7 @@ export const manifest = {
         },
         {
           name: 'explore-off-filled',
-          keywords: ['探索关闭', '探索离线'],
+          keywords: ['关闭导航'],
         },
         {
           name: 'extension-filled',
@@ -3331,7 +3311,7 @@ export const manifest = {
         },
         {
           name: 'extension-off-filled',
-          keywords: ['扩展关闭', '扩展禁用'],
+          keywords: ['禁用插件'],
         },
         {
           name: 'fact-check-filled',
@@ -3351,15 +3331,15 @@ export const manifest = {
         },
         {
           name: 'flag-2-filled',
-          keywords: ['国旗', '旗帜'],
+          keywords: ['旗帜', '旗子'],
         },
         {
           name: 'flag-3-filled',
-          keywords: ['国旗', '旗帜'],
+          keywords: ['旗帜', '旗子'],
         },
         {
           name: 'flag-filled',
-          keywords: ['国旗', '国徽'],
+          keywords: ['旗帜', '旗子'],
         },
         {
           name: 'flight-landing-filled',
@@ -3379,11 +3359,11 @@ export const manifest = {
         },
         {
           name: 'gift-filled',
-          keywords: ['礼物', '赠品'],
+          keywords: ['礼物'],
         },
         {
           name: 'grid-add-filled',
-          keywords: ['网格添加', '网格新增'],
+          keywords: ['添加网格', '网格添加'],
         },
         {
           name: 'grid-view-filled',
@@ -3391,23 +3371,23 @@ export const manifest = {
         },
         {
           name: 'heart-filled',
-          keywords: ['心情', '心脏'],
+          keywords: ['喜欢', '爱心', '心'],
         },
         {
           name: 'help-rectangle-filled',
-          keywords: ['帮助矩形', '辅助矩形'],
+          keywords: ['帮助', '方框问号'],
         },
         {
           name: 'high-level-filled',
-          keywords: ['高级填充', '高层填充', '高水平填充'],
+          keywords: ['高级', '高层', '高水平'],
         },
         {
           name: 'home-filled',
-          keywords: ['家园', '家乡'],
+          keywords: ['首页', '主页', '房子'],
         },
         {
           name: 'https-filled',
-          keywords: ['超文本传输协议', '安全超文本传输协议'],
+          keywords: ['HTTPS'],
         },
         {
           name: 'install-desktop-filled',
@@ -3419,7 +3399,7 @@ export const manifest = {
         },
         {
           name: 'institution-checked-filled',
-          keywords: ['机构审核', '机构核查'],
+          keywords: ['已审核'],
         },
         {
           name: 'institution-filled',
@@ -3427,11 +3407,11 @@ export const manifest = {
         },
         {
           name: 'internet-filled',
-          keywords: ['因特网', '互联网'],
+          keywords: ['互联网'],
         },
         {
           name: 'key-filled',
-          keywords: ['密钥', '密钥信息'],
+          keywords: ['钥匙', '密钥'],
         },
         {
           name: 'leaderboard-filled',
@@ -3439,11 +3419,11 @@ export const manifest = {
         },
         {
           name: 'lightbulb-circle-filled',
-          keywords: ['电灯泡,圆形', '电球', '灯泡', '圈形'],
+          keywords: ['灯泡'],
         },
         {
           name: 'lightbulb-filled',
-          keywords: ['电灯泡', '灯泡'],
+          keywords: ['灯泡'],
         },
         {
           name: 'lighting-circle-filled',
@@ -3455,15 +3435,15 @@ export const manifest = {
         },
         {
           name: 'lock-checked-filled',
-          keywords: ['锁定检查填充', '锁已验证填充', '锁定确认填充'],
+          keywords: ['已验证'],
         },
         {
           name: 'lock-off-filled',
-          keywords: ['锁定关闭', '封锁关闭'],
+          keywords: ['解锁'],
         },
         {
           name: 'lock-on-filled',
-          keywords: ['锁定', '开锁'],
+          keywords: ['锁定'],
         },
         {
           name: 'lock-time-filled',
@@ -3487,7 +3467,7 @@ export const manifest = {
         },
         {
           name: 'mode-embedding-filled',
-          keywords: ['嵌入模式填充', '嵌入式模式填充', '内嵌模式填充'],
+          keywords: ['嵌入模式', '嵌入式模式', '内嵌模式'],
         },
         {
           name: 'module-filled',
@@ -3495,7 +3475,7 @@ export const manifest = {
         },
         {
           name: 'money-filled',
-          keywords: ['资金', '财富'],
+          keywords: ['钱'],
         },
         {
           name: 'notification-circle-filled',
@@ -3507,23 +3487,23 @@ export const manifest = {
         },
         {
           name: 'page-included-filled',
-          keywords: ['页面包含填充', '包含页面填充', '页面嵌入填充'],
+          keywords: ['页面包含', '包含页面', '页面嵌入'],
         },
         {
           name: 'pending-filled',
-          keywords: ['待处理', '待决'],
+          keywords: ['待处理'],
         },
         {
           name: 'print-filled',
-          keywords: ['打印', '输出'],
+          keywords: ['打印'],
         },
         {
           name: 'rocket-filled',
-          keywords: ['火箭', '航天器'],
+          keywords: ['火箭'],
         },
         {
           name: 'saving-pot-filled',
-          keywords: ['储蓄罐'],
+          keywords: ['存钱罐'],
         },
         {
           name: 'search-error-filled',
@@ -3531,11 +3511,11 @@ export const manifest = {
         },
         {
           name: 'search-filled',
-          keywords: ['搜索', '搜寻'],
+          keywords: ['搜索', '查找', '放大镜'],
         },
         {
           name: 'secured-filled',
-          keywords: ['已保护', '已安全', '已加密', '盾牌'],
+          keywords: ['安全', '盾牌'],
         },
         {
           name: 'send-1-filled',
@@ -3555,11 +3535,11 @@ export const manifest = {
         },
         {
           name: 'setting-1-filled',
-          keywords: ['设置', '配置'],
+          keywords: ['设置', '配置', '齿轮'],
         },
         {
           name: 'setting-filled',
-          keywords: ['设置', '配置'],
+          keywords: ['设置', '配置', '齿轮'],
         },
         {
           name: 'shop-filled',
@@ -3567,11 +3547,11 @@ export const manifest = {
         },
         {
           name: 'star-1-filled',
-          keywords: ['星星', '加星标', '收藏'],
+          keywords: ['收藏', '星标'],
         },
         {
           name: 'star-filled',
-          keywords: ['星星', '星星们'],
+          keywords: ['星星', '收藏'],
         },
         {
           name: 'sticky-note-filled',
@@ -3595,7 +3575,7 @@ export const manifest = {
         },
         {
           name: 'thumb-down-filled',
-          keywords: ['点赞', '点踩'],
+          keywords: ['点踩', '不喜欢'],
         },
         {
           name: 'thumb-up-filled',
@@ -3611,11 +3591,11 @@ export const manifest = {
         },
         {
           name: 'vehicle-filled',
-          keywords: ['车辆', '轿车'],
+          keywords: ['汽车'],
         },
         {
           name: 'verified-filled',
-          keywords: ['验证过的', '已核实的'],
+          keywords: ['已验证', '认证'],
         },
         {
           name: 'view-agenda-filled',
@@ -3627,7 +3607,7 @@ export const manifest = {
         },
         {
           name: 'wallet-filled',
-          keywords: ['皮夹', '钱包'],
+          keywords: ['钱包'],
         },
         {
           name: 'wealth-1-filled',
@@ -3635,27 +3615,27 @@ export const manifest = {
         },
         {
           name: 'wealth-filled',
-          keywords: ['财富', '财产'],
+          keywords: ['财富'],
         },
         {
           name: 'work-filled',
-          keywords: ['工作', '作业'],
+          keywords: ['工作', '公文包'],
         },
         {
           name: 'work-history-filled',
-          keywords: ['工作经历', '工作历程'],
+          keywords: ['工作记录'],
         },
         {
           name: 'work-off-filled',
-          keywords: ['工作休息', '休息工作'],
+          keywords: ['下班'],
         },
         {
           name: 'zoom-in-filled',
-          keywords: ['放大', '放大视野'],
+          keywords: ['放大'],
         },
         {
           name: 'zoom-out-filled',
-          keywords: ['缩小', '缩小尺寸'],
+          keywords: ['缩小'],
         },
       ],
     },
@@ -3665,7 +3645,7 @@ export const manifest = {
       icons: [
         {
           name: 'airplay-wave-filled',
-          keywords: ['AirPlay波形', 'AirPlay声波'],
+          keywords: ['投屏'],
         },
         {
           name: 'audio-filled',
@@ -3673,11 +3653,11 @@ export const manifest = {
         },
         {
           name: 'automation-filled',
-          keywords: ['自动化填充', '自动化系统填充', '自动控制填充'],
+          keywords: ['自动化', '自动化系统', '自动控制'],
         },
         {
           name: 'battery-add-filled',
-          keywords: ['电池添加', '添加电池'],
+          keywords: ['添加电池'],
         },
         {
           name: 'battery-charging-filled',
@@ -3685,7 +3665,7 @@ export const manifest = {
         },
         {
           name: 'battery-filled',
-          keywords: ['电池', '电池组'],
+          keywords: ['电池'],
         },
         {
           name: 'battery-low-filled',
@@ -3697,11 +3677,11 @@ export const manifest = {
         },
         {
           name: 'call-cancel-filled',
-          keywords: ['取消呼叫', '撤销调用'],
+          keywords: ['取消呼叫', '取消电话'],
         },
         {
           name: 'call-filled',
-          keywords: ['调用', '呼叫'],
+          keywords: ['电话', '呼叫'],
         },
         {
           name: 'call-forwarded-filled',
@@ -3713,23 +3693,23 @@ export const manifest = {
         },
         {
           name: 'call-off-filled',
-          keywords: ['取消订单', '撤回订单'],
+          keywords: ['挂断', '取消通话'],
         },
         {
           name: 'camera-filled',
-          keywords: ['相机', '摄像机'],
+          keywords: ['相机', '拍照'],
         },
         {
           name: 'camera-off-filled',
-          keywords: ['相机关闭', '关闭相机'],
+          keywords: ['关闭相机'],
         },
         {
           name: 'cast-filled',
-          keywords: ['投掷', '投掷动作'],
+          keywords: ['投屏'],
         },
         {
           name: 'cpu-filled',
-          keywords: ['中央处理器', '电脑处理器'],
+          keywords: ['CPU', '处理器'],
         },
         {
           name: 'data-base-filled',
@@ -3737,7 +3717,7 @@ export const manifest = {
         },
         {
           name: 'data-checked-filled',
-          keywords: ['已检查', '已勾选'],
+          keywords: ['已勾选'],
         },
         {
           name: 'data-error-filled',
@@ -3757,7 +3737,7 @@ export const manifest = {
         },
         {
           name: 'desktop-filled',
-          keywords: ['桌面', '桌面环境'],
+          keywords: ['电脑'],
         },
         {
           name: 'device-filled',
@@ -3777,19 +3757,19 @@ export const manifest = {
         },
         {
           name: 'gps-filled',
-          keywords: ['全球定位系统', '导航系统'],
+          keywords: ['GPS', '定位'],
         },
         {
           name: 'hard-drive-filled',
-          keywords: ['硬盘驱动器', '硬盘'],
+          keywords: ['硬盘'],
         },
         {
           name: 'hotspot-wave-filled',
-          keywords: ['热点波', '热点波浪'],
+          keywords: ['热点'],
         },
         {
           name: 'install-filled',
-          keywords: ['安装', '装置'],
+          keywords: ['安装'],
         },
         {
           name: 'keyboard-filled',
@@ -3797,11 +3777,11 @@ export const manifest = {
         },
         {
           name: 'laptop-filled',
-          keywords: ['笔记本电脑', '便携式电脑'],
+          keywords: ['笔记本电脑'],
         },
         {
           name: 'mobile-filled',
-          keywords: ['移动电话', '行动电话'],
+          keywords: ['手机'],
         },
         {
           name: 'mobile-vibrate-filled',
@@ -3813,15 +3793,15 @@ export const manifest = {
         },
         {
           name: 'mode-light-filled',
-          keywords: ['模式轻型', '模式亮型'],
+          keywords: ['浅色', '明亮'],
         },
         {
           name: 'mode-preview-filled',
-          keywords: ['预览模式填充', '预览界面填充'],
+          keywords: ['预览模式', '预览界面'],
         },
         {
           name: 'mouse-filled',
-          keywords: ['鼠标', '鼠标器'],
+          keywords: ['鼠标'],
         },
         {
           name: 'phone-locked-filled',
@@ -3837,7 +3817,7 @@ export const manifest = {
         },
         {
           name: 'remote-wave-filled',
-          keywords: ['远程波动', '远程波'],
+          keywords: ['遥控'],
         },
         {
           name: 'rotate-locked-filled',
@@ -3845,11 +3825,11 @@ export const manifest = {
         },
         {
           name: 'router-wave-filled',
-          keywords: ['路由波动'],
+          keywords: ['路由器'],
         },
         {
           name: 'save-filled',
-          keywords: ['保存', '存储'],
+          keywords: ['保存'],
         },
         {
           name: 'sd-card-filled',
@@ -3857,15 +3837,15 @@ export const manifest = {
         },
         {
           name: 'sim-card-1-filled',
-          keywords: ['SIM卡', '用户身份模块卡'],
+          keywords: ['SIM卡'],
         },
         {
           name: 'sim-card-2-filled',
-          keywords: ['SIM卡', '用户身份模块卡'],
+          keywords: ['SIM卡'],
         },
         {
           name: 'sim-card-filled',
-          keywords: ['SIM卡', '用户身份模块卡'],
+          keywords: ['SIM卡'],
         },
         {
           name: 'tv-1-filled',
@@ -3885,15 +3865,15 @@ export const manifest = {
         },
         {
           name: 'usb-filled',
-          keywords: ['通用串行总线', 'USB'],
+          keywords: ['USB'],
         },
         {
           name: 'video-camera-filled',
-          keywords: ['video camera', '摄像机'],
+          keywords: ['video camera', '摄像机', '摄像头'],
         },
         {
           name: 'watch-filled',
-          keywords: ['看', '监视'],
+          keywords: ['手表'],
         },
         {
           name: 'widget-filled',
@@ -3901,7 +3881,7 @@ export const manifest = {
         },
         {
           name: 'wifi-1-filled',
-          keywords: ['无线网络', '无线互联网'],
+          keywords: ['Wi-Fi', '无线网络'],
         },
         {
           name: 'wifi-off-1-filled',
@@ -3939,7 +3919,7 @@ export const manifest = {
         },
         {
           name: 'draft-filled',
-          keywords: ['草稿填充', '草图填充', '草案填充'],
+          keywords: ['草稿', '草图', '草案'],
         },
         {
           name: 'edit-1-filled',
@@ -3951,11 +3931,11 @@ export const manifest = {
         },
         {
           name: 'fill-color-filled',
-          keywords: ['填充颜色', '着色填充'],
+          keywords: ['填充颜色', '着色'],
         },
         {
           name: 'focus-filled',
-          keywords: ['焦点', '焦点集中'],
+          keywords: ['焦点'],
         },
         {
           name: 'frame-1-filled',
@@ -3963,7 +3943,7 @@ export const manifest = {
         },
         {
           name: 'ink-filled',
-          keywords: ['墨水', '染料', '颜料'],
+          keywords: ['墨水'],
         },
         {
           name: 'layers-filled',
@@ -3979,11 +3959,11 @@ export const manifest = {
         },
         {
           name: 'mirror-filled',
-          keywords: ['镜子', '镜子的反面'],
+          keywords: ['镜像', '翻转'],
         },
         {
           name: 'mosaic-filled',
-          keywords: ['马赛克填充', '拼图填充', '镶嵌图填充'],
+          keywords: ['马赛克', '拼图', '镶嵌图'],
         },
         {
           name: 'palette-1-filled',
@@ -3995,15 +3975,15 @@ export const manifest = {
         },
         {
           name: 'pen-brush-filled',
-          keywords: ['笔刷', '毛笔'],
+          keywords: ['画笔', '毛笔'],
         },
         {
           name: 'pen-filled',
-          keywords: ['钢笔', '毛笔'],
+          keywords: ['钢笔'],
         },
         {
           name: 'pen-fluorescence-filled',
-          keywords: ['荧光笔填充', '荧光标记笔填充', '高亮笔填充'],
+          keywords: ['荧光笔', '荧光标记笔', '高亮笔'],
         },
         {
           name: 'pen-mark-filled',
@@ -4011,11 +3991,11 @@ export const manifest = {
         },
         {
           name: 'pen-quill-filled',
-          keywords: ['钢笔', '毛笔'],
+          keywords: ['羽毛笔'],
         },
         {
           name: 'placeholder-filled',
-          keywords: ['占位符填充', '占位图填充', '预留位置填充'],
+          keywords: ['占位符', '占位图'],
         },
         {
           name: 'root-list-filled',
@@ -4031,7 +4011,7 @@ export const manifest = {
         },
         {
           name: 'table-1-filled',
-          keywords: ['桌子', '餐桌'],
+          keywords: ['表格'],
         },
         {
           name: 'textbox-filled',
@@ -4049,7 +4029,7 @@ export const manifest = {
       icons: [
         {
           name: 'apple-filled',
-          keywords: ['苹果', '苹果公司'],
+          keywords: ['苹果'],
         },
         {
           name: 'bamboo-shoot-filled',
@@ -4093,7 +4073,7 @@ export const manifest = {
         },
         {
           name: 'candy-filled',
-          keywords: ['糖果', '甜蜜', '甜美的食品'],
+          keywords: ['糖果'],
         },
         {
           name: 'cheese-filled',
@@ -4101,11 +4081,11 @@ export const manifest = {
         },
         {
           name: 'cherry-filled',
-          keywords: ['樱桃', '樱桃树'],
+          keywords: ['樱桃'],
         },
         {
           name: 'chili-filled',
-          keywords: ['辣椒', '辣椒酱'],
+          keywords: ['辣椒'],
         },
         {
           name: 'chinese-cabbage-filled',
@@ -4121,11 +4101,11 @@ export const manifest = {
         },
         {
           name: 'drink-filled',
-          keywords: ['喝酒', '饮品'],
+          keywords: ['饮料'],
         },
         {
           name: 'drumstick-filled',
-          keywords: ['鼓棒', '鼓槌'],
+          keywords: ['鸡腿'],
         },
         {
           name: 'eggplant-filled',
@@ -4137,7 +4117,7 @@ export const manifest = {
         },
         {
           name: 'fries-filled',
-          keywords: ['薯片', '炸薯条'],
+          keywords: ['薯条', '炸薯条'],
         },
         {
           name: 'garlic-filled',
@@ -4145,7 +4125,7 @@ export const manifest = {
         },
         {
           name: 'grape-filled',
-          keywords: ['葡萄', '葡萄园'],
+          keywords: ['葡萄'],
         },
         {
           name: 'hamburger-filled',
@@ -4153,11 +4133,11 @@ export const manifest = {
         },
         {
           name: 'ice-cream-filled',
-          keywords: ['冰淇淋', '冰琪淋', '冰激凌'],
+          keywords: ['冰淇淋'],
         },
         {
           name: 'lemon-filled',
-          keywords: ['柠檬', '柠檬水'],
+          keywords: ['柠檬'],
         },
         {
           name: 'lemon-slice-filled',
@@ -4165,7 +4145,7 @@ export const manifest = {
         },
         {
           name: 'liquor-filled',
-          keywords: ['酒', '酒精饮料'],
+          keywords: ['酒'],
         },
         {
           name: 'meat-pepper-filled',
@@ -4173,15 +4153,15 @@ export const manifest = {
         },
         {
           name: 'milk-filled',
-          keywords: ['牛奶', '乳制品'],
+          keywords: ['牛奶'],
         },
         {
           name: 'mushroom-1-filled',
-          keywords: ['蘑菇', '蕈类'],
+          keywords: ['蘑菇'],
         },
         {
           name: 'mushroom-filled',
-          keywords: ['蘑菇', '蕈类'],
+          keywords: ['蘑菇'],
         },
         {
           name: 'noodle-filled',
@@ -4189,11 +4169,11 @@ export const manifest = {
         },
         {
           name: 'nut-filled',
-          keywords: ['坚果', '坚果类'],
+          keywords: ['坚果'],
         },
         {
           name: 'pea-filled',
-          keywords: ['豌豆', '豌豆属'],
+          keywords: ['豌豆'],
         },
         {
           name: 'peach-filled',
@@ -4201,7 +4181,7 @@ export const manifest = {
         },
         {
           name: 'pear-filled',
-          keywords: ['梨', '梨花'],
+          keywords: ['梨'],
         },
         {
           name: 'popsicle-filled',
@@ -4209,7 +4189,7 @@ export const manifest = {
         },
         {
           name: 'pumpkin-filled',
-          keywords: ['南瓜', '南瓜派'],
+          keywords: ['南瓜'],
         },
         {
           name: 'radish-filled',
@@ -4217,27 +4197,27 @@ export const manifest = {
         },
         {
           name: 'rice-ball-filled',
-          keywords: ['饭团', '米饭球'],
+          keywords: ['饭团'],
         },
         {
           name: 'rice-filled',
-          keywords: ['米', '大米'],
+          keywords: ['米饭'],
         },
         {
           name: 'sandwich-filled',
-          keywords: ['夹心面包', '三明治'],
+          keywords: ['三明治'],
         },
         {
           name: 'sausage-filled',
-          keywords: ['腊肠', '香肠'],
+          keywords: ['香肠'],
         },
         {
           name: 'shrimp-filled',
-          keywords: ['虾', '虾仁'],
+          keywords: ['虾'],
         },
         {
           name: 'tangerinr-filled',
-          keywords: ['丹吉尔', '坦吉尔'],
+          keywords: ['橘子', '柑橘'],
         },
         {
           name: 'tea-filled',
@@ -4245,11 +4225,11 @@ export const manifest = {
         },
         {
           name: 'tomato-filled',
-          keywords: ['番茄', '番茄酱'],
+          keywords: ['番茄', '西红柿'],
         },
         {
           name: 'watermelon-filled',
-          keywords: ['西瓜', '水瓜'],
+          keywords: ['西瓜'],
         },
       ],
     },
@@ -4264,15 +4244,15 @@ export const manifest = {
       icons: [
         {
           name: 'logo-adobe-illustrate',
-          keywords: ['Adobe Illustrator的logo', 'Adobe标志Illustrator'],
+          keywords: ['Illustrator'],
         },
         {
           name: 'logo-adobe-lightroom',
-          keywords: ['Adobe Lightroom 标志', 'Adobe Lightroom徽标'],
+          keywords: ['Lightroom'],
         },
         {
           name: 'logo-adobe-photoshop',
-          keywords: ['Adobe Photoshop的logo', 'Adobe Photoshop的标志', 'ps'],
+          keywords: ['Photoshop', 'PS'],
         },
         {
           name: 'logo-alipay',
@@ -4280,23 +4260,23 @@ export const manifest = {
         },
         {
           name: 'logo-android',
-          keywords: ['安卓标志', 'Android Logo'],
+          keywords: ['Android', '安卓'],
         },
         {
           name: 'logo-apple',
-          keywords: ['苹果标志', '苹果公司徽标'],
+          keywords: ['Apple', '苹果'],
         },
         {
           name: 'logo-behance',
-          keywords: ['logo-behance', '标志 Behance'],
+          keywords: ['Behance'],
         },
         {
           name: 'logo-chrome',
-          keywords: ['谷歌浏览器标志', '谷歌Chrome标识'],
+          keywords: ['Chrome', '谷歌浏览器'],
         },
         {
           name: 'logo-cinema4d',
-          keywords: ['logo 电影4d', '标志Cinema4D'],
+          keywords: ['Cinema4D'],
         },
         {
           name: 'logo-cnb',
@@ -4304,11 +4284,11 @@ export const manifest = {
         },
         {
           name: 'logo-codepen',
-          keywords: ['代码之盾', '标志设计'],
+          keywords: ['CodePen'],
         },
         {
           name: 'logo-codesandbox',
-          keywords: ['代码沙盒标志', '标志代码沙盒'],
+          keywords: ['CodeSandbox'],
         },
         {
           name: 'logo-codesign',
@@ -4316,47 +4296,47 @@ export const manifest = {
         },
         {
           name: 'logo-dribbble',
-          keywords: ['logo设计', 'Dribbble作品'],
+          keywords: ['Dribbble'],
         },
         {
           name: 'logo-facebook',
-          keywords: ['脸书标志', 'Facebook标志', '脸谱网徽标', 'Facebook图标'],
+          keywords: ['Facebook'],
         },
         {
           name: 'logo-figma',
-          keywords: ['logo设计', 'Figma制作'],
+          keywords: ['Figma'],
         },
         {
           name: 'logo-framer',
-          keywords: ['logo设计', '框架制作'],
+          keywords: ['Framer'],
         },
         {
           name: 'logo-github',
-          keywords: [],
+          keywords: ['GitHub'],
         },
         {
           name: 'logo-gitlab',
-          keywords: ['标志-GitLab', '徽标-GitLab'],
+          keywords: ['GitLab'],
         },
         {
           name: 'logo-hiflow',
-          keywords: ['Hiflow标志', 'Hiflow徽标', 'Hiflow图标'],
+          keywords: ['HiFlow'],
         },
         {
           name: 'logo-ie',
-          keywords: [],
+          keywords: ['IE', '浏览器'],
         },
         {
           name: 'logo-instagram',
-          keywords: ['Instagram徽标', 'Instagram标志'],
+          keywords: ['Instagram'],
         },
         {
           name: 'logo-iwiki',
-          keywords: ['iWiki标志', 'iWiki徽标', 'iWiki图标'],
+          keywords: ['iWiki'],
         },
         {
           name: 'logo-markdown',
-          keywords: ['Markdown标志', 'Markdown徽标', 'Markdown图标'],
+          keywords: ['Markdown'],
         },
         {
           name: 'logo-miniprogram',
@@ -4364,7 +4344,7 @@ export const manifest = {
         },
         {
           name: 'logo-qq',
-          keywords: ['QQ标志', 'QQ徽标'],
+          keywords: ['QQ'],
         },
         {
           name: 'logo-stackblitz',
@@ -4372,15 +4352,15 @@ export const manifest = {
         },
         {
           name: 'logo-tapd',
-          keywords: ['腾讯TAPD标志', '腾讯TAPD徽标', '腾讯TAPD图标'],
+          keywords: ['TAPD'],
         },
         {
           name: 'logo-tbeacon',
-          keywords: ['TBeacon标志', 'TBeacon徽标', 'TBeacon图标'],
+          keywords: ['TBeacon'],
         },
         {
           name: 'logo-tdesign',
-          keywords: ['tdesign'],
+          keywords: ['TDesign'],
         },
         {
           name: 'logo-tencentcode',
@@ -4388,43 +4368,39 @@ export const manifest = {
         },
         {
           name: 'logo-tencentmeeting',
-          keywords: ['腾讯会议标志', '腾讯会议徽标', '腾讯会议图标'],
+          keywords: ['腾讯会议'],
         },
         {
           name: 'logo-twitter',
-          keywords: ['Twitter 的标志', '推特的徽标'],
+          keywords: ['Twitter', '推特'],
         },
         {
           name: 'logo-wechat-stroke',
-          keywords: ['微信图标', '描边微信'],
+          keywords: ['微信'],
         },
         {
           name: 'logo-wechat-workdocs',
-          keywords: [
-            '企业微信文档标志',
-            '企业微信文档徽标',
-            '企业微信文档图标',
-          ],
+          keywords: ['企业微信文档'],
         },
         {
           name: 'logo-wechatpay',
-          keywords: ['微信支付标志', '微信支付标识'],
+          keywords: ['微信支付'],
         },
         {
           name: 'logo-wecom',
-          keywords: ['企业微信标志', '企业微信标识', '企微'],
+          keywords: ['企业微信', '企微'],
         },
         {
           name: 'logo-windows',
-          keywords: ['Windows 徽标', 'Windows 标志'],
+          keywords: ['Windows'],
         },
         {
           name: 'logo-xiaomareport',
-          keywords: ['小马报告标志', '小马报告徽标', '小马报告图标'],
+          keywords: ['小马报告'],
         },
         {
           name: 'logo-youtube',
-          keywords: ['YouTube标志', 'YouTube徽标'],
+          keywords: ['YouTube'],
         },
       ],
     },
@@ -4522,15 +4498,15 @@ export const manifest = {
         },
         {
           name: 'robot',
-          keywords: ['机器人', '机械人', '自动化'],
+          keywords: ['机器人'],
         },
         {
           name: 'robot-1',
-          keywords: ['机器人1', '机械人1', '自动化1'],
+          keywords: ['机器人'],
         },
         {
           name: 'robot-2',
-          keywords: ['机器人2', '机械人2', '自动化2'],
+          keywords: ['机器人'],
         },
       ],
     },
@@ -4576,7 +4552,7 @@ export const manifest = {
         },
         {
           name: 'chart-combo',
-          keywords: ['图表组合', '图表组合框'],
+          keywords: ['组合图'],
         },
         {
           name: 'chart-draw-io',
@@ -4604,15 +4580,15 @@ export const manifest = {
         },
         {
           name: 'chart-maximum',
-          keywords: ['图表最大值', '最高的图表数值'],
+          keywords: ['最大值'],
         },
         {
           name: 'chart-median',
-          keywords: ['中位数图表', ' median chart'],
+          keywords: ['中位数'],
         },
         {
           name: 'chart-minimum',
-          keywords: ['图表最小值', '图表最低值'],
+          keywords: ['最小值'],
         },
         {
           name: 'chart-pie',
@@ -4652,7 +4628,7 @@ export const manifest = {
         },
         {
           name: 'object-storage',
-          keywords: ['对象存储', '物体存储'],
+          keywords: ['对象存储'],
         },
         {
           name: 'sequence',
@@ -4660,11 +4636,11 @@ export const manifest = {
         },
         {
           name: 'table',
-          keywords: ['桌子', '餐桌'],
+          keywords: ['表格'],
         },
         {
           name: 'table-add',
-          keywords: ['table-add', '添加表格'],
+          keywords: ['添加表格'],
         },
         {
           name: 'table-split',
@@ -4692,11 +4668,11 @@ export const manifest = {
         },
         {
           name: 'usercase',
-          keywords: ['用户案例', '用例'],
+          keywords: ['用例'],
         },
         {
           name: 'usercase-link',
-          keywords: ['用户案例链接', '用户案例的链接'],
+          keywords: ['用例', '链接'],
         },
         {
           name: 'view-gantt',
@@ -4734,7 +4710,7 @@ export const manifest = {
         },
         {
           name: 'brightness',
-          keywords: ['亮度', '光照度'],
+          keywords: ['亮度'],
         },
         {
           name: 'brightness-1',
@@ -4778,7 +4754,7 @@ export const manifest = {
         },
         {
           name: 'image',
-          keywords: ['图片', '图像'],
+          keywords: ['图片', '图像', '照片'],
         },
         {
           name: 'image-1',
@@ -4786,7 +4762,7 @@ export const manifest = {
         },
         {
           name: 'image-add',
-          keywords: ['图片添加', '添加图片'],
+          keywords: ['添加图片'],
         },
         {
           name: 'image-edit',
@@ -4798,7 +4774,7 @@ export const manifest = {
         },
         {
           name: 'image-off',
-          keywords: ['关闭图片', '图片关闭'],
+          keywords: ['隐藏图片', '关闭图片'],
         },
         {
           name: 'image-search',
@@ -4830,7 +4806,7 @@ export const manifest = {
         },
         {
           name: 'pantone',
-          keywords: ['潘通色卡', ' Pantone配色系统'],
+          keywords: ['潘通'],
         },
         {
           name: 'portrait',
@@ -4842,7 +4818,7 @@ export const manifest = {
         },
         {
           name: 'round',
-          keywords: ['四舍五入', '舍入'],
+          keywords: ['圆形'],
         },
         {
           name: 'saturation',
@@ -4872,7 +4848,7 @@ export const manifest = {
       icons: [
         {
           name: 'celsius',
-          keywords: ['摄氏', '度'],
+          keywords: ['摄氏度'],
         },
         {
           name: 'cloud',
@@ -4912,7 +4888,7 @@ export const manifest = {
         },
         {
           name: 'fog-sunny',
-          keywords: ['雾天', '晴朗天气'],
+          keywords: ['雾', '晴'],
         },
         {
           name: 'moon',
@@ -4924,19 +4900,19 @@ export const manifest = {
         },
         {
           name: 'moon-rising',
-          keywords: ['月亮升起', '月亮升起的时候'],
+          keywords: ['月出', '月亮'],
         },
         {
           name: 'rain-heavy',
-          keywords: ['雨水量大', '雨势沉重'],
+          keywords: ['大雨'],
         },
         {
           name: 'rain-light',
-          keywords: ['雨光', '雨中的光线'],
+          keywords: ['小雨'],
         },
         {
           name: 'rain-medium',
-          keywords: ['雨中等', '中雨'],
+          keywords: ['中雨'],
         },
         {
           name: 'rainbow',
@@ -4948,11 +4924,11 @@ export const manifest = {
         },
         {
           name: 'sun-fall',
-          keywords: ['太阳落山', '日落西山'],
+          keywords: ['日落'],
         },
         {
           name: 'sun-rising',
-          keywords: ['日出', '日出东方'],
+          keywords: ['日出'],
         },
         {
           name: 'sunny',
@@ -4980,11 +4956,11 @@ export const manifest = {
         },
         {
           name: 'windy',
-          keywords: ['有风的', '多风的'],
+          keywords: ['刮风', '大风'],
         },
         {
           name: 'windy-rain',
-          keywords: ['有风的雨', '刮风下雨'],
+          keywords: ['风雨'],
         },
       ],
     },
@@ -5018,7 +4994,7 @@ export const manifest = {
         },
         {
           name: 'location',
-          keywords: ['位置', '所在地'],
+          keywords: ['定位', '位置', '地址'],
         },
         {
           name: 'location-enlargement',
@@ -5050,7 +5026,7 @@ export const manifest = {
         },
         {
           name: 'map-add',
-          keywords: ['地图添加', '映射添加'],
+          keywords: ['地图', '添加'],
         },
         {
           name: 'map-aiming',
@@ -5074,7 +5050,7 @@ export const manifest = {
         },
         {
           name: 'map-checked',
-          keywords: ['映射已检查', '映射检查过'],
+          keywords: ['地图已确认'],
         },
         {
           name: 'map-collection',
@@ -5090,7 +5066,7 @@ export const manifest = {
         },
         {
           name: 'map-double',
-          keywords: ['映射翻倍', '地图加倍'],
+          keywords: ['两张地图'],
         },
         {
           name: 'map-edit',
@@ -5166,11 +5142,11 @@ export const manifest = {
         },
         {
           name: 'navigation-arrow',
-          keywords: ['导航箭头', '导航指示箭头'],
+          keywords: ['导航箭头'],
         },
         {
           name: 'pin',
-          keywords: ['针', '钉子'],
+          keywords: ['图钉'],
         },
         {
           name: 'street-road',
@@ -5186,7 +5162,7 @@ export const manifest = {
         },
         {
           name: 'traffic',
-          keywords: ['交通', '流量'],
+          keywords: ['红绿灯'],
         },
         {
           name: 'traffic-events',
@@ -5194,7 +5170,7 @@ export const manifest = {
         },
         {
           name: 'upscale',
-          keywords: ['向上采样', '提高分辨率'],
+          keywords: ['放大'],
         },
       ],
     },
@@ -5204,7 +5180,7 @@ export const manifest = {
       icons: [
         {
           name: 'braces',
-          keywords: ['牙套', '矫正器'],
+          keywords: ['花括号', '大括号'],
         },
         {
           name: 'brackets',
@@ -5216,15 +5192,15 @@ export const manifest = {
         },
         {
           name: 'code',
-          keywords: [],
+          keywords: ['代码'],
         },
         {
           name: 'code-1',
-          keywords: [],
+          keywords: ['代码'],
         },
         {
           name: 'code-off',
-          keywords: ['代码关闭', '代码禁用'],
+          keywords: ['代码'],
         },
         {
           name: 'command',
@@ -5232,11 +5208,11 @@ export const manifest = {
         },
         {
           name: 'css3',
-          keywords: [],
+          keywords: ['CSS3', '样式'],
         },
         {
           name: 'cursor',
-          keywords: ['光标', '指示器'],
+          keywords: ['指针', '光标'],
         },
         {
           name: 'flowchart',
@@ -5244,7 +5220,7 @@ export const manifest = {
         },
         {
           name: 'git-branch',
-          keywords: ['git分支', 'Git的支'],
+          keywords: ['分支'],
         },
         {
           name: 'git-commit',
@@ -5268,7 +5244,7 @@ export const manifest = {
         },
         {
           name: 'git-repository-commits',
-          keywords: ['git仓库提交记录', 'Git仓库的提交历史'],
+          keywords: ['提交记录'],
         },
         {
           name: 'git-repository-private',
@@ -5280,7 +5256,7 @@ export const manifest = {
         },
         {
           name: 'html5',
-          keywords: ['超文本标记语言5', 'HTML5'],
+          keywords: ['HTML5'],
         },
         {
           name: 'mermaid',
@@ -5300,7 +5276,7 @@ export const manifest = {
         },
         {
           name: 'terminal',
-          keywords: ['终端', '终端机'],
+          keywords: ['终端', '命令行'],
         },
         {
           name: 'terminal-rectangle',
@@ -5432,7 +5408,7 @@ export const manifest = {
         },
         {
           name: 'calculator',
-          keywords: ['计算器', '计算器具'],
+          keywords: ['计算器'],
         },
         {
           name: 'camera-1',
@@ -5456,7 +5432,7 @@ export const manifest = {
         },
         {
           name: 'dvd',
-          keywords: ['光盘', '数字化视频光盘'],
+          keywords: ['光盘', 'DVD'],
         },
         {
           name: 'earphone',
@@ -5476,11 +5452,11 @@ export const manifest = {
         },
         {
           name: 'guitar',
-          keywords: ['吉他', '吉它'],
+          keywords: ['吉他'],
         },
         {
           name: 'ipod',
-          keywords: ['苹果音乐播放器', '便携式音乐播放器'],
+          keywords: ['播放器', '音乐'],
         },
         {
           name: 'loudspeaker',
@@ -5488,19 +5464,19 @@ export const manifest = {
         },
         {
           name: 'microphone',
-          keywords: ['麦克风', '扩音器'],
+          keywords: ['麦克风', '话筒'],
         },
         {
           name: 'microphone-1',
-          keywords: ['麦克风', '扩音器'],
+          keywords: ['麦克风', '话筒'],
         },
         {
           name: 'microphone-2',
-          keywords: ['麦克风', '扩音器'],
+          keywords: ['麦克风', '话筒'],
         },
         {
           name: 'movie-clapper',
-          keywords: ['电影拍手', '电影拍掌'],
+          keywords: ['场记板', '电影'],
         },
         {
           name: 'music',
@@ -5508,15 +5484,15 @@ export const manifest = {
         },
         {
           name: 'music-rectangle-add',
-          keywords: ['音乐矩形添加', '矩形音乐添加'],
+          keywords: ['添加音乐'],
         },
         {
           name: 'next',
-          keywords: ['下一步', '下一个步骤'],
+          keywords: ['下一个', '下一首'],
         },
         {
           name: 'page-first',
-          keywords: ['页面优先', '逐页优先'],
+          keywords: ['第一页'],
         },
         {
           name: 'page-last',
@@ -5532,7 +5508,7 @@ export const manifest = {
         },
         {
           name: 'pause-circle-stroke',
-          keywords: ['暂停圆形描边', '暂停圆圈描边'],
+          keywords: ['暂停'],
         },
         {
           name: 'piano',
@@ -5540,7 +5516,7 @@ export const manifest = {
         },
         {
           name: 'play',
-          keywords: ['播放', '扮演'],
+          keywords: ['播放'],
         },
         {
           name: 'play-chart',
@@ -5552,11 +5528,11 @@ export const manifest = {
         },
         {
           name: 'play-circle-stroke',
-          keywords: ['圆圈播放笔触', '圆形播放描边'],
+          keywords: ['播放'],
         },
         {
           name: 'play-circle-stroke-add',
-          keywords: ['添加圆形播放图标笔触', '添加圆形播放图标描边'],
+          keywords: ['播放', '添加'],
         },
         {
           name: 'play-demo',
@@ -5568,7 +5544,7 @@ export const manifest = {
         },
         {
           name: 'previous',
-          keywords: ['之前的', '以前的'],
+          keywords: ['上一个', '上一首'],
         },
         {
           name: 'radio-1',
@@ -5580,15 +5556,15 @@ export const manifest = {
         },
         {
           name: 'replay',
-          keywords: ['重播', '重放'],
+          keywords: ['重播', '重放', '重复播放'],
         },
         {
           name: 'screen-mirroring',
-          keywords: ['屏幕镜像', '屏幕投射', '屏幕镜像传输'],
+          keywords: ['投屏', '屏幕镜像', '屏幕投射'],
         },
         {
           name: 'screencast',
-          keywords: ['屏幕录制', '屏幕快照'],
+          keywords: ['投屏'],
         },
         {
           name: 'sd-card-1',
@@ -5596,7 +5572,7 @@ export const manifest = {
         },
         {
           name: 'sensors-2',
-          keywords: ['感应器', '传感器'],
+          keywords: ['传感器', '感应器'],
         },
         {
           name: 'shutter',
@@ -5604,7 +5580,7 @@ export const manifest = {
         },
         {
           name: 'sonic',
-          keywords: ['音速', '声速'],
+          keywords: ['声波', '音量'],
         },
         {
           name: 'sound',
@@ -5612,7 +5588,7 @@ export const manifest = {
         },
         {
           name: 'sound-down',
-          keywords: ['音量调低', '声音降低'],
+          keywords: ['调低音量', '音量调低', '减小音量', '声音降低'],
         },
         {
           name: 'sound-high',
@@ -5632,7 +5608,7 @@ export const manifest = {
         },
         {
           name: 'sound-up',
-          keywords: ['声音放大', '声音增大'],
+          keywords: ['调高音量', '音量调高', '加大音量', '声音放大', '声音增大', '扩音'],
         },
         {
           name: 'stop',
@@ -5644,7 +5620,7 @@ export const manifest = {
         },
         {
           name: 'stop-circle-stroke',
-          keywords: ['停止圆圈描边', '停止圆形描边'],
+          keywords: ['停止'],
         },
         {
           name: 'tape',
@@ -5656,19 +5632,19 @@ export const manifest = {
         },
         {
           name: 'video-camera-1',
-          keywords: ['录像机', '摄像机'],
+          keywords: ['摄像机', '摄像头', '录像机', '视频摄影机', '电视摄像机'],
         },
         {
           name: 'video-camera-2',
-          keywords: ['摄像机'],
+          keywords: ['摄像机', '摄像头', '录像机', '电视摄像机'],
         },
         {
           name: 'video-camera-dollar',
-          keywords: ['视频摄像头美元', '摄像机美元'],
+          keywords: ['付费', '摄像'],
         },
         {
           name: 'video-camera-minus',
-          keywords: ['摄像机减号', '摄像头减号'],
+          keywords: ['移除摄像'],
         },
         {
           name: 'video-camera-music',
@@ -5676,7 +5652,7 @@ export const manifest = {
         },
         {
           name: 'video-camera-off',
-          keywords: ['关闭摄像机', '摄像机关'],
+          keywords: ['关闭摄像头', '关闭摄像机'],
         },
         {
           name: 'video-library',
@@ -5742,11 +5718,11 @@ export const manifest = {
         },
         {
           name: 'gesture-ranslation',
-          keywords: ['手势翻译', '手势转录'],
+          keywords: ['举手', '手掌'],
         },
         {
           name: 'gesture-right',
-          keywords: ['手势向右', '向右的手势'],
+          keywords: ['向右'],
         },
         {
           name: 'gesture-right-slip',
@@ -5778,11 +5754,11 @@ export const manifest = {
         },
         {
           name: 'thumb-down-1',
-          keywords: ['点赞', '点踩'],
+          keywords: ['点踩', '不喜欢'],
         },
         {
           name: 'thumb-down-2',
-          keywords: ['点赞', '点踩'],
+          keywords: ['点踩', '不喜欢'],
         },
         {
           name: 'thumb-up-1',
@@ -5844,15 +5820,15 @@ export const manifest = {
         },
         {
           name: 'attic',
-          keywords: ['屋顶室', '阁楼'],
+          keywords: ['阁楼'],
         },
         {
           name: 'attic-1',
-          keywords: ['屋顶室', '天花板下的房间'],
+          keywords: ['阁楼'],
         },
         {
           name: 'bridge',
-          keywords: ['桥梁', '桥接'],
+          keywords: ['桥', '桥梁'],
         },
         {
           name: 'bridge-1',
@@ -5940,7 +5916,7 @@ export const manifest = {
         },
         {
           name: 'chimney-1',
-          keywords: ['烟囱', '煤气管'],
+          keywords: ['烟囱'],
         },
         {
           name: 'chimney-2',
@@ -5952,67 +5928,67 @@ export const manifest = {
         },
         {
           name: 'city',
-          keywords: ['城市', '城市群'],
+          keywords: ['城市'],
         },
         {
           name: 'city-1',
-          keywords: ['城市', '城市群'],
+          keywords: ['城市'],
         },
         {
           name: 'city-10',
-          keywords: ['城市', '城市群'],
+          keywords: ['城市'],
         },
         {
           name: 'city-11',
-          keywords: ['城市', '城市群'],
+          keywords: ['城市'],
         },
         {
           name: 'city-12',
-          keywords: ['城市', '城市群'],
+          keywords: ['城市'],
         },
         {
           name: 'city-13',
-          keywords: ['城市', '城市群'],
+          keywords: ['城市'],
         },
         {
           name: 'city-14',
-          keywords: ['城市', '城市群'],
+          keywords: ['城市'],
         },
         {
           name: 'city-15',
-          keywords: ['城市', '城市群'],
+          keywords: ['城市'],
         },
         {
           name: 'city-2',
-          keywords: ['城市', '城市群'],
+          keywords: ['城市'],
         },
         {
           name: 'city-3',
-          keywords: ['城市', '城市群'],
+          keywords: ['城市'],
         },
         {
           name: 'city-4',
-          keywords: ['城市', '城市群'],
+          keywords: ['城市'],
         },
         {
           name: 'city-5',
-          keywords: ['城市', '城市群'],
+          keywords: ['城市'],
         },
         {
           name: 'city-6',
-          keywords: ['城市', '城市群'],
+          keywords: ['城市'],
         },
         {
           name: 'city-7',
-          keywords: ['城市', '城市群'],
+          keywords: ['城市'],
         },
         {
           name: 'city-8',
-          keywords: ['城市', '城市群'],
+          keywords: ['城市'],
         },
         {
           name: 'city-9',
-          keywords: ['城市', '城市群'],
+          keywords: ['城市'],
         },
         {
           name: 'city-ancient',
@@ -6068,7 +6044,7 @@ export const manifest = {
         },
         {
           name: 'ferris-wheel',
-          keywords: ['旋转木马', '摩天轮'],
+          keywords: ['摩天轮'],
         },
         {
           name: 'forest',
@@ -6076,7 +6052,7 @@ export const manifest = {
         },
         {
           name: 'hospital',
-          keywords: ['医院', '病院'],
+          keywords: ['医院'],
         },
         {
           name: 'hospital-1',
@@ -6084,15 +6060,15 @@ export const manifest = {
         },
         {
           name: 'houses',
-          keywords: ['房子们', '房屋们'],
+          keywords: ['房子', '房屋'],
         },
         {
           name: 'houses-1',
-          keywords: ['房子们', '房屋们'],
+          keywords: ['房子', '房屋'],
         },
         {
           name: 'houses-2',
-          keywords: ['房子们', '房屋们'],
+          keywords: ['房子', '房屋'],
         },
         {
           name: 'lighthouse',
@@ -6108,7 +6084,7 @@ export const manifest = {
         },
         {
           name: 'monument',
-          keywords: ['纪念碑', '纪念建筑物'],
+          keywords: ['纪念碑'],
         },
         {
           name: 'mosque',
@@ -6132,7 +6108,7 @@ export const manifest = {
         },
         {
           name: 'opera',
-          keywords: ['歌剧', '歌剧表演'],
+          keywords: ['京剧', '脸谱'],
         },
         {
           name: 'palace',
@@ -6164,7 +6140,7 @@ export const manifest = {
         },
         {
           name: 'pyramid',
-          keywords: ['金字塔', '金字塔结构'],
+          keywords: ['金字塔'],
         },
         {
           name: 'pyramid-maya',
@@ -6204,7 +6180,7 @@ export const manifest = {
         },
         {
           name: 'teahouse',
-          keywords: ['茶室', '茶屋'],
+          keywords: ['茶馆'],
         },
         {
           name: 'temple',
@@ -6356,7 +6332,7 @@ export const manifest = {
         },
         {
           name: 'chat-add',
-          keywords: ['添加聊天', '聊天添加'],
+          keywords: ['添加对话', '添加聊天'],
         },
         {
           name: 'chat-bubble',
@@ -6376,7 +6352,7 @@ export const manifest = {
         },
         {
           name: 'chat-checked',
-          keywords: ['已检查的聊天', '已核实的聊天记录'],
+          keywords: ['聊天已读', '已读消息'],
         },
         {
           name: 'chat-clear',
@@ -6384,7 +6360,7 @@ export const manifest = {
         },
         {
           name: 'chat-double',
-          keywords: ['聊天双重', '双重聊天'],
+          keywords: ['两个对话'],
         },
         {
           name: 'chat-error',
@@ -6396,11 +6372,11 @@ export const manifest = {
         },
         {
           name: 'chat-message',
-          keywords: ['聊天信息', '聊天记录'],
+          keywords: ['聊天信息', '聊天记录', '聊天消息'],
         },
         {
           name: 'chat-off',
-          keywords: ['聊关闭', '聊天关闭'],
+          keywords: ['关闭对话', '关闭聊天'],
         },
         {
           name: 'chat-poll',
@@ -6428,15 +6404,15 @@ export const manifest = {
         },
         {
           name: 'questionnaire-double',
-          keywords: ['问卷双份', '双份问卷'],
+          keywords: ['问答'],
         },
         {
           name: 'tips',
-          keywords: ['小费', '小费建议'],
+          keywords: ['提示'],
         },
         {
           name: 'tips-double',
-          keywords: ['提示双份', '提示双重'],
+          keywords: ['提示'],
         },
       ],
     },
@@ -6450,7 +6426,7 @@ export const manifest = {
         },
         {
           name: 'add-circle',
-          keywords: ['添加圆形', '画圆'],
+          keywords: ['添加', '圆形加号'],
         },
         {
           name: 'align-bottom',
@@ -6466,7 +6442,7 @@ export const manifest = {
         },
         {
           name: 'attach',
-          keywords: ['附加', '毗连'],
+          keywords: ['附件'],
         },
         {
           name: 'attachment-list',
@@ -6478,7 +6454,7 @@ export const manifest = {
         },
         {
           name: 'bulletpoint',
-          keywords: ['子弹点', 'bullet points'],
+          keywords: ['列表', '项目符号'],
         },
         {
           name: 'chat-bubble-1',
@@ -6486,7 +6462,7 @@ export const manifest = {
         },
         {
           name: 'chat-bubble-add',
-          keywords: ['气泡添加', '添加聊天气泡'],
+          keywords: ['添加对话', '添加聊天'],
         },
         {
           name: 'chinese-rectangle',
@@ -6494,7 +6470,7 @@ export const manifest = {
         },
         {
           name: 'clear',
-          keywords: ['清除', '澄清'],
+          keywords: ['清除'],
         },
         {
           name: 'clear-formatting',
@@ -6526,7 +6502,7 @@ export const manifest = {
         },
         {
           name: 'error',
-          keywords: ['错误', '差错'],
+          keywords: ['错误', '感叹号'],
         },
         {
           name: 'file-edit',
@@ -6570,7 +6546,7 @@ export const manifest = {
         },
         {
           name: 'help',
-          keywords: ['帮助', '协助'],
+          keywords: ['帮助', '问号'],
         },
         {
           name: 'highlighted-block',
@@ -6603,6 +6579,10 @@ export const manifest = {
         {
           name: 'list-demand',
           keywords: ['需求列表', '列表需求', '需求清单'],
+        },
+        {
+          name: 'list-numbered',
+          keywords: ['有序列表', '编号列表', '数字列表'],
         },
         {
           name: 'member',
@@ -6646,7 +6626,7 @@ export const manifest = {
         },
         {
           name: 'space',
-          keywords: ['太空', '空间'],
+          keywords: ['空格'],
         },
         {
           name: 'subscript',
@@ -6678,7 +6658,7 @@ export const manifest = {
         },
         {
           name: 'textformat-color',
-          keywords: ['文本格式化颜色', '文本颜色格式化'],
+          keywords: ['文字颜色'],
         },
         {
           name: 'textformat-italic',
@@ -6740,7 +6720,7 @@ export const manifest = {
         },
         {
           name: 'calculator-1',
-          keywords: ['计算器', '计算器具'],
+          keywords: ['计算器'],
         },
         {
           name: 'centimeter',
@@ -6760,11 +6740,11 @@ export const manifest = {
         },
         {
           name: 'delta',
-          keywords: ['差值', '差异'],
+          keywords: ['变化', '三角'],
         },
         {
           name: 'divide',
-          keywords: ['除法', '划分'],
+          keywords: ['除号'],
         },
         {
           name: 'dividers',
@@ -6812,11 +6792,11 @@ export const manifest = {
         },
         {
           name: 'minus',
-          keywords: ['负数', '减法'],
+          keywords: ['减号'],
         },
         {
           name: 'multiply',
-          keywords: ['乘以', '乘'],
+          keywords: ['乘号'],
         },
         {
           name: 'parabola',
@@ -6824,15 +6804,15 @@ export const manifest = {
         },
         {
           name: 'pi',
-          keywords: ['派', '圆周率'],
+          keywords: ['圆周率'],
         },
         {
           name: 'plus',
-          keywords: ['加号', '正号'],
+          keywords: ['加号'],
         },
         {
           name: 'quadratic',
-          keywords: ['二次的', '二次方程'],
+          keywords: ['曲线', '函数'],
         },
         {
           name: 'relation',
@@ -6840,7 +6820,7 @@ export const manifest = {
         },
         {
           name: 'ruler',
-          keywords: ['尺子', '尺', '度量尺'],
+          keywords: ['尺子'],
         },
         {
           name: 'slash',
@@ -6866,19 +6846,19 @@ export const manifest = {
         },
         {
           name: 'education',
-          keywords: ['教育', '教育体制'],
+          keywords: ['教育'],
         },
         {
           name: 'flag-4',
-          keywords: ['国旗', '国徽'],
+          keywords: ['旗帜', '旗子'],
         },
         {
           name: 'gender-female',
-          keywords: ['女性', '女性的'],
+          keywords: ['女性'],
         },
         {
           name: 'gender-male',
-          keywords: ['男性', '男性气质'],
+          keywords: ['男', '男性'],
         },
         {
           name: 'personal-information',
@@ -6886,15 +6866,15 @@ export const manifest = {
         },
         {
           name: 'user',
-          keywords: ['用户', '顾客'],
+          keywords: ['用户'],
         },
         {
           name: 'user-1',
-          keywords: ['用户', '顾客'],
+          keywords: ['用户'],
         },
         {
           name: 'user-add',
-          keywords: ['添加用户', '增加用户'],
+          keywords: ['添加用户'],
         },
         {
           name: 'user-arrow-down',
@@ -6926,11 +6906,11 @@ export const manifest = {
         },
         {
           name: 'user-checked',
-          keywords: ['用户已勾选', '用户已检查'],
+          keywords: ['用户已勾选', '用户已通过'],
         },
         {
           name: 'user-checked-1',
-          keywords: ['用户已勾选', '用户已检查'],
+          keywords: ['用户已勾选', '用户已通过'],
         },
         {
           name: 'user-circle',
@@ -6958,7 +6938,7 @@ export const manifest = {
         },
         {
           name: 'user-marked',
-          keywords: ['用户标记', '用户指定的'],
+          keywords: ['用户标记'],
         },
         {
           name: 'user-password',
@@ -7018,7 +6998,7 @@ export const manifest = {
         },
         {
           name: 'usergroup-add',
-          keywords: ['用户组添加', '用户组创建'],
+          keywords: ['添加用户组'],
         },
         {
           name: 'usergroup-circle',
@@ -7048,7 +7028,7 @@ export const manifest = {
         },
         {
           name: 'book-unknown',
-          keywords: ['书未知', '未知的书'],
+          keywords: ['未知', '书'],
         },
         {
           name: 'catalog',
@@ -7104,7 +7084,7 @@ export const manifest = {
         },
         {
           name: 'file',
-          keywords: ['文件', '档案'],
+          keywords: ['文件'],
         },
         {
           name: 'file-1',
@@ -7112,11 +7092,11 @@ export const manifest = {
         },
         {
           name: 'file-add',
-          keywords: ['文件添加', '添加文件'],
+          keywords: ['添加文件'],
         },
         {
           name: 'file-add-1',
-          keywords: ['文件添加', '添加文件'],
+          keywords: ['添加文件'],
         },
         {
           name: 'file-blocked',
@@ -7144,7 +7124,7 @@ export const manifest = {
         },
         {
           name: 'file-excel',
-          keywords: ['文件', '电子表格'],
+          keywords: ['电子表格', 'Excel文件', 'Excel表格'],
         },
         {
           name: 'file-export',
@@ -7176,7 +7156,7 @@ export const manifest = {
         },
         {
           name: 'file-minus',
-          keywords: ['文件减一', '减一个文件'],
+          keywords: ['移除文件', '删除文件'],
         },
         {
           name: 'file-music',
@@ -7196,11 +7176,11 @@ export const manifest = {
         },
         {
           name: 'file-pdf',
-          keywords: ['文件 PDF', 'PDF文件'],
+          keywords: ['PDF文件', 'PDF文档'],
         },
         {
           name: 'file-powerpoint',
-          keywords: ['文件', 'PowerPoint', 'PPT', '演示文稿'],
+          keywords: ['PowerPoint文件', 'PPT文件', '演示文稿', '幻灯片'],
         },
         {
           name: 'file-safety',
@@ -7224,7 +7204,7 @@ export const manifest = {
         },
         {
           name: 'file-transmit-double',
-          keywords: ['文件传输双重', '文件传输双份'],
+          keywords: ['互传', '文件传输'],
         },
         {
           name: 'file-txt',
@@ -7240,7 +7220,7 @@ export const manifest = {
         },
         {
           name: 'file-word',
-          keywords: ['文件词', 'word文档'],
+          keywords: ['Word文件', 'Word文档'],
         },
         {
           name: 'file-yaml',
@@ -7252,7 +7232,7 @@ export const manifest = {
         },
         {
           name: 'folder',
-          keywords: ['文件夹', '档案夹'],
+          keywords: ['文件夹'],
         },
         {
           name: 'folder-1',
@@ -7260,11 +7240,11 @@ export const manifest = {
         },
         {
           name: 'folder-add',
-          keywords: ['添加文件夹', '文件夹添加'],
+          keywords: ['添加文件夹'],
         },
         {
           name: 'folder-add-1',
-          keywords: ['添加文件夹', '文件夹添加'],
+          keywords: ['添加文件夹'],
         },
         {
           name: 'folder-blocked',
@@ -7288,7 +7268,7 @@ export const manifest = {
         },
         {
           name: 'folder-minus',
-          keywords: ['文件夹减一', '减一文件夹'],
+          keywords: ['移除文件夹', '删除文件夹'],
         },
         {
           name: 'folder-move',
@@ -7296,7 +7276,7 @@ export const manifest = {
         },
         {
           name: 'folder-off',
-          keywords: ['文件夹关闭', '文件夹取消'],
+          keywords: ['禁用文件夹'],
         },
         {
           name: 'folder-open',
@@ -7328,7 +7308,7 @@ export const manifest = {
         },
         {
           name: 'hd',
-          keywords: ['高清', '高清晰度'],
+          keywords: ['高清'],
         },
         {
           name: 'link-1',
@@ -7340,7 +7320,7 @@ export const manifest = {
         },
         {
           name: 'media-library',
-          keywords: ['媒体库', '媒体藏书室'],
+          keywords: ['媒体库'],
         },
         {
           name: 'music-1',
@@ -7364,7 +7344,7 @@ export const manifest = {
         },
         {
           name: 'subtitle',
-          keywords: ['字幕', '字幕翻译'],
+          keywords: ['字幕'],
         },
         {
           name: 'task',
@@ -7376,19 +7356,19 @@ export const manifest = {
         },
         {
           name: 'task-add',
-          keywords: ['任务添加', '添加任务'],
+          keywords: ['添加任务'],
         },
         {
           name: 'task-checked',
-          keywords: ['任务完成', '任务已核对'],
+          keywords: ['任务完成'],
         },
         {
           name: 'task-double',
-          keywords: ['任务加倍', '工作量翻倍'],
+          keywords: ['两个任务'],
         },
         {
           name: 'task-error',
-          keywords: ['任务错误', '作业错误'],
+          keywords: ['任务错误', '任务出错', '任务失败'],
         },
         {
           name: 'task-location',
@@ -7434,7 +7414,7 @@ export const manifest = {
         },
         {
           name: 'calendar',
-          keywords: ['日历', '月份表'],
+          keywords: ['日历', '日期'],
         },
         {
           name: 'card',
@@ -7482,11 +7462,11 @@ export const manifest = {
         },
         {
           name: 'component-radio',
-          keywords: ['组件单选', '组件电台'],
+          keywords: ['单选', '单选框'],
         },
         {
           name: 'component-space',
-          keywords: ['组件空间', '组件领域'],
+          keywords: ['间距'],
         },
         {
           name: 'component-steps',
@@ -7498,7 +7478,7 @@ export const manifest = {
         },
         {
           name: 'component-stickytool',
-          keywords: ['组件粘性工具', '粘性工具组件', '便签工具组件'],
+          keywords: ['吸顶', '固钉'],
         },
         {
           name: 'component-switch',
@@ -7518,11 +7498,11 @@ export const manifest = {
         },
         {
           name: 'form',
-          keywords: ['表格', '表单'],
+          keywords: ['表单'],
         },
         {
           name: 'horizontal',
-          keywords: ['水平线', '水平面'],
+          keywords: ['水平'],
         },
         {
           name: 'icon',
@@ -7562,11 +7542,11 @@ export const manifest = {
         },
         {
           name: 'tab',
-          keywords: ['制表符', '表格符号'],
+          keywords: ['标签页', '选项卡'],
         },
         {
           name: 'table-2',
-          keywords: ['表格', '表格形式'],
+          keywords: ['表格'],
         },
         {
           name: 'tag',
@@ -7582,17 +7562,19 @@ export const manifest = {
         },
         {
           name: 'vertical',
-          keywords: ['垂直的', '竖直的'],
+          keywords: ['垂直'],
         },
       ],
     },
     Else: {
       labelCN: '其他',
       labelEn: 'Else',
-      icons: [{
-        name: 'loading',
-        keywords: ['加载中', '正在加载'],
-      }],
+      icons: [
+        {
+          name: 'loading',
+          keywords: ['正在加载', '加载中'],
+        },
+      ],
     },
     System: {
       labelCN: '系统',
@@ -7612,7 +7594,7 @@ export const manifest = {
         },
         {
           name: 'check-rectangle',
-          keywords: ['检查矩形', '校验矩形'],
+          keywords: ['勾选', '复选框', '方框对勾'],
         },
         {
           name: 'control-platform',
@@ -7628,7 +7610,7 @@ export const manifest = {
         },
         {
           name: 'filter',
-          keywords: ['过滤', '筛选'],
+          keywords: ['筛选', '过滤', '漏斗'],
         },
         {
           name: 'filter-clear',
@@ -7636,7 +7618,7 @@ export const manifest = {
         },
         {
           name: 'filter-off',
-          keywords: ['过滤关闭', '过滤掉'],
+          keywords: ['取消筛选'],
         },
         {
           name: 'filter-sort',
@@ -7648,19 +7630,15 @@ export const manifest = {
         },
         {
           name: 'hourglass',
-          keywords: ['沙漏', '时计'],
+          keywords: ['沙漏'],
         },
         {
           name: 'load',
-          keywords: ['负载', '负荷'],
-        },
-        {
-          name: 'loading',
-          keywords: ['装货中', '加载中'],
+          keywords: ['加载'],
         },
         {
           name: 'mail',
-          keywords: ['邮件', '邮件通讯'],
+          keywords: ['邮件', '信封', '邮箱'],
         },
         {
           name: 'menu-application',
@@ -7676,11 +7654,11 @@ export const manifest = {
         },
         {
           name: 'minus-rectangle',
-          keywords: ['负矩形', '减矩形'],
+          keywords: ['减号'],
         },
         {
           name: 'more',
-          keywords: ['更多', '额外', '另外'],
+          keywords: ['更多操作', '竖向三点'],
         },
         {
           name: 'queue',
@@ -7696,7 +7674,7 @@ export const manifest = {
         },
         {
           name: 'share',
-          keywords: ['分享'],
+          keywords: ['分享', '共享'],
         },
         {
           name: 'shortcut',
@@ -7810,7 +7788,7 @@ export const manifest = {
         },
         {
           name: 'arrow-left',
-          keywords: ['箭头左', '左箭头'],
+          keywords: ['箭头左', '箭头向左', '左箭头', '返回', '后退'],
         },
         {
           name: 'arrow-left-circle',
@@ -7906,11 +7884,11 @@ export const manifest = {
         },
         {
           name: 'backtop',
-          keywords: ['back to top', '回到顶部'],
+          keywords: ['back to top', '回到顶部', '返回顶部'],
         },
         {
           name: 'backtop-rectangle',
-          keywords: ['反顶矩形', '背面矩形'],
+          keywords: ['回到顶部', '返回顶部'],
         },
         {
           name: 'caret-down',
@@ -7946,7 +7924,7 @@ export const manifest = {
         },
         {
           name: 'chevron-down',
-          keywords: ['箭头向下', '箭头降下'],
+          keywords: ['箭头向下', '下拉', '展开', '向下箭头'],
         },
         {
           name: 'chevron-down-circle',
@@ -7954,11 +7932,11 @@ export const manifest = {
         },
         {
           name: 'chevron-down-double',
-          keywords: ['箭头向下双', '双箭头向下'],
+          keywords: ['双下箭头', '向下双箭头'],
         },
         {
           name: 'chevron-down-double-s',
-          keywords: ['箭头向下双S', '双箭头向下S'],
+          keywords: ['双下箭头', '向下双箭头'],
         },
         {
           name: 'chevron-down-rectangle',
@@ -7970,7 +7948,7 @@ export const manifest = {
         },
         {
           name: 'chevron-left',
-          keywords: ['箭头向左', '左箭头'],
+          keywords: ['箭头向左', '左箭头', '返回', '后退'],
         },
         {
           name: 'chevron-left-circle',
@@ -7978,11 +7956,11 @@ export const manifest = {
         },
         {
           name: 'chevron-left-double',
-          keywords: ['双箭头向左', '箭头向左双'],
+          keywords: ['双左箭头', '向左双箭头'],
         },
         {
           name: 'chevron-left-double-s',
-          keywords: ['双箭头向左', '双S形向左'],
+          keywords: ['双左箭头', '向左双箭头'],
         },
         {
           name: 'chevron-left-rectangle',
@@ -8002,11 +7980,11 @@ export const manifest = {
         },
         {
           name: 'chevron-right-double',
-          keywords: ['箭头向右双', '双箭头向右'],
+          keywords: ['双右箭头', '向右双箭头'],
         },
         {
           name: 'chevron-right-double-s',
-          keywords: ['箭头向右双S', '箭头右双S'],
+          keywords: ['双右箭头', '向右双箭头'],
         },
         {
           name: 'chevron-right-rectangle',
@@ -8018,7 +7996,7 @@ export const manifest = {
         },
         {
           name: 'chevron-up',
-          keywords: ['箭头向上', '箭头升'],
+          keywords: ['箭头向上', '收起', '向上箭头'],
         },
         {
           name: 'chevron-up-circle',
@@ -8026,11 +8004,11 @@ export const manifest = {
         },
         {
           name: 'chevron-up-double',
-          keywords: ['箭头向上双', '双箭头向上'],
+          keywords: ['双上箭头', '向上双箭头'],
         },
         {
           name: 'chevron-up-double-s',
-          keywords: ['箭头向上双S', '箭头向上双S形状'],
+          keywords: ['双上箭头', '向上双箭头'],
         },
         {
           name: 'chevron-up-rectangle',
@@ -8042,7 +8020,7 @@ export const manifest = {
         },
         {
           name: 'download',
-          keywords: ['下载', '下载文件'],
+          keywords: ['下载文件', '文件下载'],
         },
         {
           name: 'enter',
@@ -8082,11 +8060,11 @@ export const manifest = {
         },
         {
           name: 'logout',
-          keywords: ['登出', '注销'],
+          keywords: ['退出', '登出'],
         },
         {
           name: 'move-1',
-          keywords: ['移动', '搬家'],
+          keywords: ['移动'],
         },
         {
           name: 'order-adjustment-column',
@@ -8094,11 +8072,11 @@ export const manifest = {
         },
         {
           name: 'rollback',
-          keywords: ['回滚操作', '撤销操作'],
+          keywords: ['撤销', '回退', '回滚', '撤回'],
         },
         {
           name: 'rollfront',
-          keywords: [],
+          keywords: ['重做'],
         },
         {
           name: 'shrink-horizontal',
@@ -8134,11 +8112,11 @@ export const manifest = {
         },
         {
           name: 'upload',
-          keywords: ['上传', '上传文件'],
+          keywords: ['上传文件', '文件上传'],
         },
         {
           name: 'fullscreen',
-          keywords: ['全屏', '全屏显示'],
+          keywords: ['全屏'],
         },
       ],
     },
@@ -8148,11 +8126,11 @@ export const manifest = {
       icons: [
         {
           name: 'check-circle',
-          keywords: ['圆圈复选', '勾选圆形'],
+          keywords: ['成功', '勾选'],
         },
         {
           name: 'close-circle',
-          keywords: ['闭环', '闭合循环'],
+          keywords: ['关闭', '失败', '叉号'],
         },
         {
           name: 'close-octagon',
@@ -8164,23 +8142,23 @@ export const manifest = {
         },
         {
           name: 'error-circle',
-          keywords: ['错误圆圈', '错误圈'],
+          keywords: ['错误圆圈', '圆形感叹号'],
         },
         {
           name: 'error-triangle',
-          keywords: ['错误三角形', '错误三角'],
+          keywords: ['错误三角形', '警告', '警示', '感叹号'],
         },
         {
           name: 'help-circle',
-          keywords: ['帮助圈', '支援圈'],
+          keywords: ['帮助', '圆形问号'],
         },
         {
           name: 'info-circle',
-          keywords: ['信息圈', '资讯圈'],
+          keywords: ['信息'],
         },
         {
           name: 'minus-circle',
-          keywords: ['负圈', '减圆'],
+          keywords: ['减号'],
         },
         {
           name: 'no-result',
@@ -8188,11 +8166,11 @@ export const manifest = {
         },
         {
           name: 'notification',
-          keywords: ['通知', '通报', '铃铛'],
+          keywords: ['通知', '铃铛'],
         },
         {
           name: 'notification-add',
-          keywords: ['通知添加', '添加通知', '铃铛'],
+          keywords: ['添加通知'],
         },
         {
           name: 'notification-error',
@@ -8204,7 +8182,7 @@ export const manifest = {
         },
         {
           name: 'time',
-          keywords: ['时光', '时间'],
+          keywords: ['时间', '时钟'],
         },
       ],
     },
@@ -8222,7 +8200,7 @@ export const manifest = {
         },
         {
           name: 'bad-laugh',
-          keywords: ['不好的笑', '笑声不好'],
+          keywords: ['坏笑'],
         },
         {
           name: 'calm',
@@ -8254,7 +8232,7 @@ export const manifest = {
         },
         {
           name: 'depressed',
-          keywords: ['沮丧的', '情绪低落的'],
+          keywords: ['沮丧', '难过'],
         },
         {
           name: 'despise',
@@ -8266,7 +8244,7 @@ export const manifest = {
         },
         {
           name: 'doge',
-          keywords: ['狗狗', '狗的'],
+          keywords: ['狗', '柴犬'],
         },
         {
           name: 'emo-emotional',
@@ -8274,11 +8252,11 @@ export const manifest = {
         },
         {
           name: 'excited',
-          keywords: ['激动的', '兴奋的'],
+          keywords: ['激动', '兴奋'],
         },
         {
           name: 'excited-1',
-          keywords: ['激动的', '兴奋的'],
+          keywords: ['激动', '兴奋'],
         },
         {
           name: 'feel-at-ease',
@@ -8286,7 +8264,7 @@ export const manifest = {
         },
         {
           name: 'ferocious',
-          keywords: ['凶猛的', '激烈的'],
+          keywords: ['凶', '生气'],
         },
         {
           name: 'flip-smiling-face',
@@ -8302,7 +8280,7 @@ export const manifest = {
         },
         {
           name: 'joyful',
-          keywords: ['欢乐的', '快乐的'],
+          keywords: ['开心', '快乐'],
         },
         {
           name: 'look-around',
@@ -8310,7 +8288,7 @@ export const manifest = {
         },
         {
           name: 'no-expression',
-          keywords: ['无表达式', '不表达式'],
+          keywords: ['无表情'],
         },
         {
           name: 'open-mouth',
@@ -8318,11 +8296,11 @@ export const manifest = {
         },
         {
           name: 'pout',
-          keywords: ['噘嘴', '嘟囔'],
+          keywords: ['嘟嘴'],
         },
         {
           name: 'roast',
-          keywords: ['吐槽', '批评'],
+          keywords: ['吐槽'],
         },
         {
           name: 'serenity',
@@ -8330,11 +8308,11 @@ export const manifest = {
         },
         {
           name: 'shutup',
-          keywords: ['闭嘴', '停止说话'],
+          keywords: ['闭嘴'],
         },
         {
           name: 'sinister-smile',
-          keywords: ['邪恶的微笑', '阴险的笑容'],
+          keywords: ['坏笑', '阴险'],
         },
         {
           name: 'sleep',
@@ -8382,7 +8360,7 @@ export const manifest = {
         },
         {
           name: 'uncomfortable-2',
-          keywords: ['不舒适的', '不自在的'],
+          keywords: ['不舒服'],
         },
         {
           name: 'unhappy',
@@ -8398,7 +8376,7 @@ export const manifest = {
         },
         {
           name: 'wry-smile',
-          keywords: ['歪嘴笑', '扭曲的微笑'],
+          keywords: ['歪嘴笑'],
         },
       ],
     },
@@ -8416,7 +8394,7 @@ export const manifest = {
         },
         {
           name: 'add',
-          keywords: ['添加', '增加'],
+          keywords: ['添加', '加号'],
         },
         {
           name: 'address-book',
@@ -8428,11 +8406,11 @@ export const manifest = {
         },
         {
           name: 'alarm-add',
-          keywords: ['添加闹钟', '增加闹钟'],
+          keywords: ['添加闹钟'],
         },
         {
           name: 'alarm-off',
-          keywords: ['闹钟关闭', '取消闹钟'],
+          keywords: ['关闭闹钟'],
         },
         {
           name: 'analytics',
@@ -8444,7 +8422,7 @@ export const manifest = {
         },
         {
           name: 'api',
-          keywords: ['应用程序编程接口', '应用程序接口'],
+          keywords: ['API', '接口'],
         },
         {
           name: 'article',
@@ -8452,23 +8430,23 @@ export const manifest = {
         },
         {
           name: 'assignment',
-          keywords: ['作业', '分配任务'],
+          keywords: ['任务', '清单'],
         },
         {
           name: 'assignment-checked',
-          keywords: ['任务检查', '赋值检查'],
+          keywords: ['任务已完成', '任务完成'],
         },
         {
           name: 'assignment-code',
-          keywords: ['作业代码', '分配代码'],
+          keywords: ['代码'],
         },
         {
           name: 'assignment-error',
-          keywords: ['作业错误', '分配错误'],
+          keywords: ['出错'],
         },
         {
           name: 'assignment-user',
-          keywords: ['任务分配给用户', '用户的任务分配'],
+          keywords: ['分配任务', '任务负责人'],
         },
         {
           name: 'backup',
@@ -8480,7 +8458,7 @@ export const manifest = {
         },
         {
           name: 'book',
-          keywords: ['书', '册', '卷'],
+          keywords: ['书'],
         },
         {
           name: 'bookmark',
@@ -8488,23 +8466,23 @@ export const manifest = {
         },
         {
           name: 'bookmark-add',
-          keywords: ['书签添加', '添加书签'],
+          keywords: ['添加书签', '收藏'],
         },
         {
           name: 'bookmark-checked',
-          keywords: ['已标记为已读', '已加书签'],
+          keywords: ['已收藏', '已加书签'],
         },
         {
           name: 'bookmark-double',
-          keywords: ['书签双重', '双重书签'],
+          keywords: ['两个书签'],
         },
         {
           name: 'bookmark-minus',
-          keywords: ['书签减一', '书签减号'],
+          keywords: ['取消收藏', '移除书签'],
         },
         {
           name: 'browse',
-          keywords: ['浏览', '浏览网页', '眼睛'],
+          keywords: ['浏览', '查看', '眼睛', '显示密码'],
         },
         {
           name: 'browse-gallery',
@@ -8512,7 +8490,7 @@ export const manifest = {
         },
         {
           name: 'browse-off',
-          keywords: ['浏览关闭', '关闭浏览', '眼睛'],
+          keywords: ['隐藏密码', '眼睛'],
         },
         {
           name: 'bug-report',
@@ -8520,15 +8498,15 @@ export const manifest = {
         },
         {
           name: 'calendar-1',
-          keywords: ['日历', '月份表'],
+          keywords: ['日历', '日期'],
         },
         {
           name: 'calendar-2',
-          keywords: ['日历', '月份表'],
+          keywords: ['日历', '日期'],
         },
         {
           name: 'calendar-3',
-          keywords: ['日历', '日程表', '时间表'],
+          keywords: ['日历', '日程'],
         },
         {
           name: 'calendar-edit',
@@ -8540,7 +8518,7 @@ export const manifest = {
         },
         {
           name: 'cardmembership',
-          keywords: ['卡片会员资格', '会员卡资格'],
+          keywords: ['会员卡'],
         },
         {
           name: 'cart',
@@ -8548,7 +8526,7 @@ export const manifest = {
         },
         {
           name: 'cart-add',
-          keywords: ['购物车添加', '添加到购物车'],
+          keywords: ['加入购物车'],
         },
         {
           name: 'chart',
@@ -8556,7 +8534,7 @@ export const manifest = {
         },
         {
           name: 'chart-add',
-          keywords: ['图表添加', '图表新增'],
+          keywords: ['添加图表'],
         },
         {
           name: 'chat-bubble-help',
@@ -8564,15 +8542,19 @@ export const manifest = {
         },
         {
           name: 'check',
-          keywords: ['核对', '检查'],
+          keywords: ['勾选', '完成', '对勾', '对号'],
+        },
+        {
+          name: 'check-1',
+          keywords: ['勾选', '完成', '对勾', '确认'],
         },
         {
           name: 'check-double',
-          keywords: ['检查重复项', '核实双重'],
+          keywords: ['全部勾选'],
         },
         {
           name: 'close',
-          keywords: ['关闭', '闭合'],
+          keywords: ['关闭', '叉号'],
         },
         {
           name: 'close-rectangle',
@@ -8600,15 +8582,15 @@ export const manifest = {
         },
         {
           name: 'creditcard',
-          keywords: ['信用卡', '信用卡通'],
+          keywords: ['信用卡'],
         },
         {
           name: 'creditcard-add',
-          keywords: ['信用卡添加', '信用卡通加'],
+          keywords: ['添加信用卡'],
         },
         {
           name: 'creditcard-off',
-          keywords: ['信用卡关闭', '信用卡停用'],
+          keywords: ['停用信用卡'],
         },
         {
           name: 'currency-exchange',
@@ -8620,19 +8602,19 @@ export const manifest = {
         },
         {
           name: 'delete',
-          keywords: ['删除', '删去', '垃圾桶'],
+          keywords: ['删除', '垃圾桶'],
         },
         {
           name: 'delete-1',
-          keywords: ['删除', '删去', '垃圾桶'],
+          keywords: ['删除', '垃圾桶'],
         },
         {
           name: 'edit',
-          keywords: ['编辑', '校正'],
+          keywords: ['编辑', '铅笔'],
         },
         {
           name: 'edit-off',
-          keywords: ['关闭编辑', '禁用编辑'],
+          keywords: ['禁止编辑', '禁用编辑', '关闭编辑'],
         },
         {
           name: 'explore',
@@ -8640,7 +8622,7 @@ export const manifest = {
         },
         {
           name: 'explore-off',
-          keywords: ['探索关闭', '探索取消'],
+          keywords: ['关闭导航'],
         },
         {
           name: 'export',
@@ -8652,7 +8634,7 @@ export const manifest = {
         },
         {
           name: 'extension-off',
-          keywords: ['扩展关闭', '扩展禁用'],
+          keywords: ['禁用插件'],
         },
         {
           name: 'fact-check',
@@ -8672,7 +8654,7 @@ export const manifest = {
         },
         {
           name: 'flag',
-          keywords: ['国旗', '国徽'],
+          keywords: ['旗帜', '旗子'],
         },
         {
           name: 'flag-1',
@@ -8680,11 +8662,11 @@ export const manifest = {
         },
         {
           name: 'flag-2',
-          keywords: ['国旗', '国徽'],
+          keywords: ['旗帜', '旗子'],
         },
         {
           name: 'flag-3',
-          keywords: ['国旗', '国徽'],
+          keywords: ['旗帜', '旗子'],
         },
         {
           name: 'flight-landing',
@@ -8704,11 +8686,11 @@ export const manifest = {
         },
         {
           name: 'gift',
-          keywords: ['礼物', '赠品'],
+          keywords: ['礼物'],
         },
         {
           name: 'grid-add',
-          keywords: ['网格添加', '网格新增'],
+          keywords: ['添加网格', '网格添加'],
         },
         {
           name: 'grid-view',
@@ -8716,11 +8698,11 @@ export const manifest = {
         },
         {
           name: 'heart',
-          keywords: ['心情', '心脏'],
+          keywords: ['喜欢', '爱心', '心'],
         },
         {
           name: 'help-rectangle',
-          keywords: ['帮助矩形', '辅助矩形'],
+          keywords: ['帮助', '方框问号'],
         },
         {
           name: 'high-level',
@@ -8732,11 +8714,11 @@ export const manifest = {
         },
         {
           name: 'history-setting',
-          keywords: ['历史背景', '历史设定'],
+          keywords: ['历史', '设置'],
         },
         {
           name: 'home',
-          keywords: ['家园', '家乡'],
+          keywords: ['首页', '主页', '房子', '家'],
         },
         {
           name: 'https',
@@ -8760,11 +8742,11 @@ export const manifest = {
         },
         {
           name: 'institution-checked',
-          keywords: ['机构审核', '机构核查'],
+          keywords: ['已审核'],
         },
         {
           name: 'internet',
-          keywords: ['因特网', '互联网'],
+          keywords: ['互联网'],
         },
         {
           name: 'jump',
@@ -8772,15 +8754,15 @@ export const manifest = {
         },
         {
           name: 'jump-double',
-          keywords: ['跳两次', '双重跳'],
+          keywords: ['跳转'],
         },
         {
           name: 'jump-off',
-          keywords: ['跳车', '出发'],
+          keywords: ['外链', '跳转'],
         },
         {
           name: 'key',
-          keywords: ['密钥', '密钥信息'],
+          keywords: ['钥匙', '密钥'],
         },
         {
           name: 'leaderboard',
@@ -8788,11 +8770,11 @@ export const manifest = {
         },
         {
           name: 'lightbulb',
-          keywords: ['电灯泡', '灯泡'],
+          keywords: ['灯泡'],
         },
         {
           name: 'lightbulb-circle',
-          keywords: ['电灯泡', '圆形', '环形'],
+          keywords: ['灯泡'],
         },
         {
           name: 'lighting-circle',
@@ -8804,15 +8786,15 @@ export const manifest = {
         },
         {
           name: 'lock-checked',
-          keywords: ['锁定检查', '锁已验证', '锁定确认'],
+          keywords: ['已验证'],
         },
         {
           name: 'lock-off',
-          keywords: ['锁定关闭', '封锁关闭'],
+          keywords: ['解锁'],
         },
         {
           name: 'lock-on',
-          keywords: ['锁定', '开锁'],
+          keywords: ['锁定'],
         },
         {
           name: 'lock-time',
@@ -8844,11 +8826,11 @@ export const manifest = {
         },
         {
           name: 'money',
-          keywords: ['资金', '款项'],
+          keywords: ['钱'],
         },
         {
           name: 'move',
-          keywords: ['移动', '搬家'],
+          keywords: ['移动'],
         },
         {
           name: 'notification-circle',
@@ -8864,7 +8846,7 @@ export const manifest = {
         },
         {
           name: 'pending',
-          keywords: ['待处理', '待决'],
+          keywords: ['待处理'],
         },
         {
           name: 'percent',
@@ -8872,15 +8854,15 @@ export const manifest = {
         },
         {
           name: 'poweroff',
-          keywords: ['关机', '断电'],
+          keywords: ['关机'],
         },
         {
           name: 'print',
-          keywords: ['打印', '输出'],
+          keywords: ['打印'],
         },
         {
           name: 'radar',
-          keywords: ['无线电探测与测距', '无线电雷达'],
+          keywords: ['雷达'],
         },
         {
           name: 'refresh',
@@ -8891,16 +8873,20 @@ export const manifest = {
           keywords: ['移除', '去除'],
         },
         {
+          name: 'remove-1',
+          keywords: ['移除', '去除', '减号'],
+        },
+        {
           name: 'rocket',
-          keywords: ['火箭', '航天器'],
+          keywords: ['火箭'],
         },
         {
           name: 'saving-pot',
-          keywords: ['储蓄罐', '存钱罐'],
+          keywords: ['存钱罐'],
         },
         {
           name: 'search',
-          keywords: ['搜索', '搜寻'],
+          keywords: ['搜索', '查找', '放大镜'],
         },
         {
           name: 'search-error',
@@ -8908,7 +8894,7 @@ export const manifest = {
         },
         {
           name: 'secured',
-          keywords: ['已保护', '已安全', '已加密', '盾牌'],
+          keywords: ['安全', '盾牌'],
         },
         {
           name: 'send',
@@ -8928,7 +8914,7 @@ export const manifest = {
         },
         {
           name: 'sensors-off',
-          keywords: ['传感器关闭', '关闭传感器'],
+          keywords: ['关闭传感器'],
         },
         {
           name: 'server',
@@ -8936,11 +8922,11 @@ export const manifest = {
         },
         {
           name: 'setting',
-          keywords: ['设置', '配置'],
+          keywords: ['设置', '配置', '齿轮'],
         },
         {
           name: 'setting-1',
-          keywords: ['设置', '配置'],
+          keywords: ['设置', '配置', '齿轮'],
         },
         {
           name: 'shop',
@@ -8948,11 +8934,11 @@ export const manifest = {
         },
         {
           name: 'star-1',
-          keywords: ['星星', '加星标', '收藏'],
+          keywords: ['收藏', '星标'],
         },
         {
           name: 'star',
-          keywords: ['星星', '星光'],
+          keywords: ['星星', '收藏'],
         },
         {
           name: 'sticky-note',
@@ -8968,11 +8954,11 @@ export const manifest = {
         },
         {
           name: 'task-add-1',
-          keywords: ['任务添加', '添加任务'],
+          keywords: ['添加任务'],
         },
         {
           name: 'task-checked-1',
-          keywords: ['任务完成', '任务已核对'],
+          keywords: ['任务完成'],
         },
         {
           name: 'terminal-rectangle-1',
@@ -8984,7 +8970,7 @@ export const manifest = {
         },
         {
           name: 'thumb-down',
-          keywords: ['拇指向下', '翘起拇指表示不喜欢'],
+          keywords: ['点踩', '不喜欢'],
         },
         {
           name: 'thumb-up',
@@ -9016,11 +9002,11 @@ export const manifest = {
         },
         {
           name: 'vehicle',
-          keywords: ['车辆', '汽车'],
+          keywords: ['汽车'],
         },
         {
           name: 'verified',
-          keywords: ['验证过的', '已核实的'],
+          keywords: ['已验证', '认证'],
         },
         {
           name: 'view-agenda',
@@ -9032,11 +9018,11 @@ export const manifest = {
         },
         {
           name: 'wallet',
-          keywords: ['皮夹', '钱包'],
+          keywords: ['钱包'],
         },
         {
           name: 'wealth',
-          keywords: ['财富', '财产'],
+          keywords: ['财富'],
         },
         {
           name: 'wealth-1',
@@ -9044,23 +9030,23 @@ export const manifest = {
         },
         {
           name: 'work',
-          keywords: ['工作', '作业'],
+          keywords: ['工作', '公文包'],
         },
         {
           name: 'work-history',
-          keywords: ['工作经历', '工作历程'],
+          keywords: ['工作记录'],
         },
         {
           name: 'work-off',
-          keywords: ['加班', '补偿'],
+          keywords: ['下班'],
         },
         {
           name: 'zoom-in',
-          keywords: ['放大', '放大视野'],
+          keywords: ['放大'],
         },
         {
           name: 'zoom-out',
-          keywords: ['缩小', '缩小尺寸'],
+          keywords: ['缩小'],
         },
       ],
     },
@@ -9074,7 +9060,7 @@ export const manifest = {
         },
         {
           name: 'artboard',
-          keywords: ['画板', '美术板'],
+          keywords: ['画板'],
         },
         {
           name: 'brush',
@@ -9126,7 +9112,7 @@ export const manifest = {
         },
         {
           name: 'focus',
-          keywords: ['焦点', '焦点所在'],
+          keywords: ['焦点'],
         },
         {
           name: 'format-horizontal-align-bottom',
@@ -9146,7 +9132,7 @@ export const manifest = {
         },
         {
           name: 'ink',
-          keywords: ['墨水', '染料', '颜料'],
+          keywords: ['墨水'],
         },
         {
           name: 'layers',
@@ -9162,7 +9148,7 @@ export const manifest = {
         },
         {
           name: 'mirror',
-          keywords: ['镜子', '镜子的反射', '镜面的'],
+          keywords: ['镜像', '翻转'],
         },
         {
           name: 'mosaic',
@@ -9174,15 +9160,15 @@ export const manifest = {
         },
         {
           name: 'pen',
-          keywords: ['钢笔', '毛笔'],
+          keywords: ['钢笔'],
         },
         {
           name: 'pen-ball',
-          keywords: ['笔球', '乒乓球'],
+          keywords: ['圆珠笔'],
         },
         {
           name: 'pen-brush',
-          keywords: ['笔刷', '毛笔'],
+          keywords: ['画笔', '毛笔'],
         },
         {
           name: 'pen-fluorescence',
@@ -9194,11 +9180,11 @@ export const manifest = {
         },
         {
           name: 'pen-quill',
-          keywords: ['钢笔', '毛笔'],
+          keywords: ['羽毛笔'],
         },
         {
           name: 'placeholder',
-          keywords: ['占位符', '占位图', '预留位置'],
+          keywords: ['占位符', '占位图'],
         },
         {
           name: 'root-list',
@@ -9206,11 +9192,11 @@ export const manifest = {
         },
         {
           name: 'rotation',
-          keywords: ['旋转', '轮转'],
+          keywords: ['旋转'],
         },
         {
           name: 'screenshot',
-          keywords: ['屏幕截图', '屏幕快照'],
+          keywords: ['截屏', '屏幕截图'],
         },
         {
           name: 'sip',
@@ -9222,7 +9208,7 @@ export const manifest = {
         },
         {
           name: 'table-1',
-          keywords: ['表格', '表格形式'],
+          keywords: ['表格'],
         },
         {
           name: 'textbox',
@@ -9248,7 +9234,7 @@ export const manifest = {
       icons: [
         {
           name: 'apple',
-          keywords: ['苹果', '苹果公司'],
+          keywords: ['苹果'],
         },
         {
           name: 'bamboo-shoot',
@@ -9256,7 +9242,7 @@ export const manifest = {
         },
         {
           name: 'banana',
-          keywords: ['香蕉', '香蕉的'],
+          keywords: ['香蕉'],
         },
         {
           name: 'barbecue',
@@ -9292,7 +9278,7 @@ export const manifest = {
         },
         {
           name: 'candy',
-          keywords: ['糖果', '甜蜜', '甜美的食品'],
+          keywords: ['糖果'],
         },
         {
           name: 'cheese',
@@ -9300,15 +9286,15 @@ export const manifest = {
         },
         {
           name: 'cherry',
-          keywords: ['樱桃', '樱桃树'],
+          keywords: ['樱桃'],
         },
         {
           name: 'chicken',
-          keywords: ['鸡肉', '鸡肉类'],
+          keywords: ['鸡'],
         },
         {
           name: 'chili',
-          keywords: ['辣椒', '辣椒粉'],
+          keywords: ['辣椒'],
         },
         {
           name: 'chinese-cabbage',
@@ -9324,15 +9310,15 @@ export const manifest = {
         },
         {
           name: 'cucumber',
-          keywords: [],
+          keywords: ['黄瓜'],
         },
         {
           name: 'drink',
-          keywords: ['喝酒', '饮品'],
+          keywords: ['饮料'],
         },
         {
           name: 'drumstick',
-          keywords: ['鼓棒', '鼓槌'],
+          keywords: ['鸡腿'],
         },
         {
           name: 'eggplant',
@@ -9344,7 +9330,7 @@ export const manifest = {
         },
         {
           name: 'fries',
-          keywords: ['薯片', '炸薯条'],
+          keywords: ['薯条', '炸薯条'],
         },
         {
           name: 'garlic',
@@ -9352,7 +9338,7 @@ export const manifest = {
         },
         {
           name: 'grape',
-          keywords: ['葡萄', '葡萄树'],
+          keywords: ['葡萄'],
         },
         {
           name: 'green-onion',
@@ -9364,11 +9350,11 @@ export const manifest = {
         },
         {
           name: 'ice-cream',
-          keywords: ['冰淇淋', '冰琪淋'],
+          keywords: ['冰淇淋'],
         },
         {
           name: 'lemon',
-          keywords: ['柠檬', '柠檬水'],
+          keywords: ['柠檬'],
         },
         {
           name: 'lemon-slice',
@@ -9376,7 +9362,7 @@ export const manifest = {
         },
         {
           name: 'liquor',
-          keywords: ['酒', '酒精饮料'],
+          keywords: ['酒'],
         },
         {
           name: 'meat-pepper',
@@ -9384,15 +9370,15 @@ export const manifest = {
         },
         {
           name: 'milk',
-          keywords: ['牛奶', '乳制品'],
+          keywords: ['牛奶'],
         },
         {
           name: 'mushroom',
-          keywords: ['蘑菇', '蘑菇类'],
+          keywords: ['蘑菇'],
         },
         {
           name: 'mushroom-1',
-          keywords: ['蘑菇', '蕈类'],
+          keywords: ['蘑菇'],
         },
         {
           name: 'noodle',
@@ -9400,11 +9386,11 @@ export const manifest = {
         },
         {
           name: 'nut',
-          keywords: ['坚果', '坚果类'],
+          keywords: ['坚果'],
         },
         {
           name: 'pea',
-          keywords: ['豌豆', '豌豆植物'],
+          keywords: ['豌豆'],
         },
         {
           name: 'peach',
@@ -9412,7 +9398,7 @@ export const manifest = {
         },
         {
           name: 'pear',
-          keywords: ['梨', '琵琶'],
+          keywords: ['梨'],
         },
         {
           name: 'popsicle',
@@ -9420,7 +9406,7 @@ export const manifest = {
         },
         {
           name: 'pumpkin',
-          keywords: ['南瓜', '南瓜派'],
+          keywords: ['南瓜'],
         },
         {
           name: 'radish',
@@ -9428,27 +9414,27 @@ export const manifest = {
         },
         {
           name: 'rice',
-          keywords: ['米', '大米'],
+          keywords: ['米饭'],
         },
         {
           name: 'rice-ball',
-          keywords: ['饭团', '米饭球'],
+          keywords: ['饭团'],
         },
         {
           name: 'sandwich',
-          keywords: ['夹心面包', '三明治'],
+          keywords: ['三明治'],
         },
         {
           name: 'sausage',
-          keywords: ['腊肠', '香肠'],
+          keywords: ['香肠'],
         },
         {
           name: 'shrimp',
-          keywords: ['虾', '虾仁'],
+          keywords: ['虾'],
         },
         {
           name: 'tangerinr',
-          keywords: ['丹吉尔', '坦吉尔'],
+          keywords: ['橘子', '柑橘'],
         },
         {
           name: 'tea',
@@ -9456,11 +9442,11 @@ export const manifest = {
         },
         {
           name: 'tomato',
-          keywords: ['番茄', '番茄酱'],
+          keywords: ['番茄', '西红柿'],
         },
         {
           name: 'watermelon',
-          keywords: ['西瓜', '水瓜'],
+          keywords: ['西瓜'],
         },
       ],
     },
@@ -9470,7 +9456,7 @@ export const manifest = {
       icons: [
         {
           name: 'airplay-wave',
-          keywords: ['airplay 镜像', 'wave 广播'],
+          keywords: ['投屏'],
         },
         {
           name: 'audio',
@@ -9490,11 +9476,11 @@ export const manifest = {
         },
         {
           name: 'battery',
-          keywords: ['电池', '电池组'],
+          keywords: ['电池'],
         },
         {
           name: 'battery-add',
-          keywords: ['电池添加', '添加电池'],
+          keywords: ['添加电池'],
         },
         {
           name: 'battery-charging',
@@ -9506,11 +9492,11 @@ export const manifest = {
         },
         {
           name: 'bluetooth',
-          keywords: ['蓝牙', '蓝牙技术'],
+          keywords: ['蓝牙'],
         },
         {
           name: 'call',
-          keywords: ['调用', '呼叫'],
+          keywords: ['电话', '呼叫'],
         },
         {
           name: 'call-1',
@@ -9530,23 +9516,23 @@ export const manifest = {
         },
         {
           name: 'call-off',
-          keywords: ['取消订单', '撤回订单'],
+          keywords: ['挂断', '取消通话'],
         },
         {
           name: 'camera',
-          keywords: ['相机', '摄像机'],
+          keywords: ['相机', '拍照'],
         },
         {
           name: 'camera-off',
-          keywords: ['相机关闭', '关闭相机'],
+          keywords: ['关闭相机'],
         },
         {
           name: 'cast',
-          keywords: ['投屏', '投影仪'],
+          keywords: ['投屏'],
         },
         {
           name: 'cpu',
-          keywords: ['中央处理器', 'CPU'],
+          keywords: ['CPU', '处理器'],
         },
         {
           name: 'data',
@@ -9570,7 +9556,7 @@ export const manifest = {
         },
         {
           name: 'desktop',
-          keywords: ['桌面', '桌面环境'],
+          keywords: ['电脑'],
         },
         {
           name: 'desktop-1',
@@ -9594,19 +9580,19 @@ export const manifest = {
         },
         {
           name: 'gps',
-          keywords: ['全球定位系统', '导航系统'],
+          keywords: ['GPS', '定位'],
         },
         {
           name: 'hard-drive',
-          keywords: ['硬盘驱动器', '硬盘'],
+          keywords: ['硬盘'],
         },
         {
           name: 'hotspot-wave',
-          keywords: ['热点波', '热点波浪'],
+          keywords: ['热点'],
         },
         {
           name: 'install',
-          keywords: ['安装', '装置'],
+          keywords: ['安装'],
         },
         {
           name: 'keyboard',
@@ -9614,11 +9600,11 @@ export const manifest = {
         },
         {
           name: 'laptop',
-          keywords: ['笔记本电脑', '便携式电脑'],
+          keywords: ['笔记本电脑'],
         },
         {
           name: 'mobile',
-          keywords: ['移动', '行动'],
+          keywords: ['手机'],
         },
         {
           name: 'mobile-vibrate',
@@ -9630,7 +9616,7 @@ export const manifest = {
         },
         {
           name: 'mode-light',
-          keywords: ['模式轻量', '模式轻型'],
+          keywords: ['浅色', '明亮'],
         },
         {
           name: 'mode-preview',
@@ -9638,7 +9624,7 @@ export const manifest = {
         },
         {
           name: 'mouse',
-          keywords: ['鼠标', '鼠标器'],
+          keywords: ['鼠标'],
         },
         {
           name: 'phone-locked',
@@ -9654,15 +9640,15 @@ export const manifest = {
         },
         {
           name: 'qrcode',
-          keywords: ['二维码', '二维条码'],
+          keywords: ['二维码'],
         },
         {
           name: 'remote-wave',
-          keywords: ['远程波动', '远程波'],
+          keywords: ['遥控'],
         },
         {
           name: 'rotate',
-          keywords: ['旋转', '轮流'],
+          keywords: ['旋转'],
         },
         {
           name: 'rotate-locked',
@@ -9670,19 +9656,19 @@ export const manifest = {
         },
         {
           name: 'router-wave',
-          keywords: ['路由波动'],
+          keywords: ['路由器'],
         },
         {
           name: 'rss',
-          keywords: [],
+          keywords: ['RSS', '订阅'],
         },
         {
           name: 'save',
-          keywords: ['保存', '存储'],
+          keywords: ['保存'],
         },
         {
           name: 'scan',
-          keywords: ['扫描'],
+          keywords: ['扫描', '扫一扫', '扫码'],
         },
         {
           name: 'sd-card',
@@ -9690,19 +9676,19 @@ export const manifest = {
         },
         {
           name: 'sensors-1',
-          keywords: ['感应器', '传感器'],
+          keywords: ['传感器', '感应器'],
         },
         {
           name: 'sim-card',
-          keywords: ['SIM卡', '用户身份模块卡'],
+          keywords: ['SIM卡'],
         },
         {
           name: 'sim-card-1',
-          keywords: ['SIM卡', '用户身份模块卡'],
+          keywords: ['SIM卡'],
         },
         {
           name: 'sim-card-2',
-          keywords: ['SIM卡', '用户身份模块卡'],
+          keywords: ['SIM卡'],
         },
         {
           name: 'tablet',
@@ -9726,15 +9712,15 @@ export const manifest = {
         },
         {
           name: 'usb',
-          keywords: ['通用串行总线', 'USB端口'],
+          keywords: ['USB'],
         },
         {
           name: 'video-camera',
-          keywords: ['video camera', '摄像机'],
+          keywords: ['video camera', '摄像机', '摄像头'],
         },
         {
           name: 'watch',
-          keywords: ['看', '监视'],
+          keywords: ['手表'],
         },
         {
           name: 'widget',
@@ -9742,15 +9728,15 @@ export const manifest = {
         },
         {
           name: 'wifi',
-          keywords: ['无线保真', '无线互联网'],
+          keywords: ['Wi-Fi', '无线网络'],
         },
         {
           name: 'wifi-1',
-          keywords: ['无线网络', '无线电波'],
+          keywords: ['Wi-Fi', '无线网络'],
         },
         {
           name: 'wifi-no',
-          keywords: ['无网络', '无wifi'],
+          keywords: ['无网络', '无Wi-Fi'],
         },
         {
           name: 'wifi-off',

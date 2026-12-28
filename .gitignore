@@ -1,10 +1,12 @@
 .DS_Store
+.pnpm-store
 
 # auto generated icons
 src/components/*.tsx
 src/manifest.ts
 src/icons.ts
 converted_svg
+.cache/
 
 # Flutter generated files (发布前生成，不提交到 Git)
 packages/flutter/fonts/*.ttf
@@ -55,3 +57,8 @@ package-lock.json
 
 # webstorm
 .idea/
+
+# uni-app x 示例：软链接与生成物由 example/.gitignore 忽略，页面源码需要提交
+
+# 本地打包的示例构建产物，通过 HTTP 链接分发，不提交
+/*.zip

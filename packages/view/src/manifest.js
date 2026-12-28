@@ -7637,10 +7637,6 @@ export const manifest = {
           keywords: ['加载'],
         },
         {
-          name: 'loading',
-          keywords: ['正在加载', '加载中'],
-        },
-        {
           name: 'mail',
           keywords: ['邮件', '信封', '邮箱'],
         },

@@ -6581,10 +6581,6 @@ export const manifest = {
           keywords: ['需求列表', '列表需求', '需求清单'],
         },
         {
-          name: 'list-numbered',
-          keywords: ['有序列表', '编号列表', '数字列表'],
-        },
-        {
           name: 'member',
           keywords: ['会员', '成员'],
         },

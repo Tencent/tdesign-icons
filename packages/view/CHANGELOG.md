@@ -1,5 +1,16 @@
 # tdesign-icons-view
 
+## 🌈 0.5.16 `2026-12-29`
+
+### 🚀 Features
+
+- 优化中英文搜索关键词，补充常用别名、完整词组及使用场景描述，统一相关线框和填充图标的关键词 @RylanBot ([#331](https://github.com/Tencent/tdesign-icons/pull/331))
+
+### 🐞 Bug Fixes
+
+- 补齐清单中遗漏的 `check-1`、`remove-1` 图标及中文关键词 @RylanBot ([#331](https://github.com/Tencent/tdesign-icons/pull/331))
+- 移除 “系统” 分组中重复的 `loading`，保留 “其他” 分组中的条目 @RylanBot ([#331](https://github.com/Tencent/tdesign-icons/pull/331))
+
 ## 🌈 0.5.15 `2026-10-30`
 
 ### 🚀 Features

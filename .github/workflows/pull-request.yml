@@ -210,17 +210,18 @@ jobs:
           path: _site.zip
           retention-days: 5
 
-      - name: Save PR number
+      - name: Upload PR ID
         if: always()
-        run: |
-          echo ${{ github.event.number }} > ./pr-id.txt
-          echo "${{ steps.upload-flutter-apk.outputs.artifact-url }}" > ./apk-url.txt
+        uses: TDesignOteam/workflows/actions/upload-pr-id@main
 
-      - name: Upload PR preview metadata
+      - name: Save APK URL
+        if: always()
+        run: echo "${{ steps.upload-flutter-apk.outputs.artifact-url }}" > ./apk-url.txt
+
+      - name: Upload APK URL
         if: always()
         uses: actions/upload-artifact@v7
         with:
-          name: pr
-          path: |
-            ./pr-id.txt
-            ./apk-url.txt
+          name: flutter-preview-apk-url
+          path: ./apk-url.txt
+          retention-days: 5

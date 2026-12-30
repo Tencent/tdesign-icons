@@ -27,21 +27,25 @@ jobs:
       github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     steps:
-      - name: Download PR preview metadata
+      - name: Download PR ID
+        id: pr
+        uses: TDesignOteam/workflows/actions/download-pr-id@main
+
+      - name: Download APK URL
         uses: dawidd6/action-download-artifact@a92c7ae74cf1df8810783758581e485ac3aaa309 # v28
         with:
           workflow: ${{ github.event.workflow_run.workflow_id }}
           run_id: ${{ github.event.workflow_run.id }}
-          name: pr
+          name: flutter-preview-apk-url
 
       - name: Read preview metadata
         id: preview
         run: |
-          echo "pr=$(<pr-id.txt)" >> "$GITHUB_OUTPUT"
+          echo "pr=${{ steps.pr.outputs.id }}" >> "$GITHUB_OUTPUT"
           echo "apk_url=$(<apk-url.txt)" >> "$GITHUB_OUTPUT"
           repository=${{ github.repository }}
           project_name=${repository#*/}
-          echo "root_url=https://preview-pr-$(<pr-id.txt)-$project_name.surge.sh" >> "$GITHUB_OUTPUT"
+          echo "root_url=https://preview-pr-${{ steps.pr.outputs.id }}-$project_name.surge.sh" >> "$GITHUB_OUTPUT"
 
       - name: Add Flutter preview links to PR comment
         uses: TDesignOteam/workflows/actions/maintain-one-comment@83293c1063bcb1af6e91e2e9c7d6a9dd3b69089f # main

@@ -726,19 +726,24 @@ const handleDownloadIcon = (type) => {
 };
 
 const handleSearchIcon = debounce((searchStr) => {
-  if (!searchStr) {
+  const searchTokens = (searchStr || '')
+    .toLowerCase()
+    .trim()
+    .split(/\s+/)
+    .filter(Boolean);
+  if (!searchTokens.length) {
     manifest.value = manifestSrc;
   } else {
     const searchManifest = {};
-    const lowerSearchStr = searchStr.toLowerCase();
+    const matchTokens = (...fields) => searchTokens.every((token) => fields.some((field) => field.includes(token)));
     forEach(manifestSrc, (categories, key) => {
       searchManifest[key] = {};
       forEach(categories, (ctx, category) => {
-        if (ctx.labelCN.toLowerCase().indexOf(lowerSearchStr) > -1 || ctx.labelEn.toLowerCase().indexOf(lowerSearchStr) > -1) {
+        if (matchTokens(ctx.labelCN.toLowerCase(), ctx.labelEn.toLowerCase())) {
           searchManifest[key][category] = ctx;
         } else {
           ctx.icons.forEach((icon) => {
-            if (icon.name.toLowerCase().indexOf(lowerSearchStr) > -1 || icon.keywords.find((keyword) => keyword.toLowerCase().indexOf(lowerSearchStr) > -1)) {
+            if (matchTokens(icon.name.toLowerCase(), ...icon.keywords.map((keyword) => keyword.toLowerCase()))) {
               if (!searchManifest[key][category]) {
                 searchManifest[key][category] = {
                   labelCN: ctx.labelCN,

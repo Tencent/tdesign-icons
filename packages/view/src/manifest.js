@@ -9,87 +9,87 @@ export const manifest = {
       icons: [
         {
           name: 'logo-adobe-illustrate-filled',
-          keywords: ['Illustrator'],
+          keywords: ['Illustrator', 'AI'],
         },
         {
           name: 'logo-adobe-lightroom-filled',
-          keywords: ['Lightroom'],
+          keywords: ['LR'],
         },
         {
           name: 'logo-adobe-photoshop-filled',
-          keywords: ['Photoshop', 'PS'],
+          keywords: ['PS'],
         },
         {
           name: 'logo-alipay-filled',
-          keywords: ['支付宝', 'alipay'],
+          keywords: ['支付宝'],
         },
         {
           name: 'logo-android-filled',
-          keywords: ['Android', '安卓'],
+          keywords: ['安卓'],
         },
         {
           name: 'logo-apple-filled',
-          keywords: ['Apple', '苹果'],
+          keywords: ['苹果'],
         },
         {
           name: 'logo-behance-filled',
-          keywords: ['Behance'],
+          keywords: [],
         },
         {
           name: 'logo-chrome-filled',
-          keywords: ['Chrome', '谷歌浏览器'],
+          keywords: ['谷歌浏览器', 'Google'],
         },
         {
           name: 'logo-cinema4d-filled',
-          keywords: ['Cinema4D'],
+          keywords: ['C4D'],
         },
         {
           name: 'logo-cnb-filled',
-          keywords: ['CNB', '腾讯云原生构建'],
+          keywords: ['腾讯云原生构建'],
         },
         {
           name: 'logo-dribbble-filled',
-          keywords: ['Dribbble'],
+          keywords: ['Dribble'],
         },
         {
           name: 'logo-facebook-filled',
-          keywords: ['Facebook'],
+          keywords: ['FB', '脸书'],
         },
         {
           name: 'logo-figma-filled',
-          keywords: ['Figma'],
+          keywords: [],
         },
         {
           name: 'logo-framer-filled',
-          keywords: ['Framer'],
+          keywords: [],
         },
         {
           name: 'logo-github-filled',
-          keywords: ['GitHub'],
+          keywords: [],
         },
         {
           name: 'logo-gitlab-filled',
-          keywords: ['GitLab'],
+          keywords: [],
         },
         {
           name: 'logo-hiflow-filled',
-          keywords: ['HiFlow'],
+          keywords: [],
         },
         {
           name: 'logo-ie-filled',
-          keywords: ['IE', '浏览器'],
+          keywords: ['浏览器', 'Internet', 'Explorer'],
         },
         {
           name: 'logo-instagram-filled',
-          keywords: ['Instagram'],
+          keywords: ['IG'],
         },
         {
           name: 'logo-iwiki-filled',
-          keywords: ['iWiki'],
+          keywords: [],
         },
         {
           name: 'logo-markdown-filled',
-          keywords: ['Markdown'],
+          keywords: ['MD'],
         },
         {
           name: 'logo-miniprogram-filled',
@@ -97,23 +97,23 @@ export const manifest = {
         },
         {
           name: 'logo-qq-filled',
-          keywords: ['QQ'],
+          keywords: [],
         },
         {
           name: 'logo-stackblitz-filled',
-          keywords: ['StackBlitz', '在线IDE'],
+          keywords: ['在线IDE'],
         },
         {
           name: 'logo-tapd-filled',
-          keywords: ['TAPD'],
+          keywords: [],
         },
         {
           name: 'logo-tbeacon-filled',
-          keywords: ['TBeacon'],
+          keywords: [],
         },
         {
           name: 'logo-tdesign-filled',
-          keywords: ['TDesign'],
+          keywords: [],
         },
         {
           name: 'logo-tencentmeeting-filled',
@@ -121,7 +121,7 @@ export const manifest = {
         },
         {
           name: 'logo-twitter-filled',
-          keywords: ['Twitter', '推特'],
+          keywords: ['推特'],
         },
         {
           name: 'logo-wechat-stroke-filled',
@@ -129,7 +129,7 @@ export const manifest = {
         },
         {
           name: 'logo-wechat-workdocs-filled',
-          keywords: ['企业微信文档'],
+          keywords: ['企业微信文档', '微文档', 'WeDocs'],
         },
         {
           name: 'logo-wechatpay-filled',
@@ -137,15 +137,15 @@ export const manifest = {
         },
         {
           name: 'logo-windows-filled',
-          keywords: ['Windows'],
+          keywords: ['微软', 'Microsoft'],
         },
         {
           name: 'logo-xiaomareport-filled',
-          keywords: ['小马BI'],
+          keywords: ['小马报告', '小马BI'],
         },
         {
           name: 'logo-youtube-filled',
-          keywords: ['YouTube'],
+          keywords: ['油管'],
         },
         {
           name: 'logo-wecom-filled',
@@ -159,7 +159,7 @@ export const manifest = {
       icons: [
         {
           name: 'ai-1-filled',
-          keywords: ['AI 1', '智能1', '人工智能1'],
+          keywords: ['智能1', '人工智能1'],
         },
         {
           name: 'ai-article-filled',
@@ -191,7 +191,7 @@ export const manifest = {
         },
         {
           name: 'ai-git-branch-filled',
-          keywords: ['AI Git分支', '智能Git分支', 'AI版本控制'],
+          keywords: ['Git分支', '智能Git分支', 'AI版本控制'],
         },
         {
           name: 'ai-image-1-filled',
@@ -523,7 +523,7 @@ export const manifest = {
         },
         {
           name: 'dvd-filled',
-          keywords: ['光盘', 'DVD'],
+          keywords: ['光盘'],
         },
         {
           name: 'earphone-filled',
@@ -863,7 +863,7 @@ export const manifest = {
         },
         {
           name: 'css3-filled',
-          keywords: ['CSS3', '样式'],
+          keywords: ['样式'],
         },
         {
           name: 'cursor-filled',
@@ -887,7 +887,7 @@ export const manifest = {
         },
         {
           name: 'git-merge-filled',
-          keywords: ['合并 Git', '合并分支'],
+          keywords: ['合并分支'],
         },
         {
           name: 'git-pull-request-filled',
@@ -907,19 +907,19 @@ export const manifest = {
         },
         {
           name: 'graphviz-filled',
-          keywords: ['Graphviz', '图形可视化', '图表生成'],
+          keywords: ['图形可视化', '图表生成'],
         },
         {
           name: 'html5-filled',
-          keywords: ['HTML5'],
+          keywords: [],
         },
         {
           name: 'mermaid-filled',
-          keywords: ['Mermaid', '流程图', '图表工具'],
+          keywords: ['流程图', '图表工具'],
         },
         {
           name: 'plantuml-filled',
-          keywords: ['PlantUML', 'UML图表', '统一建模语言'],
+          keywords: ['UML图表', '统一建模语言'],
         },
         {
           name: 'sitemap-filled',
@@ -2045,7 +2045,7 @@ export const manifest = {
         },
         {
           name: 'file-outlook-filled',
-          keywords: ['文件 outlook', 'Outlook 文件'],
+          keywords: ['文件'],
         },
         {
           name: 'file-paste-filled',
@@ -3387,7 +3387,7 @@ export const manifest = {
         },
         {
           name: 'https-filled',
-          keywords: ['HTTPS'],
+          keywords: [],
         },
         {
           name: 'install-desktop-filled',
@@ -3709,7 +3709,7 @@ export const manifest = {
         },
         {
           name: 'cpu-filled',
-          keywords: ['CPU', '处理器'],
+          keywords: ['处理器'],
         },
         {
           name: 'data-base-filled',
@@ -3757,7 +3757,7 @@ export const manifest = {
         },
         {
           name: 'gps-filled',
-          keywords: ['GPS', '定位'],
+          keywords: ['定位'],
         },
         {
           name: 'hard-drive-filled',
@@ -3865,11 +3865,11 @@ export const manifest = {
         },
         {
           name: 'usb-filled',
-          keywords: ['USB'],
+          keywords: [],
         },
         {
           name: 'video-camera-filled',
-          keywords: ['video camera', '摄像机', '摄像头'],
+          keywords: ['摄像机', '摄像头'],
         },
         {
           name: 'watch-filled',
@@ -4244,99 +4244,99 @@ export const manifest = {
       icons: [
         {
           name: 'logo-adobe-illustrate',
-          keywords: ['Illustrator'],
+          keywords: ['Illustrator', 'AI'],
         },
         {
           name: 'logo-adobe-lightroom',
-          keywords: ['Lightroom'],
+          keywords: ['LR'],
         },
         {
           name: 'logo-adobe-photoshop',
-          keywords: ['Photoshop', 'PS'],
+          keywords: ['PS'],
         },
         {
           name: 'logo-alipay',
-          keywords: ['支付宝', 'alipay'],
+          keywords: ['支付宝'],
         },
         {
           name: 'logo-android',
-          keywords: ['Android', '安卓'],
+          keywords: ['安卓'],
         },
         {
           name: 'logo-apple',
-          keywords: ['Apple', '苹果'],
+          keywords: ['苹果'],
         },
         {
           name: 'logo-behance',
-          keywords: ['Behance'],
+          keywords: [],
         },
         {
           name: 'logo-chrome',
-          keywords: ['Chrome', '谷歌浏览器'],
+          keywords: ['谷歌浏览器', 'Google'],
         },
         {
           name: 'logo-cinema4d',
-          keywords: ['Cinema4D'],
+          keywords: ['C4D'],
         },
         {
           name: 'logo-cnb',
-          keywords: ['CNB', '腾讯云原生构建'],
+          keywords: ['腾讯云原生构建'],
         },
         {
           name: 'logo-codepen',
-          keywords: ['CodePen'],
+          keywords: [],
         },
         {
           name: 'logo-codesandbox',
-          keywords: ['CodeSandbox'],
+          keywords: [],
         },
         {
           name: 'logo-codesign',
-          keywords: ['codesign'],
+          keywords: [],
         },
         {
           name: 'logo-dribbble',
-          keywords: ['Dribbble'],
+          keywords: ['Dribble'],
         },
         {
           name: 'logo-facebook',
-          keywords: ['Facebook'],
+          keywords: ['FB', '脸书'],
         },
         {
           name: 'logo-figma',
-          keywords: ['Figma'],
+          keywords: [],
         },
         {
           name: 'logo-framer',
-          keywords: ['Framer'],
+          keywords: [],
         },
         {
           name: 'logo-github',
-          keywords: ['GitHub'],
+          keywords: [],
         },
         {
           name: 'logo-gitlab',
-          keywords: ['GitLab'],
+          keywords: [],
         },
         {
           name: 'logo-hiflow',
-          keywords: ['HiFlow'],
+          keywords: [],
         },
         {
           name: 'logo-ie',
-          keywords: ['IE', '浏览器'],
+          keywords: ['浏览器', 'Internet', 'Explorer'],
         },
         {
           name: 'logo-instagram',
-          keywords: ['Instagram'],
+          keywords: ['IG'],
         },
         {
           name: 'logo-iwiki',
-          keywords: ['iWiki'],
+          keywords: [],
         },
         {
           name: 'logo-markdown',
-          keywords: ['Markdown'],
+          keywords: ['MD'],
         },
         {
           name: 'logo-miniprogram',
@@ -4344,23 +4344,23 @@ export const manifest = {
         },
         {
           name: 'logo-qq',
-          keywords: ['QQ'],
+          keywords: [],
         },
         {
           name: 'logo-stackblitz',
-          keywords: ['StackBlitz', '在线IDE'],
+          keywords: ['在线IDE'],
         },
         {
           name: 'logo-tapd',
-          keywords: ['TAPD'],
+          keywords: [],
         },
         {
           name: 'logo-tbeacon',
-          keywords: ['TBeacon'],
+          keywords: [],
         },
         {
           name: 'logo-tdesign',
-          keywords: ['TDesign'],
+          keywords: [],
         },
         {
           name: 'logo-tencentcode',
@@ -4372,7 +4372,7 @@ export const manifest = {
         },
         {
           name: 'logo-twitter',
-          keywords: ['Twitter', '推特'],
+          keywords: ['推特'],
         },
         {
           name: 'logo-wechat-stroke',
@@ -4380,7 +4380,7 @@ export const manifest = {
         },
         {
           name: 'logo-wechat-workdocs',
-          keywords: ['企业微信文档'],
+          keywords: ['企业微信文档', '微文档', 'WeDocs'],
         },
         {
           name: 'logo-wechatpay',
@@ -4392,15 +4392,15 @@ export const manifest = {
         },
         {
           name: 'logo-windows',
-          keywords: ['Windows'],
+          keywords: ['微软', 'Microsoft'],
         },
         {
           name: 'logo-xiaomareport',
-          keywords: ['小马报告'],
+          keywords: ['小马报告', '小马BI'],
         },
         {
           name: 'logo-youtube',
-          keywords: ['YouTube'],
+          keywords: ['油管'],
         },
       ],
     },
@@ -4410,11 +4410,11 @@ export const manifest = {
       icons: [
         {
           name: 'ai',
-          keywords: ['AI', '人工智能', '智能'],
+          keywords: ['人工智能', '智能'],
         },
         {
           name: 'ai-1',
-          keywords: ['AI 1', '智能1', '人工智能1'],
+          keywords: ['智能1', '人工智能1'],
         },
         {
           name: 'ai-article',
@@ -4450,7 +4450,7 @@ export const manifest = {
         },
         {
           name: 'ai-git-branch',
-          keywords: ['AI Git分支', '智能Git分支', 'AI版本控制'],
+          keywords: ['Git分支', '智能Git分支', 'AI版本控制'],
         },
         {
           name: 'ai-image',
@@ -5208,7 +5208,7 @@ export const manifest = {
         },
         {
           name: 'css3',
-          keywords: ['CSS3', '样式'],
+          keywords: ['样式'],
         },
         {
           name: 'cursor',
@@ -5232,7 +5232,7 @@ export const manifest = {
         },
         {
           name: 'git-merge',
-          keywords: ['合并 Git 仓库', '合并分支'],
+          keywords: ['合并分支'],
         },
         {
           name: 'git-pull-request',
@@ -5252,15 +5252,15 @@ export const manifest = {
         },
         {
           name: 'graphviz',
-          keywords: ['Graphviz', '图形可视化', '图表生成'],
+          keywords: ['图形可视化', '图表生成'],
         },
         {
           name: 'html5',
-          keywords: ['HTML5'],
+          keywords: [],
         },
         {
           name: 'mermaid',
-          keywords: ['Mermaid', '流程图', '图表工具'],
+          keywords: ['流程图', '图表工具'],
         },
         {
           name: 'parentheses',
@@ -5268,7 +5268,7 @@ export const manifest = {
         },
         {
           name: 'plantuml',
-          keywords: ['PlantUML', 'UML图表', '统一建模语言'],
+          keywords: ['UML图表', '统一建模语言'],
         },
         {
           name: 'sitemap',
@@ -5432,7 +5432,7 @@ export const manifest = {
         },
         {
           name: 'dvd',
-          keywords: ['光盘', 'DVD'],
+          keywords: ['光盘'],
         },
         {
           name: 'earphone',
@@ -5790,7 +5790,7 @@ export const manifest = {
         },
         {
           name: 'wave-bye',
-          keywords: ['Wave Goodbye', '挥手告别'],
+          keywords: ['Goodbye', '挥手告别'],
         },
         {
           name: 'wave-left',
@@ -6686,7 +6686,7 @@ export const manifest = {
         },
         {
           name: 'divider-1',
-          keywords: ['分隔符', '分割线', 'divider', '分界线'],
+          keywords: ['分隔符', '分割线', '分界线'],
         },
       ],
     },
@@ -6704,7 +6704,7 @@ export const manifest = {
         },
         {
           name: 'beta',
-          keywords: ['贝塔', 'β', 'Beta', '比塔'],
+          keywords: ['贝塔', 'β', '比塔'],
         },
         {
           name: 'bifurcate',
@@ -6982,7 +6982,7 @@ export const manifest = {
         },
         {
           name: 'user-vip',
-          keywords: ['用户会员', 'VIP 用户'],
+          keywords: ['用户会员', '用户'],
         },
         {
           name: 'user-visible',
@@ -7160,11 +7160,11 @@ export const manifest = {
         },
         {
           name: 'file-onenote',
-          keywords: ['文件 onenote', 'OneNote 文件'],
+          keywords: ['文件'],
         },
         {
           name: 'file-outlook',
-          keywords: ['文件 outlook', 'Outlook 文件'],
+          keywords: ['文件'],
         },
         {
           name: 'file-paste',
@@ -7880,7 +7880,7 @@ export const manifest = {
         },
         {
           name: 'backtop',
-          keywords: ['back to top', '回到顶部', '返回顶部'],
+          keywords: ['回到顶部', '返回顶部'],
         },
         {
           name: 'backtop-rectangle',
@@ -8418,7 +8418,7 @@ export const manifest = {
         },
         {
           name: 'api',
-          keywords: ['API', '接口'],
+          keywords: ['接口'],
         },
         {
           name: 'article',
@@ -9528,7 +9528,7 @@ export const manifest = {
         },
         {
           name: 'cpu',
-          keywords: ['CPU', '处理器'],
+          keywords: ['处理器'],
         },
         {
           name: 'data',
@@ -9576,7 +9576,7 @@ export const manifest = {
         },
         {
           name: 'gps',
-          keywords: ['GPS', '定位'],
+          keywords: ['定位'],
         },
         {
           name: 'hard-drive',
@@ -9656,7 +9656,7 @@ export const manifest = {
         },
         {
           name: 'rss',
-          keywords: ['RSS', '订阅'],
+          keywords: ['订阅'],
         },
         {
           name: 'save',
@@ -9708,11 +9708,11 @@ export const manifest = {
         },
         {
           name: 'usb',
-          keywords: ['USB'],
+          keywords: [],
         },
         {
           name: 'video-camera',
-          keywords: ['video camera', '摄像机', '摄像头'],
+          keywords: ['摄像机', '摄像头'],
         },
         {
           name: 'watch',
